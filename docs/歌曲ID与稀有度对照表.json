@@ -5808,5 +5808,705 @@
     "rarity": "UR",
     "provisional": false,
     "recognitionPercent": 32
+  },
+  {
+    "id": "amq_17897",
+    "title": "ブラッドサーキュレーター",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 47
+  },
+  {
+    "id": "amq_17936",
+    "title": "青のララバイ",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_17898",
+    "title": "カラノココロ",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 42
+  },
+  {
+    "id": "amq_17938",
+    "title": "旅立ちの唄",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 16
+  },
+  {
+    "id": "amq_17939",
+    "title": "絶絶",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 19
+  },
+  {
+    "id": "amq_8893",
+    "title": "波風サテライト",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 45
+  },
+  {
+    "id": "amq_17882",
+    "title": "CLOSER",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 50
+  },
+  {
+    "id": "amq_17893",
+    "title": "紅蓮",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 42
+  },
+  {
+    "id": "amq_17928",
+    "title": "FLAME",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 21
+  },
+  {
+    "id": "amq_17930",
+    "title": "だめだめだ",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 19
+  },
+  {
+    "id": "amq_17931",
+    "title": "Spinning World",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 20
+  },
+  {
+    "id": "amq_17895",
+    "title": "風",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 42
+  },
+  {
+    "id": "amq_17932",
+    "title": "言葉のいらない約束",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 20
+  },
+  {
+    "id": "amq_17933",
+    "title": "虹の空",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 22
+  },
+  {
+    "id": "amq_17896",
+    "title": "LINE",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 36
+  },
+  {
+    "id": "amq_17934",
+    "title": "トラブルメイカー",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 17
+  },
+  {
+    "id": "amq_17935",
+    "title": "そんな君、こんな僕",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 19
+  },
+  {
+    "id": "amq_23075",
+    "title": "星のうつわ",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 22
+  },
+  {
+    "id": "amq_23700",
+    "title": "ダイバー",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 33
+  },
+  {
+    "id": "amq_17889",
+    "title": "突撃ロック",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 41
+  },
+  {
+    "id": "amq_17920",
+    "title": "カスケード",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 25
+  },
+  {
+    "id": "amq_17890",
+    "title": "Moshimo",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 41
+  },
+  {
+    "id": "amq_17922",
+    "title": "MOTHER",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 19
+  },
+  {
+    "id": "amq_17923",
+    "title": "さよならメモリー",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_17891",
+    "title": "ニワカ雨ニモ負ケズ",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 50
+  },
+  {
+    "id": "amq_17924",
+    "title": "I Can Hear",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 21
+  },
+  {
+    "id": "amq_17892",
+    "title": "月の大きさ",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 39
+  },
+  {
+    "id": "amq_17926",
+    "title": "ブラックナイトタウン",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_17927",
+    "title": "虹",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_8039",
+    "title": "それでは、また明日",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 18
+  },
+  {
+    "id": "amq_15841",
+    "title": "D-tecnoLife",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 57
+  },
+  {
+    "id": "amq_15842",
+    "title": "一輪の花",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 52
+  },
+  {
+    "id": "amq_15843",
+    "title": "TONIGHT,TONIGHT,TONIGHT",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 45
+  },
+  {
+    "id": "amq_15846",
+    "title": "アフターダーク",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 45
+  },
+  {
+    "id": "amq_15847",
+    "title": "CHU-BURA",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 34
+  },
+  {
+    "id": "amq_15848",
+    "title": "Velonica",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 55
+  },
+  {
+    "id": "amq_15849",
+    "title": "少女S",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 56
+  },
+  {
+    "id": "amq_15850",
+    "title": "アニマロッサ",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 36
+  },
+  {
+    "id": "amq_15852",
+    "title": "乱舞のメロディ",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 58
+  },
+  {
+    "id": "amq_15853",
+    "title": "BLUE",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 34
+  },
+  {
+    "id": "amq_15854",
+    "title": "HARUKAZE",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 42
+  },
+  {
+    "id": "amq_15855",
+    "title": "Life is Like a Boat",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 36
+  },
+  {
+    "id": "amq_15856",
+    "title": "サンキュー!!",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 46
+  },
+  {
+    "id": "amq_15857",
+    "title": "ほうき星",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 36
+  },
+  {
+    "id": "amq_15858",
+    "title": "happypeople",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 34
+  },
+  {
+    "id": "amq_15859",
+    "title": "LIFE",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 33
+  },
+  {
+    "id": "amq_15860",
+    "title": "マイペース",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 32
+  },
+  {
+    "id": "amq_15861",
+    "title": "HANABI",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 30
+  },
+  {
+    "id": "amq_15862",
+    "title": "MOVIN!!",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 32
+  },
+  {
+    "id": "amq_15863",
+    "title": "Baby It's You",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 22
+  },
+  {
+    "id": "amq_15864",
+    "title": "桜日和",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 19
+  },
+  {
+    "id": "amq_15865",
+    "title": "爪先",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 25
+  },
+  {
+    "id": "amq_15866",
+    "title": "橙",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_15867",
+    "title": "種をまく日々",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 18
+  },
+  {
+    "id": "amq_15868",
+    "title": "感謝。",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 33
+  },
+  {
+    "id": "amq_15870",
+    "title": "ギャロップ",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 21
+  },
+  {
+    "id": "amq_17294",
+    "title": "千の夜をこえて",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 22
+  },
+  {
+    "id": "amq_18415",
+    "title": "光のロック",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 22
+  },
+  {
+    "id": "amq_15871",
+    "title": "ヒトヒラのハナビラ",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 50
+  },
+  {
+    "id": "amq_15872",
+    "title": "Sky chord ～大人になる君へ～",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_16979",
+    "title": "風船ガム",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 31
+  },
+  {
+    "id": "amq_16980",
+    "title": "MR.RAINDROP",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 48
+  },
+  {
+    "id": "amq_16972",
+    "title": "遠い匂い",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 46
+  },
+  {
+    "id": "amq_16981",
+    "title": "雪のツバサ",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 35
+  },
+  {
+    "id": "amq_16982",
+    "title": "キャンディ・ライン",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 29
+  },
+  {
+    "id": "amq_16973",
+    "title": "銀色の空",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 36
+  },
+  {
+    "id": "amq_16983",
+    "title": "修羅",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 54
+  },
+  {
+    "id": "amq_16984",
+    "title": "奇跡",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 27
+  },
+  {
+    "id": "amq_16974",
+    "title": "かさなる影",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 31
+  },
+  {
+    "id": "amq_16985",
+    "title": "SIGNAL",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 27
+  },
+  {
+    "id": "amq_16986",
+    "title": "Speed of flow",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 36
+  },
+  {
+    "id": "amq_16987",
+    "title": "sanagi",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 27
+  },
+  {
+    "id": "amq_16988",
+    "title": "This world is yours",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 25
+  },
+  {
+    "id": "amq_16976",
+    "title": "アナタMAGIC",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 45
+  },
+  {
+    "id": "amq_16989",
+    "title": "I、愛、会い",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 28
+  },
+  {
+    "id": "amq_16990",
+    "title": "輝いた",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 19
+  },
+  {
+    "id": "amq_16977",
+    "title": "Stairway Generation",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 35
+  },
+  {
+    "id": "amq_16991",
+    "title": "朝ANSWER",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 21
+  },
+  {
+    "id": "amq_16978",
+    "title": "Light Infection",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 33
+  },
+  {
+    "id": "amq_16993",
+    "title": "ワンダフルデイズ",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 23
+  },
+  {
+    "id": "amq_16994",
+    "title": "サヨナラの空",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_43534",
+    "title": "バクチ・ダンサー",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 50
+  },
+  {
+    "id": "amq_19756",
+    "title": "僕たちの季節",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 40
+  },
+  {
+    "id": "amq_20690",
+    "title": "桃源郷エイリアン",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 37
+  },
+  {
+    "id": "amq_20694",
+    "title": "バランスドール",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 18
+  },
+  {
+    "id": "amq_11743",
+    "title": "ヒカリヘ",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 47
+  },
+  {
+    "id": "amq_11744",
+    "title": "BON VOYAGE!",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 60.5
+  },
+  {
+    "id": "amq_11745",
+    "title": "ココロのちず",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 53
+  },
+  {
+    "id": "amq_11746",
+    "title": "BRAND NEW WORLD",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 31.5
+  },
+  {
+    "id": "amq_11748",
+    "title": "Crazy Rainbow",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 50
+  },
+  {
+    "id": "amq_11749",
+    "title": "Jungle P",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 51
+  },
+  {
+    "id": "amq_11753",
+    "title": "One day",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 39
+  },
+  {
+    "id": "amq_11756",
+    "title": "HANDS UP!",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 47
+  },
+  {
+    "id": "amq_11757",
+    "title": "Wake up!",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 60
+  },
+  {
+    "id": "amq_11758",
+    "title": "Hard Knock Days",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 43
+  },
+  {
+    "id": "amq_11760",
+    "title": "Hope",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 55
+  },
+  {
+    "id": "amq_11762",
+    "title": "RUN! RUN! RUN!",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 35.5
+  },
+  {
+    "id": "amq_11763",
+    "title": "私がいるよ",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_11764",
+    "title": "しょうちのすけ",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 21
+  },
+  {
+    "id": "amq_11765",
+    "title": "BEFORE DAWN",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 24
   }
 ]

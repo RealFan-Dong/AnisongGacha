@@ -1,6 +1,6 @@
 # 歌曲 ID 对照表
 
-由 `pnpm catalog:build` 自动生成，包含全部 830 首歌曲，其中 830 首可抽取。
+由 `pnpm catalog:build` 自动生成，包含全部 930 首歌曲，其中 930 首可抽取。
 
 用 ID 在 `data/overrides/songs.json` 中填写覆盖；新增条目在 `data/overrides/additions.json`。本次新增清单见 [本次新增歌曲](本次新增歌曲.md)。
 
@@ -836,3 +836,103 @@
 | amq_80086 | アオとキラメキ | スピラ・スピカ | SSR | 已入池 · 手动添加，待核对 |
 | amq_72216 | アイデン貞貞メルトダウン | えなこ、P丸様。 | SSR | 已入池 · 手动添加，待核对 |
 | amq_78851 | オレンジ | SPYAIR | UR | 已入池 · 手动添加，待核对 |
+| amq_17897 | ブラッドサーキュレーター | ASIAN KUNG-FU GENERATION | SSR | 已入池 · 手动添加，待核对 |
+| amq_17936 | 青のララバイ | 黒猫チェルシー | R | 已入池 · 手动添加，待核对 |
+| amq_17898 | カラノココロ | Anly | SSR | 已入池 · 手动添加，待核对 |
+| amq_17938 | 旅立ちの唄 | あゆみくりかまき | N | 已入池 · 手动添加，待核对 |
+| amq_17939 | 絶絶 | Swimy | N | 已入池 · 手动添加，待核对 |
+| amq_8893 | 波風サテライト | シュノーケル | SSR | 已入池 · 手动添加，待核对 |
+| amq_17882 | CLOSER | 井上ジョー | SSR | 已入池 · 手动添加，待核对 |
+| amq_17893 | 紅蓮 | DOES | SSR | 已入池 · 手动添加，待核对 |
+| amq_17928 | FLAME | DISH// | R | 已入池 · 手动添加，待核对 |
+| amq_17930 | だめだめだ | トミタ栞 | N | 已入池 · 手动添加，待核对 |
+| amq_17931 | Spinning World | ダイアナガーネット | N | 已入池 · 手动添加，待核对 |
+| amq_17895 | 風 | 山猿 | SSR | 已入池 · 手动添加，待核对 |
+| amq_17932 | 言葉のいらない約束 | sana | N | 已入池 · 手动添加，待核对 |
+| amq_17933 | 虹の空 | FLOW | R | 已入池 · 手动添加，待核对 |
+| amq_17896 | LINE | スキマスイッチ | SR | 已入池 · 手动添加，待核对 |
+| amq_17934 | トラブルメイカー | KANIKAPILA | N | 已入池 · 手动添加，待核对 |
+| amq_17935 | そんな君、こんな僕 | Thinking Dogs | N | 已入池 · 手动添加，待核对 |
+| amq_23075 | 星のうつわ | スキマスイッチ | R | 已入池 · 手动添加，待核对 |
+| amq_23700 | ダイバー | KANA-BOON | SR | 已入池 · 手动添加，待核对 |
+| amq_17889 | 突撃ロック | ザ・クロマニヨンズ | SSR | 已入池 · 手动添加，待核对 |
+| amq_17920 | カスケード | UNLIMITS | R | 已入池 · 手动添加，待核对 |
+| amq_17890 | Moshimo | ダイスケ | SSR | 已入池 · 手动添加，待核对 |
+| amq_17922 | MOTHER | MUCC | N | 已入池 · 手动添加，待核对 |
+| amq_17923 | さよならメモリー | 7!! | R | 已入池 · 手动添加，待核对 |
+| amq_17891 | ニワカ雨ニモ負ケズ | NICO Touches the Walls | SSR | 已入池 · 手动添加，待核对 |
+| amq_17924 | I Can Hear | DISH// | R | 已入池 · 手动添加，待核对 |
+| amq_17892 | 月の大きさ | 乃木坂46 | SSR | 已入池 · 手动添加，待核对 |
+| amq_17926 | ブラックナイトタウン | 近藤晃央 | R | 已入池 · 手动添加，待核对 |
+| amq_17927 | 虹 | 真空ホロウ | R | 已入池 · 手动添加，待核对 |
+| amq_8039 | それでは、また明日 | ASIAN KUNG-FU GENERATION | N | 已入池 · 手动添加，待核对 |
+| amq_15841 | D-tecnoLife | UVERworld | SSR | 已入池 · 手动添加，待核对 |
+| amq_15842 | 一輪の花 | HIGH and MIGHTY COLOR | SSR | 已入池 · 手动添加，待核对 |
+| amq_15843 | TONIGHT,TONIGHT,TONIGHT | BEAT CRUSADERS | SSR | 已入池 · 手动添加，待核对 |
+| amq_15846 | アフターダーク | ASIAN KUNG-FU GENERATION | SSR | 已入池 · 手动添加，待核对 |
+| amq_15847 | CHU-BURA | KELUN | SR | 已入池 · 手动添加，待核对 |
+| amq_15848 | Velonica | Aqua Timez | SSR | 已入池 · 手动添加，待核对 |
+| amq_15849 | 少女S | SCANDAL | SSR | 已入池 · 手动添加，待核对 |
+| amq_15850 | アニマロッサ | ポルノグラフィティ | SR | 已入池 · 手动添加，待核对 |
+| amq_15852 | 乱舞のメロディ | シド | SSR | 已入池 · 手动添加，待核对 |
+| amq_15853 | BLUE | ViViD | SR | 已入池 · 手动添加，待核对 |
+| amq_15854 | HARUKAZE | SCANDAL | SSR | 已入池 · 手动添加，待核对 |
+| amq_15855 | Life is Like a Boat | Rie fu | SR | 已入池 · 手动添加，待核对 |
+| amq_15856 | サンキュー!! | HOME MADE 家族 | SSR | 已入池 · 手动添加，待核对 |
+| amq_15857 | ほうき星 | ユンナ | SR | 已入池 · 手动添加，待核对 |
+| amq_15858 | happypeople | Skoop On Somebody | SR | 已入池 · 手动添加，待核对 |
+| amq_15859 | LIFE | YUI | SR | 已入池 · 手动添加，待核对 |
+| amq_15860 | マイペース | SunSet Swish | SR | 已入池 · 手动添加，待核对 |
+| amq_15861 | HANABI | いきものがかり | SR | 已入池 · 手动添加，待核对 |
+| amq_15862 | MOVIN!! | タカチャ | SR | 已入池 · 手动添加，待核对 |
+| amq_15863 | Baby It's You | JUNE | R | 已入池 · 手动添加，待核对 |
+| amq_15864 | 桜日和 | 星村麻衣 | N | 已入池 · 手动添加，待核对 |
+| amq_15865 | 爪先 | オレスカバンド | R | 已入池 · 手动添加，待核对 |
+| amq_15866 | 橙 | チャットモンチー | R | 已入池 · 手动添加，待核对 |
+| amq_15867 | 種をまく日々 | 中孝介 | N | 已入池 · 手动添加，待核对 |
+| amq_15868 | 感謝。 | RSP | SR | 已入池 · 手动添加，待核对 |
+| amq_15870 | ギャロップ | pe'zmoku | R | 已入池 · 手动添加，待核对 |
+| amq_17294 | 千の夜をこえて | Aqua Timez | R | 已入池 · 手动添加，待核对 |
+| amq_18415 | 光のロック | サンボマスター | R | 已入池 · 手动添加，待核对 |
+| amq_15871 | ヒトヒラのハナビラ | ステレオポニー | SSR | 已入池 · 手动添加，待核对 |
+| amq_15872 | Sky chord ～大人になる君へ～ | 辻詩音 | R | 已入池 · 手动添加，待核对 |
+| amq_16979 | 風船ガム | キャプテンストライダム | SR | 已入池 · 手动添加，待核对 |
+| amq_16980 | MR.RAINDROP | amplified | SSR | 已入池 · 手动添加，待核对 |
+| amq_16972 | 遠い匂い | YO-KING | SSR | 已入池 · 手动添加，待核对 |
+| amq_16981 | 雪のツバサ | redballoon | SR | 已入池 · 手动添加，待核对 |
+| amq_16982 | キャンディ・ライン | 高橋瞳 | SR | 已入池 · 手动添加，待核对 |
+| amq_16973 | 銀色の空 | redballoon | SR | 已入池 · 手动添加，待核对 |
+| amq_16983 | 修羅 | DOES | SSR | 已入池 · 手动添加，待核对 |
+| amq_16984 | 奇跡 | シュノーケル | SR | 已入池 · 手动添加，待核对 |
+| amq_16974 | かさなる影 | Hearts Grow | SR | 已入池 · 手动添加，待核对 |
+| amq_16985 | SIGNAL | KELUN | SR | 已入池 · 手动添加，待核对 |
+| amq_16986 | Speed of flow | THE RODEO CARBURETTOR | SR | 已入池 · 手动添加，待核对 |
+| amq_16987 | sanagi | POSSIBILITY | SR | 已入池 · 手动添加，待核对 |
+| amq_16988 | This world is yours | プリングミン | R | 已入池 · 手动添加，待核对 |
+| amq_16976 | アナタMAGIC | monobright | SSR | 已入池 · 手动添加，待核对 |
+| amq_16989 | I、愛、会い | ghostnote | SR | 已入池 · 手动添加，待核对 |
+| amq_16990 | 輝いた | シギ | N | 已入池 · 手动添加，待核对 |
+| amq_16977 | Stairway Generation | Base Ball Bear | SR | 已入池 · 手动添加，待核对 |
+| amq_16991 | 朝ANSWER | PENGIN | R | 已入池 · 手动添加，待核对 |
+| amq_16978 | Light Infection | Prague | SR | 已入池 · 手动添加，待核对 |
+| amq_16993 | ワンダフルデイズ | ONE☆DRAFT | R | 已入池 · 手动添加，待核对 |
+| amq_16994 | サヨナラの空 | Qwai | R | 已入池 · 手动添加，待核对 |
+| amq_43534 | バクチ・ダンサー | DOES | SSR | 已入池 · 手动添加，待核对 |
+| amq_19756 | 僕たちの季節 | DOES | SSR | 已入池 · 手动添加，待核对 |
+| amq_20690 | 桃源郷エイリアン | serial TV drama | SR | 已入池 · 手动添加，待核对 |
+| amq_20694 | バランスドール | Prague | N | 已入池 · 手动添加，待核对 |
+| amq_11743 | ヒカリヘ | ザ・ベイビースターズ | SSR | 已入池 · 手动添加，待核对 |
+| amq_11744 | BON VOYAGE! | BON-BON BLANCO | SSR | 已入池 · 手动添加，待核对 |
+| amq_11745 | ココロのちず | BOYSTYLE | SSR | 已入池 · 手动添加，待核对 |
+| amq_11746 | BRAND NEW WORLD | D-51 | SR | 已入池 · 手动添加，待核对 |
+| amq_11748 | Crazy Rainbow | タッキー＆翼 | SSR | 已入池 · 手动添加，待核对 |
+| amq_11749 | Jungle P | 5050 | SSR | 已入池 · 手动添加，待核对 |
+| amq_11753 | One day | The ROOTLESS | SSR | 已入池 · 手动添加，待核对 |
+| amq_11756 | HANDS UP! | 新里宏太 | SSR | 已入池 · 手动添加，待核对 |
+| amq_11757 | Wake up! | AAA | SSR | 已入池 · 手动添加，待核对 |
+| amq_11758 | Hard Knock Days | GENERATIONS from EXILE TRIBE | SSR | 已入池 · 手动添加，待核对 |
+| amq_11760 | Hope | 安室奈美恵 | SSR | 已入池 · 手动添加，待核对 |
+| amq_11762 | RUN! RUN! RUN! | 大槻真希 | SR | 已入池 · 手动添加，待核对 |
+| amq_11763 | 私がいるよ | TOMATO CUBE | R | 已入池 · 手动添加，待核对 |
+| amq_11764 | しょうちのすけ | 推定少女 | R | 已入池 · 手动添加，待核对 |
+| amq_11765 | BEFORE DAWN | AI-SACHI | R | 已入池 · 手动添加，待核对 |

@@ -4058,5 +4058,705 @@
     "rarity": "R",
     "provisional": true,
     "recognitionPercent": null
+  },
+  {
+    "id": "imas765_9e587d0ea94c",
+    "title": "THE IDOLM@STER",
+    "rarity": "LR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_53fb5403380d",
+    "title": "GO MY WAY!!",
+    "rarity": "SSR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_25ab0f4fa48b",
+    "title": "i",
+    "rarity": "SSR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20569",
+    "title": "空",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 21
+  },
+  {
+    "id": "imas765_1b87a0a5ef61",
+    "title": "shiny smile",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_984e6d1dd4e4",
+    "title": "Colorful Days",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_901bfe852a43",
+    "title": "L・O・B・M",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20563",
+    "title": "MEGARE!",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 30
+  },
+  {
+    "id": "amq_20549",
+    "title": "The world is all one !!",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 35
+  },
+  {
+    "id": "amq_20547",
+    "title": "READY!!",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 46
+  },
+  {
+    "id": "amq_20548",
+    "title": "CHANGE!!!!",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 49.5
+  },
+  {
+    "id": "amq_20589",
+    "title": "自分REST@RT",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 32
+  },
+  {
+    "id": "amq_38916",
+    "title": "私たちはずっと…でしょう",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 29
+  },
+  {
+    "id": "amq_51834",
+    "title": "MUSIC♪",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 25
+  },
+  {
+    "id": "imas765_d7e8aeaaeee3",
+    "title": "団結2010",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_165aa6ed1d28",
+    "title": "魔法をかけて！",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_9deef2626673",
+    "title": "ポジティブ！",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_b53d5e6d1f76",
+    "title": "太陽のジェラシー",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_34c43c70b709",
+    "title": "おはよう！！朝ご飯",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_f76260c7dd97",
+    "title": "First Stage",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_c2ebd1590bbf",
+    "title": "Here we go!!",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_a94ef97932df",
+    "title": "神さまのBirthday",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_a9ffa93cdc60",
+    "title": "My Best Friend",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_5d1cbc5aa099",
+    "title": "私はアイドル♥",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20594",
+    "title": "キラメキラリ",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 28
+  },
+  {
+    "id": "imas765_8aeab9f9d322",
+    "title": "スタ→トスタ→",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_38644ccd562a",
+    "title": "Kosmos, Cosmos",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_9d32c668f7c2",
+    "title": "バレンタイン",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_52e1fb2e2850",
+    "title": "Do-Dai",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20584",
+    "title": "花",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 13
+  },
+  {
+    "id": "amq_20609",
+    "title": "乙女よ大志を抱け！！",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 23
+  },
+  {
+    "id": "amq_20582",
+    "title": "フラワーガール",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 19
+  },
+  {
+    "id": "amq_20560",
+    "title": "ショッキングな彼",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 19
+  },
+  {
+    "id": "imas765_8ddd92d57476",
+    "title": "リゾラ",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20580",
+    "title": "あったかな雪",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 16
+  },
+  {
+    "id": "amq_20593",
+    "title": "キミはメロディ",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 28
+  },
+  {
+    "id": "amq_20559",
+    "title": "START!!",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 23
+  },
+  {
+    "id": "imas765_cd73b9056ee5",
+    "title": "何度も言えるよ",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_955610a903e8",
+    "title": "ジェミー",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_eec8200cfe50",
+    "title": "ラ♥ブ♥リ",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20591",
+    "title": "神SUMMER!!",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 31
+  },
+  {
+    "id": "amq_20564",
+    "title": "Brand New Day!",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_20565",
+    "title": "チアリングレター",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 16
+  },
+  {
+    "id": "amq_20604",
+    "title": "七彩ボタン",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 26
+  },
+  {
+    "id": "amq_51838",
+    "title": "ビジョナリー",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 19
+  },
+  {
+    "id": "imas765_a3bfa499766d",
+    "title": "9:02pm",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_f233e3ab5bde",
+    "title": "エージェント夜を往く",
+    "rarity": "SSR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_e491aee466da",
+    "title": "蒼い鳥",
+    "rarity": "SSR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_8464f70e600c",
+    "title": "relations",
+    "rarity": "SSR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_124cd95a75e7",
+    "title": "I Want",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20600",
+    "title": "迷走Mind",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 23
+  },
+  {
+    "id": "imas765_7e06d2a704b9",
+    "title": "目が逢う瞬間",
+    "rarity": "SSR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_a13dd45d3cbf",
+    "title": "inferno",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_67ca58efa5ec",
+    "title": "オーバーマスター",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_061eaaee0b10",
+    "title": "KisS",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_6dbfff52cdd2",
+    "title": "ゲンキトリッパー",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_10b5fd5518c2",
+    "title": "livE",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20557",
+    "title": "黎明スターライン",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_20579",
+    "title": "arcadia",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 27
+  },
+  {
+    "id": "imas765_90e25495b1ed",
+    "title": "Next Life",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_9cd3f82d22da",
+    "title": "Mythmaker",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_d7f5d6688a32",
+    "title": "光",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20619",
+    "title": "TRIAL DANCE",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 19
+  },
+  {
+    "id": "imas765_d8003e1147a4",
+    "title": "Day of the future",
+    "rarity": "SSR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_141bf4e64700",
+    "title": "tear",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20567",
+    "title": "風花",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 16
+  },
+  {
+    "id": "amq_20615",
+    "title": "SMOKY THRILL",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 29
+  },
+  {
+    "id": "imas765_5c8aa278a79b",
+    "title": "チクタク",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_8cf79cd544b5",
+    "title": "おとなのはじまり",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_e45c318ac406",
+    "title": "I'm so free!",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20598",
+    "title": "マリオネットの心",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 22
+  },
+  {
+    "id": "imas765_e21f1b6a32d8",
+    "title": "見つめて",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_a2fc14cf3366",
+    "title": "Honey Heartbeat",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_7ee581a2f17c",
+    "title": "Little Match Girl",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_51836",
+    "title": "edeN",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 19
+  },
+  {
+    "id": "imas765_216d75c2fbbe",
+    "title": "思い出をありがとう",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_d55cbdcc07f9",
+    "title": "まっすぐ",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20583",
+    "title": "ふるふるフューチャー☆",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 21
+  },
+  {
+    "id": "amq_20618",
+    "title": "隣に…",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 16
+  },
+  {
+    "id": "imas765_1d22e2752d98",
+    "title": "フタリの記憶",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20588",
+    "title": "いっぱいいっぱい",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "imas765_b1c819f59f9a",
+    "title": "メリー",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_1c1be1b89528",
+    "title": "いっしょ",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_6479789716d5",
+    "title": "YES♪",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_cfef8add4215",
+    "title": "my song",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_1e48f718fe67",
+    "title": "サニー",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_35251fbb0555",
+    "title": "シャララ",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20577",
+    "title": "ALRIGHT*",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 20
+  },
+  {
+    "id": "amq_20590",
+    "title": "自転車",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 23
+  },
+  {
+    "id": "imas765_4f08978b88c0",
+    "title": "Large Size Party",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_f09a6ee995d4",
+    "title": "チェリー",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_35eda2d57a3c",
+    "title": "またね",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20620",
+    "title": "笑って！",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 13
+  },
+  {
+    "id": "amq_20605",
+    "title": "眠り姫",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 34
+  },
+  {
+    "id": "amq_20614",
+    "title": "スマイル体操",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 25
+  },
+  {
+    "id": "imas765_8527f26056d1",
+    "title": "DIAMOND",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_28701eee361b",
+    "title": "YOU往MY進！",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "imas765_aeff180e5ea1",
+    "title": "LOVEオーダーメイド",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_20553",
+    "title": "MOONY",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 22
+  },
+  {
+    "id": "imas765_7b00920ac621",
+    "title": "約束",
+    "rarity": "SSR",
+    "provisional": true,
+    "recognitionPercent": null
   }
 ]

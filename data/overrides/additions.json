@@ -36757,6 +36757,6719 @@
         "manual-batch-20261212-6-aqours-100",
         "project-related"
       ]
+    },
+    {
+      "id": "imas765_9e587d0ea94c",
+      "displayNo": "765-001",
+      "title": {
+        "original": "THE IDOLM@STER",
+        "zhHans": null,
+        "romaji": "THE IDOLM@STER",
+        "aliases": [
+          "THE IDOLM@STER（M@STER VERSION -REMIX-）"
+        ]
+      },
+      "versionLabel": "M@STER VERSION -REMIX-",
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_chihaya",
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_yuki_old",
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_ami_mami",
+        "artist_local_765pro_iori",
+        "artist_local_765pro_azusa",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T1",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_53fb5403380d",
+      "displayNo": "765-002",
+      "title": {
+        "original": "GO MY WAY!!",
+        "zhHans": null,
+        "romaji": "GO MY WAY!!",
+        "aliases": [
+          "GO MY WAY!!（M@STER VERSION）"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_iori"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T2",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_25ab0f4fa48b",
+      "displayNo": "765-003",
+      "title": {
+        "original": "i",
+        "zhHans": null,
+        "romaji": "i",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_imas_allstars_plus"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T3",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20569",
+      "displayNo": "020569",
+      "title": {
+        "original": "空",
+        "zhHans": null,
+        "romaji": "Sora",
+        "aliases": [
+          "Sora"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_kotori"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "ED",
+          "number": 21,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 21,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T4",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16374",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_1b87a0a5ef61",
+      "displayNo": "765-005",
+      "title": {
+        "original": "shiny smile",
+        "zhHans": null,
+        "romaji": "shiny smile",
+        "aliases": [
+          "shiny smile（M@STER VERSION）"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_chihaya",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T5",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_984e6d1dd4e4",
+      "displayNo": "765-006",
+      "title": {
+        "original": "Colorful Days",
+        "zhHans": null,
+        "romaji": "Colorful Days",
+        "aliases": [
+          "Colorful Days（M@STER VERSION）"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_chihaya",
+        "artist_local_765pro_ami"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T6",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_901bfe852a43",
+      "displayNo": "765-007",
+      "title": {
+        "original": "L・O・B・M",
+        "zhHans": null,
+        "romaji": "L・O・B・M",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_imas_allstars_plus_plus"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T7",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20563",
+      "displayNo": "020563",
+      "title": {
+        "original": "MEGARE!",
+        "zhHans": null,
+        "romaji": "MEGARE!",
+        "aliases": [
+          "MEGARE!（M@STER VERSION）"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_5013"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "ED",
+          "number": 15,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 30,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T9",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16368",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20549",
+      "displayNo": "020549",
+      "title": {
+        "original": "The world is all one !!",
+        "zhHans": null,
+        "romaji": "The world is all one!!",
+        "aliases": [
+          "The world is all one!!",
+          "The world is all one !!（M@STER VERSION）"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_5013"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 35,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T10",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16354",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20547",
+      "displayNo": "020547",
+      "title": {
+        "original": "READY!!",
+        "zhHans": null,
+        "romaji": "READY!!",
+        "aliases": [
+          "READY!!（M@STER VERSION）"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_5013"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SSR",
+        "manualRarity": null,
+        "effectiveRarity": "SSR",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 46,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T11",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16416",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20548",
+      "displayNo": "020548",
+      "title": {
+        "original": "CHANGE!!!!",
+        "zhHans": null,
+        "romaji": "CHANGE!!!!",
+        "aliases": [
+          "CHANGE!!!!（M@STER VERSION）"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_5013"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2011
+        },
+        {
+          "animeId": "anime_1000199",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2012
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SSR",
+        "manualRarity": null,
+        "effectiveRarity": "SSR",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 49.5,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T12",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16417",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "37691",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20589",
+      "displayNo": "020589",
+      "title": {
+        "original": "自分REST@RT",
+        "zhHans": null,
+        "romaji": "Jibun REST@RT",
+        "aliases": [
+          "Jibun REST@RT",
+          "自分REST@RT（M@STER VERSION）"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_miki",
+        "artist_local_765pro_chihaya",
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_yuki_new",
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_mami",
+        "artist_local_765pro_takane",
+        "artist_local_765pro_hibiki"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 32,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T13",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16390",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_38916",
+      "displayNo": "038916",
+      "title": {
+        "original": "私たちはずっと…でしょう",
+        "zhHans": null,
+        "romaji": "Watashi-tachi wa Zutto... Deshou?",
+        "aliases": [
+          "Watashi-tachi wa Zutto... Deshou?"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_5013"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 29,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T14",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16414",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_51834",
+      "displayNo": "051834",
+      "title": {
+        "original": "MUSIC♪",
+        "zhHans": null,
+        "romaji": "MUSIC♪",
+        "aliases": [
+          "MUSIC♪(M@STER VERSION）"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_5013"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_22181",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2012
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 25,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T15",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "26967",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_d7e8aeaaeee3",
+      "displayNo": "765-015",
+      "title": {
+        "original": "団結2010",
+        "zhHans": null,
+        "romaji": "Danketsu 2010",
+        "aliases": [
+          "Danketsu 2010"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_imas_765pro_allstars"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38070-D1-T16",
+          "url": "https://columbia.jp/idolmaster/COCX-38070.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_165aa6ed1d28",
+      "displayNo": "765-016",
+      "title": {
+        "original": "魔法をかけて！",
+        "zhHans": null,
+        "romaji": "Mahou o Kakete!",
+        "aliases": [
+          "Mahou o Kakete!",
+          "魔法をかけて！ (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_yuki_old",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T1",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_9deef2626673",
+      "displayNo": "765-017",
+      "title": {
+        "original": "ポジティブ！",
+        "zhHans": null,
+        "romaji": "Positive!",
+        "aliases": [
+          "Positive!",
+          "ポジティブ！ (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_ami_mami",
+        "artist_local_765pro_iori"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T2",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_b53d5e6d1f76",
+      "displayNo": "765-018",
+      "title": {
+        "original": "太陽のジェラシー",
+        "zhHans": null,
+        "romaji": "Taiyou no Jealousy",
+        "aliases": [
+          "Taiyou no Jealousy",
+          "太陽のジェラシー (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_chihaya",
+        "artist_local_765pro_iori"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T3",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_34c43c70b709",
+      "displayNo": "765-019",
+      "title": {
+        "original": "おはよう！！朝ご飯",
+        "zhHans": null,
+        "romaji": "Ohayou!! Asagohan",
+        "aliases": [
+          "Ohayou!! Asagohan",
+          "おはよう！！朝ご飯 (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_yuki_old",
+        "artist_local_765pro_azusa"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T4",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_f76260c7dd97",
+      "displayNo": "765-020",
+      "title": {
+        "original": "First Stage",
+        "zhHans": null,
+        "romaji": "First Stage",
+        "aliases": [
+          "First Stage (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_yuki_old",
+        "artist_local_765pro_ami_mami"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T5",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_c2ebd1590bbf",
+      "displayNo": "765-021",
+      "title": {
+        "original": "Here we go!!",
+        "zhHans": null,
+        "romaji": "Here we go!!",
+        "aliases": [
+          "Here we go!! (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_iori"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T6",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_a94ef97932df",
+      "displayNo": "765-022",
+      "title": {
+        "original": "神さまのBirthday",
+        "zhHans": null,
+        "romaji": "Kami-sama no Birthday",
+        "aliases": [
+          "Kami-sama no Birthday"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_chihaya",
+        "artist_local_765pro_yuki_old",
+        "artist_local_765pro_azusa"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T7",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_a9ffa93cdc60",
+      "displayNo": "765-023",
+      "title": {
+        "original": "My Best Friend",
+        "zhHans": null,
+        "romaji": "My Best Friend",
+        "aliases": [
+          "My Best Friend (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_yuki_old",
+        "artist_local_765pro_ami_mami",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T8",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_5d1cbc5aa099",
+      "displayNo": "765-024",
+      "title": {
+        "original": "私はアイドル♥",
+        "zhHans": null,
+        "romaji": "Watashi wa Idol♡",
+        "aliases": [
+          "Watashi wa Idol♡",
+          "私はアイドル♥ (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_miki",
+        "artist_local_765pro_iori",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T9",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20594",
+      "displayNo": "020594",
+      "title": {
+        "original": "キラメキラリ",
+        "zhHans": null,
+        "romaji": "Kiramekirari",
+        "aliases": [
+          "Kiramekirari"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_yayoi"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 28,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T10",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16394",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_8aeab9f9d322",
+      "displayNo": "765-026",
+      "title": {
+        "original": "スタ→トスタ→",
+        "zhHans": null,
+        "romaji": "Start→Star→",
+        "aliases": [
+          "Start→Star→"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_ami_mami"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T11",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_38644ccd562a",
+      "displayNo": "765-027",
+      "title": {
+        "original": "Kosmos, Cosmos",
+        "zhHans": null,
+        "romaji": "Kosmos, Cosmos",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_yuki_old"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T12",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_9d32c668f7c2",
+      "displayNo": "765-028",
+      "title": {
+        "original": "バレンタイン",
+        "zhHans": null,
+        "romaji": "Valentine",
+        "aliases": [
+          "Valentine"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_miki",
+        "artist_local_765pro_ami_mami"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T13",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_52e1fb2e2850",
+      "displayNo": "765-029",
+      "title": {
+        "original": "Do-Dai",
+        "zhHans": null,
+        "romaji": "Do-Dai",
+        "aliases": [
+          "Do-Dai (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_miki",
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_ami"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T14",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20584",
+      "displayNo": "020584",
+      "title": {
+        "original": "花",
+        "zhHans": null,
+        "romaji": "Hana",
+        "aliases": [
+          "Hana"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_kotori"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 13,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D1-T15",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16386",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20609",
+      "displayNo": "020609",
+      "title": {
+        "original": "乙女よ大志を抱け！！",
+        "zhHans": null,
+        "romaji": "Otome yo Taishi o Idake!!",
+        "aliases": [
+          "Otome yo Taishi o Idake!!"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_haruka"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 23,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T1",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16403",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20582",
+      "displayNo": "020582",
+      "title": {
+        "original": "フラワーガール",
+        "zhHans": null,
+        "romaji": "Flower Girl",
+        "aliases": [
+          "Flower Girl"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_takane"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 19,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T2",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16384",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20560",
+      "displayNo": "020560",
+      "title": {
+        "original": "ショッキングな彼",
+        "zhHans": null,
+        "romaji": "Shocking na Kare!",
+        "aliases": [
+          "Shocking na Kare!"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_miki"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "ED",
+          "number": 12,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 19,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T3",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16365",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_8ddd92d57476",
+      "displayNo": "765-034",
+      "title": {
+        "original": "リゾラ",
+        "zhHans": null,
+        "romaji": "L'isola",
+        "aliases": [
+          "L'isola"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_iori"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T4",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20580",
+      "displayNo": "020580",
+      "title": {
+        "original": "あったかな雪",
+        "zhHans": null,
+        "romaji": "Attakana Yuki",
+        "aliases": [
+          "Attakana Yuki"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_miki",
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_ami_mami"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 16,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T5",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16383",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20593",
+      "displayNo": "020593",
+      "title": {
+        "original": "キミはメロディ",
+        "zhHans": null,
+        "romaji": "Kimi wa Melody",
+        "aliases": [
+          "Kimi wa Melody",
+          "キミはメロディ (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_yuki_new",
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_iori",
+        "artist_local_765pro_azusa",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 28,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T6",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16393",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20559",
+      "displayNo": "020559",
+      "title": {
+        "original": "START!!",
+        "zhHans": null,
+        "romaji": "START!!",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_haruka"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "ED",
+          "number": 11,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 23,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T7",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16364",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_cd73b9056ee5",
+      "displayNo": "765-038",
+      "title": {
+        "original": "何度も言えるよ",
+        "zhHans": null,
+        "romaji": "Nando mo Ieru yo",
+        "aliases": [
+          "Nando mo Ieru yo"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_yuki_new"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T8",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_955610a903e8",
+      "displayNo": "765-039",
+      "title": {
+        "original": "ジェミー",
+        "zhHans": null,
+        "romaji": "Gemmy",
+        "aliases": [
+          "Gemmy"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_mami"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T9",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_eec8200cfe50",
+      "displayNo": "765-040",
+      "title": {
+        "original": "ラ♥ブ♥リ",
+        "zhHans": null,
+        "romaji": "Lovely",
+        "aliases": [
+          "Lovely"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_azusa"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T10",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20591",
+      "displayNo": "020591",
+      "title": {
+        "original": "神SUMMER!!",
+        "zhHans": null,
+        "romaji": "Kami SUMMER!!",
+        "aliases": [
+          "Kami SUMMER!!"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_yuki_new",
+        "artist_local_765pro_ami_mami",
+        "artist_local_765pro_iori",
+        "artist_local_765pro_takane"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 31,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T11",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16392",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20564",
+      "displayNo": "020564",
+      "title": {
+        "original": "Brand New Day!",
+        "zhHans": null,
+        "romaji": "Brand New Day!",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_hibiki"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "ED",
+          "number": 16,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 24,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T12",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16369",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20565",
+      "displayNo": "020565",
+      "title": {
+        "original": "チアリングレター",
+        "zhHans": null,
+        "romaji": "Cheering Letter",
+        "aliases": [
+          "Cheering Letter"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_makoto"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "ED",
+          "number": 17,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 16,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T13",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16370",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20604",
+      "displayNo": "020604",
+      "title": {
+        "original": "七彩ボタン",
+        "zhHans": null,
+        "romaji": "Nana-iro Button",
+        "aliases": [
+          "Nana-iro Button",
+          "七彩ボタン (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_ami",
+        "artist_local_765pro_iori",
+        "artist_local_765pro_azusa"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 26,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T14",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16401",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_51838",
+      "displayNo": "051838",
+      "title": {
+        "original": "ビジョナリー",
+        "zhHans": null,
+        "romaji": "Visionary",
+        "aliases": [
+          "Visionary",
+          "ビジョナリー(M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_ami_mami",
+        "artist_local_765pro_iori",
+        "artist_local_765pro_hibiki"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_22181",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2012
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 19,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38071-D2-T15",
+          "url": "https://columbia.jp/idolmaster/COCX-38071.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "26971",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_a3bfa499766d",
+      "displayNo": "765-046",
+      "title": {
+        "original": "9:02pm",
+        "zhHans": null,
+        "romaji": "9:02pm",
+        "aliases": [
+          "9:02pm (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_chihaya",
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_azusa"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T1",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_f233e3ab5bde",
+      "displayNo": "765-047",
+      "title": {
+        "original": "エージェント夜を往く",
+        "zhHans": null,
+        "romaji": "Agent Yoru o Yuku",
+        "aliases": [
+          "Agent Yoru o Yuku",
+          "エージェント夜を往く (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_ami_mami",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T2",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_e491aee466da",
+      "displayNo": "765-048",
+      "title": {
+        "original": "蒼い鳥",
+        "zhHans": null,
+        "romaji": "Aoi Tori",
+        "aliases": [
+          "Aoi Tori",
+          "蒼い鳥 (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_chihaya",
+        "artist_local_765pro_azusa",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T3",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_8464f70e600c",
+      "displayNo": "765-049",
+      "title": {
+        "original": "relations",
+        "zhHans": null,
+        "romaji": "relations",
+        "aliases": [
+          "relations (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_miki",
+        "artist_local_765pro_chihaya"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T4",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_124cd95a75e7",
+      "displayNo": "765-050",
+      "title": {
+        "original": "I Want",
+        "zhHans": null,
+        "romaji": "I Want",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_haruka"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T5",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20600",
+      "displayNo": "020600",
+      "title": {
+        "original": "迷走Mind",
+        "zhHans": null,
+        "romaji": "Meisou Mind",
+        "aliases": [
+          "Meisou Mind"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_makoto"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 23,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T6",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16399",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_7e06d2a704b9",
+      "displayNo": "765-052",
+      "title": {
+        "original": "目が逢う瞬間",
+        "zhHans": null,
+        "romaji": "Me ga Au Toki",
+        "aliases": [
+          "Me ga Au Toki"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_chihaya"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T7",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_a13dd45d3cbf",
+      "displayNo": "765-053",
+      "title": {
+        "original": "inferno",
+        "zhHans": null,
+        "romaji": "inferno",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_chihaya",
+        "artist_local_765pro_yuki_old"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T8",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_67ca58efa5ec",
+      "displayNo": "765-054",
+      "title": {
+        "original": "オーバーマスター",
+        "zhHans": null,
+        "romaji": "Overmaster",
+        "aliases": [
+          "Overmaster",
+          "オーバーマスター (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_miki",
+        "artist_local_765pro_takane",
+        "artist_local_765pro_hibiki"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T9",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_061eaaee0b10",
+      "displayNo": "765-055",
+      "title": {
+        "original": "KisS",
+        "zhHans": null,
+        "romaji": "KisS",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_miki",
+        "artist_local_765pro_takane",
+        "artist_local_765pro_hibiki"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T10",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_6dbfff52cdd2",
+      "displayNo": "765-056",
+      "title": {
+        "original": "ゲンキトリッパー",
+        "zhHans": null,
+        "romaji": "Genki Tripper",
+        "aliases": [
+          "Genki Tripper"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_yayoi"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T11",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_10b5fd5518c2",
+      "displayNo": "765-057",
+      "title": {
+        "original": "livE",
+        "zhHans": null,
+        "romaji": "livE",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T12",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20557",
+      "displayNo": "020557",
+      "title": {
+        "original": "黎明スターライン",
+        "zhHans": null,
+        "romaji": "Reimei Starline",
+        "aliases": [
+          "Reimei Starline"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_ami_mami"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "ED",
+          "number": 9,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 24,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T13",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16362",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20579",
+      "displayNo": "020579",
+      "title": {
+        "original": "arcadia",
+        "zhHans": null,
+        "romaji": "arcadia",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_chihaya"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 27,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T14",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16382",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_90e25495b1ed",
+      "displayNo": "765-060",
+      "title": {
+        "original": "Next Life",
+        "zhHans": null,
+        "romaji": "Next Life",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_hibiki"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D1-T15",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_9cd3f82d22da",
+      "displayNo": "765-061",
+      "title": {
+        "original": "Mythmaker",
+        "zhHans": null,
+        "romaji": "Mythmaker",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_azusa"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T1",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_d7f5d6688a32",
+      "displayNo": "765-062",
+      "title": {
+        "original": "光",
+        "zhHans": null,
+        "romaji": "Hikari",
+        "aliases": [
+          "Hikari"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_kotori"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T2",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20619",
+      "displayNo": "020619",
+      "title": {
+        "original": "TRIAL DANCE",
+        "zhHans": null,
+        "romaji": "TRIAL DANCE",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_hibiki"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 19,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T3",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16410",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_d8003e1147a4",
+      "displayNo": "765-064",
+      "title": {
+        "original": "Day of the future",
+        "zhHans": null,
+        "romaji": "Day of the future",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_miki"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T4",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_141bf4e64700",
+      "displayNo": "765-065",
+      "title": {
+        "original": "tear",
+        "zhHans": null,
+        "romaji": "tear",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_makoto"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T5",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20567",
+      "displayNo": "020567",
+      "title": {
+        "original": "風花",
+        "zhHans": null,
+        "romaji": "Kazahana",
+        "aliases": [
+          "Kazahana"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_takane"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "ED",
+          "number": 19,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 16,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T6",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16372",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20615",
+      "displayNo": "020615",
+      "title": {
+        "original": "SMOKY THRILL",
+        "zhHans": null,
+        "romaji": "SMOKY THRILL",
+        "aliases": [
+          "SMOKY THRILL (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_ami",
+        "artist_local_765pro_iori",
+        "artist_local_765pro_azusa"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 29,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T7",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16408",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_5c8aa278a79b",
+      "displayNo": "765-068",
+      "title": {
+        "original": "チクタク",
+        "zhHans": null,
+        "romaji": "Tick-tack",
+        "aliases": [
+          "Tick-tack"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_miki",
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_yuki_new"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T8",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_8cf79cd544b5",
+      "displayNo": "765-069",
+      "title": {
+        "original": "おとなのはじまり",
+        "zhHans": null,
+        "romaji": "Otona no Hajimari",
+        "aliases": [
+          "Otona no Hajimari"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_ami_mami",
+        "artist_local_765pro_iori"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T9",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_e45c318ac406",
+      "displayNo": "765-070",
+      "title": {
+        "original": "I'm so free!",
+        "zhHans": null,
+        "romaji": "I'm so free!",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_miki",
+        "artist_local_765pro_azusa",
+        "artist_local_765pro_takane"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T10",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20598",
+      "displayNo": "020598",
+      "title": {
+        "original": "マリオネットの心",
+        "zhHans": null,
+        "romaji": "Marionette no Kokoro",
+        "aliases": [
+          "Marionette no Kokoro",
+          "マリオネットの心 (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_miki"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 22,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T11",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16398",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_e21f1b6a32d8",
+      "displayNo": "765-072",
+      "title": {
+        "original": "見つめて",
+        "zhHans": null,
+        "romaji": "Mitsumete",
+        "aliases": [
+          "Mitsumete"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_yuki_new",
+        "artist_local_765pro_takane"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T12",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_a2fc14cf3366",
+      "displayNo": "765-073",
+      "title": {
+        "original": "Honey Heartbeat",
+        "zhHans": null,
+        "romaji": "Honey Heartbeat",
+        "aliases": [
+          "Honey Heartbeat (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_mami"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T13",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_7ee581a2f17c",
+      "displayNo": "765-074",
+      "title": {
+        "original": "Little Match Girl",
+        "zhHans": null,
+        "romaji": "Little Match Girl",
+        "aliases": [
+          "Little Match Girl (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_chihaya",
+        "artist_local_765pro_yuki_new"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T14",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_51836",
+      "displayNo": "051836",
+      "title": {
+        "original": "edeN",
+        "zhHans": null,
+        "romaji": "edeN",
+        "aliases": [
+          "edeN(M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_miki",
+        "artist_local_765pro_yuki_new",
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_takane"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_22181",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2012
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 19,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38073-D2-T15",
+          "url": "https://columbia.jp/idolmaster/COCX-38073.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "26969",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_216d75c2fbbe",
+      "displayNo": "765-076",
+      "title": {
+        "original": "思い出をありがとう",
+        "zhHans": null,
+        "romaji": "Omoide o Arigatou",
+        "aliases": [
+          "Omoide o Arigatou",
+          "思い出をありがとう (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_azusa",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T1",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_d55cbdcc07f9",
+      "displayNo": "765-077",
+      "title": {
+        "original": "まっすぐ",
+        "zhHans": null,
+        "romaji": "Massugu",
+        "aliases": [
+          "Massugu",
+          "まっすぐ (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_yuki_old",
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_azusa"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T2",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20583",
+      "displayNo": "020583",
+      "title": {
+        "original": "ふるふるフューチャー☆",
+        "zhHans": null,
+        "romaji": "Furufuru Future☆",
+        "aliases": [
+          "Furufuru Future☆"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_miki"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 21,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T3",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16385",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20618",
+      "displayNo": "020618",
+      "title": {
+        "original": "隣に…",
+        "zhHans": null,
+        "romaji": "Tonari ni...",
+        "aliases": [
+          "Tonari ni..."
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_azusa"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_1000199",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2012
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 16,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T4",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "37695",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_1d22e2752d98",
+      "displayNo": "765-080",
+      "title": {
+        "original": "フタリの記憶",
+        "zhHans": null,
+        "romaji": "Futari no Kioku",
+        "aliases": [
+          "Futari no Kioku"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_iori"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T5",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20588",
+      "displayNo": "020588",
+      "title": {
+        "original": "いっぱいいっぱい",
+        "zhHans": null,
+        "romaji": "Ippai Ippai",
+        "aliases": [
+          "Ippai Ippai"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 24,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T6",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16389",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_b1c819f59f9a",
+      "displayNo": "765-082",
+      "title": {
+        "original": "メリー",
+        "zhHans": null,
+        "romaji": "Merry",
+        "aliases": [
+          "Merry"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_miki",
+        "artist_local_765pro_chihaya",
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_makoto"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T7",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_1c1be1b89528",
+      "displayNo": "765-083",
+      "title": {
+        "original": "いっしょ",
+        "zhHans": null,
+        "romaji": "Issho",
+        "aliases": [
+          "Issho"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_miki",
+        "artist_local_765pro_yayoi",
+        "artist_local_765pro_ami_mami",
+        "artist_local_765pro_azusa"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T8",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_6479789716d5",
+      "displayNo": "765-084",
+      "title": {
+        "original": "YES♪",
+        "zhHans": null,
+        "romaji": "YES♪",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_makoto"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T9",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_cfef8add4215",
+      "displayNo": "765-085",
+      "title": {
+        "original": "my song",
+        "zhHans": null,
+        "romaji": "my song",
+        "aliases": [
+          "my song (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_iori",
+        "artist_local_765pro_azusa"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T10",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_1e48f718fe67",
+      "displayNo": "765-086",
+      "title": {
+        "original": "サニー",
+        "zhHans": null,
+        "romaji": "Sunny",
+        "aliases": [
+          "Sunny"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_yuki_old",
+        "artist_local_765pro_ami_mami",
+        "artist_local_765pro_iori",
+        "artist_local_765pro_azusa",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T11",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_35251fbb0555",
+      "displayNo": "765-087",
+      "title": {
+        "original": "シャララ",
+        "zhHans": null,
+        "romaji": "Shalala",
+        "aliases": [
+          "Shalala"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_azusa",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T12",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20577",
+      "displayNo": "020577",
+      "title": {
+        "original": "ALRIGHT*",
+        "zhHans": null,
+        "romaji": "ALRIGHT*",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_yuki_new"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 20,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T13",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16381",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20590",
+      "displayNo": "020590",
+      "title": {
+        "original": "自転車",
+        "zhHans": null,
+        "romaji": "Jitensha",
+        "aliases": [
+          "Jitensha"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_makoto"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 23,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T14",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16391",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_4f08978b88c0",
+      "displayNo": "765-090",
+      "title": {
+        "original": "Large Size Party",
+        "zhHans": null,
+        "romaji": "Large Size Party",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_chihaya",
+        "artist_local_765pro_azusa",
+        "artist_local_765pro_takane"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D1-T15",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_f09a6ee995d4",
+      "displayNo": "765-091",
+      "title": {
+        "original": "チェリー",
+        "zhHans": null,
+        "romaji": "Cherry",
+        "aliases": [
+          "Cherry"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_yuki_old",
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_iori",
+        "artist_local_765pro_hibiki",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D2-T1",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_35eda2d57a3c",
+      "displayNo": "765-092",
+      "title": {
+        "original": "またね",
+        "zhHans": null,
+        "romaji": "Mata ne",
+        "aliases": [
+          "Mata ne",
+          "またね (M@STER VERSION)"
+        ]
+      },
+      "versionLabel": "M@STER VERSION",
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_765pro_yuki_old",
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_iori",
+        "artist_local_765pro_hibiki",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D2-T2",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20620",
+      "displayNo": "020620",
+      "title": {
+        "original": "笑って！",
+        "zhHans": null,
+        "romaji": "Waratte!",
+        "aliases": [
+          "Waratte!"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_haruka"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 13,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D2-T3",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16411",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20605",
+      "displayNo": "020605",
+      "title": {
+        "original": "眠り姫",
+        "zhHans": null,
+        "romaji": "Nemuri Hime",
+        "aliases": [
+          "Nemuri Hime"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_chihaya"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        },
+        {
+          "animeId": "anime_15129",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2014
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 34,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D2-T4",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16402",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "18512",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "amq_20614",
+      "displayNo": "020614",
+      "title": {
+        "original": "スマイル体操",
+        "zhHans": null,
+        "romaji": "Smile Taisou",
+        "aliases": [
+          "Smile Taisou"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_yayoi"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 25,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D2-T5",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16407",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_8527f26056d1",
+      "displayNo": "765-096",
+      "title": {
+        "original": "DIAMOND",
+        "zhHans": null,
+        "romaji": "DIAMOND",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_iori"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D2-T6",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_28701eee361b",
+      "displayNo": "765-097",
+      "title": {
+        "original": "YOU往MY進！",
+        "zhHans": null,
+        "romaji": "Youou Myshin!",
+        "aliases": [
+          "Youou Myshin!"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_ami"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D2-T7",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "imas765_aeff180e5ea1",
+      "displayNo": "765-098",
+      "title": {
+        "original": "LOVEオーダーメイド",
+        "zhHans": null,
+        "romaji": "LOVE Order Made",
+        "aliases": [
+          "LOVE Order Made"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D2-T8",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_20553",
+      "displayNo": "020553",
+      "title": {
+        "original": "MOONY",
+        "zhHans": null,
+        "romaji": "MOONY",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_miki",
+        "artist_local_765pro_chihaya",
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_azusa",
+        "artist_local_765pro_hibiki",
+        "artist_local_765pro_ritsuko"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12436",
+          "type": "ED",
+          "number": 5,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "已匹配歌名及演唱阵容的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 22,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D2-T9",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "16358",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100"
+      ]
+    },
+    {
+      "id": "imas765_7b00920ac621",
+      "displayNo": "765-100",
+      "title": {
+        "original": "約束",
+        "zhHans": null,
+        "romaji": "Yakusoku",
+        "aliases": [
+          "Yakusoku"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_chihaya"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_765pro",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "未取得可确认同名同阵容录音的AMQ指标；按缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "日本コロムビア（官方逐曲曲名、歌手与声优版本）",
+          "id": "COCX-38075-D2-T10",
+          "url": "https://columbia.jp/idolmaster/COCX-38075.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "765pro",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-7-765pro-100",
+        "project-related"
+      ]
     }
   ],
   "artists": [
@@ -38548,6 +45261,156 @@
         "Ruby Kurosawa",
         "Ai Furihata"
       ]
+    },
+    {
+      "id": "artist_local_765pro_haruka",
+      "name": "天海春香（CV.中村繪里子）",
+      "aliases": [
+        "天海春香",
+        "Eriko Nakamura"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_miki",
+      "name": "星井美希（CV.長谷川明子）",
+      "aliases": [
+        "星井美希",
+        "Akiko Hasegawa"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_chihaya",
+      "name": "如月千早（CV.今井麻美）",
+      "aliases": [
+        "如月千早",
+        "Asami Imai"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_yayoi",
+      "name": "高槻やよい（CV.仁後真耶子）",
+      "aliases": [
+        "高槻やよい",
+        "Mayako Nigo"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_yuki_old",
+      "name": "萩原雪歩（CV.長谷優里奈）",
+      "aliases": [
+        "萩原雪歩",
+        "Yurika Ochiai",
+        "萩原雪歩（CV.落合祐里香）",
+        "Yurina Hase"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_yuki_new",
+      "name": "萩原雪歩（CV.浅倉杏美）",
+      "aliases": [
+        "萩原雪歩",
+        "Azumi Asakura"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_makoto",
+      "name": "菊地真（CV.平田宏美）",
+      "aliases": [
+        "菊地真",
+        "Hiromi Hirata"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_ami",
+      "name": "双海亜美（CV.下田麻美）",
+      "aliases": [
+        "双海亜美",
+        "Asami Shimoda"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_mami",
+      "name": "双海真美（CV.下田麻美）",
+      "aliases": [
+        "双海真美",
+        "Asami Shimoda"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_ami_mami",
+      "name": "双海亜美/真美（CV.下田麻美）",
+      "aliases": [
+        "双海亜美/真美",
+        "Asami Shimoda"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_iori",
+      "name": "水瀬伊織（CV.釘宮理恵）",
+      "aliases": [
+        "水瀬伊織",
+        "Rie Kugimiya"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_azusa",
+      "name": "三浦あずさ（CV.たかはし智秋）",
+      "aliases": [
+        "三浦あずさ",
+        "Chiaki Takahashi"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_takane",
+      "name": "四条貴音（CV.原由実）",
+      "aliases": [
+        "四条貴音",
+        "Yumi Hara"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_hibiki",
+      "name": "我那覇響（CV.沼倉愛美）",
+      "aliases": [
+        "我那覇響",
+        "Manami Numakura"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_ritsuko",
+      "name": "秋月律子（CV.若林直美）",
+      "aliases": [
+        "秋月律子",
+        "Naomi Wakabayashi"
+      ]
+    },
+    {
+      "id": "artist_local_765pro_kotori",
+      "name": "音無小鳥（CV.滝田樹里）",
+      "aliases": [
+        "音無小鳥",
+        "Juri Takita"
+      ]
+    },
+    {
+      "id": "artist_5013",
+      "name": "765PRO ALLSTARS",
+      "aliases": []
+    },
+    {
+      "id": "artist_local_765pro_imas_allstars_plus",
+      "name": "IM@S ALLSTARS+",
+      "aliases": []
+    },
+    {
+      "id": "artist_local_765pro_imas_allstars_plus_plus",
+      "name": "IM@S ALLSTARS++",
+      "aliases": []
+    },
+    {
+      "id": "artist_local_765pro_imas_765pro_allstars",
+      "name": "IM@S 765PRO ALLSTARS",
+      "aliases": []
     }
   ],
   "anime": [
@@ -41754,6 +48617,36 @@
       "name": "幻日のヨハネ -SUNSHINE in the MIRROR-",
       "zhHans": null,
       "year": 2023
+    },
+    {
+      "id": "project_local_765pro",
+      "name": "アイドルマスター（765プロ音楽企画）",
+      "zhHans": null,
+      "year": null
+    },
+    {
+      "id": "anime_12436",
+      "name": "アイドルマスター",
+      "zhHans": null,
+      "year": 2011
+    },
+    {
+      "id": "anime_1000199",
+      "name": "アイドルマスター 特別編「765プロという物語」",
+      "zhHans": null,
+      "year": 2012
+    },
+    {
+      "id": "anime_15129",
+      "name": "THE IDOLM@STER MOVIE 輝きの向こう側へ！",
+      "zhHans": null,
+      "year": 2014
+    },
+    {
+      "id": "anime_22181",
+      "name": "アイドルマスター シャイニーフェスタ",
+      "zhHans": null,
+      "year": 2012
     }
   ]
 }

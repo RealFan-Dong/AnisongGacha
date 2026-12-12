@@ -1,0 +1,1 @@
+{"id":"template_collection","enabled":false,"title":"【模板】收集旋律","description":"收集 {target} 首 SR 及以上歌曲","icon":"🎤","category":"collection","hidden":false,"rule":{"kind":"collection","measure":"unique","filter":{"minRarity":"SR"}},"tiers":[{"id":"stage_1","target":3,"points":10}]}

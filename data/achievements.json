@@ -1,0 +1,34 @@
+[
+  {
+    "id": "song-renai-circulation",
+    "enabled": true,
+    "title": "1",
+    "description": "获得「恋愛サーキュレーション」",
+    "icon": "🎵",
+    "category": "collection",
+    "hidden": false,
+    "rule": {
+      "kind": "songSet",
+      "songIds": ["amq_7932"]
+    },
+    "tiers": [
+      { "id": "complete", "target": "all", "points": 5 }
+    ]
+  },
+  {
+    "id": "song-set-k-on",
+    "enabled": true,
+    "title": "轻音少女！",
+    "description": "获得「ふわふわ時間」和「Don't say \"lazy\"」，当前 {current} / {target} 首",
+    "icon": "🎸",
+    "category": "collection",
+    "hidden": false,
+    "rule": {
+      "kind": "songSet",
+      "songIds": ["amq_19861", "amq_8611"]
+    },
+    "tiers": [
+      { "id": "complete", "target": "all", "points": 20 }
+    ]
+  }
+]

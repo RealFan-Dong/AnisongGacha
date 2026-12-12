@@ -1,0 +1,20 @@
+{
+  "fetchedAt": "2026-12-11",
+  "sourceUrl": "https://raw.githubusercontent.com/xSardine/AMQ-Artists-DB/main/backEnd/app/data/Enhanced-AMQ-Database.sample.db",
+  "sourceBlobSha": "222a65e4f65b9190c7beae704049b826df2998f1",
+  "sha256": "169ee5d3fdcb80a8de9025dbaa33a322c05149f7dbde838b0a13512d4380b40f",
+  "rawRecords": 38344,
+  "distinctUpstreamSongIds": 34085,
+  "validDifficultyRecords": 38245,
+  "originalTitleRecords": 0,
+  "excludedRecords": 1079,
+  "candidateSongs": 33141,
+  "mergedUsageRecords": 4124,
+  "previewSongs": 36,
+  "officialPoolSongs": 0,
+  "verifiedSearchSongs": 0,
+  "artworkCoverage": 0,
+  "difficultyDirectionConfirmed": false,
+  "metadataRedistributionConfirmed": false,
+  "note": "该快照原文歌名全部缺失；难度方向与再发布条件尚未确认。候选库只供本地评估，正式入池为 0。预览名称有人工补齐但均未声称已通过双重搜索核验。"
+}

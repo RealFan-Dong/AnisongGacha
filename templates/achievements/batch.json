@@ -1,0 +1,1 @@
+{"id":"template_batch","enabled":false,"title":"【模板】一次相遇","description":"单次十连获得 {target} 张 SR 及以上卡片","icon":"✨","category":"draw","hidden":false,"rule":{"kind":"batch","batchSize":10,"filter":{"minRarity":"SR"}},"tiers":[{"id":"stage_1","target":2,"points":10}]}

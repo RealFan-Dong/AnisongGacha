@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "amq_73733",
+    "title": "アイドル",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_9310",
+    "title": "unravel",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_9675",
+    "title": "残酷な天使のテーゼ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_51101",
+    "title": "紅蓮華",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_19477",
+    "title": "only my railgun",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_21711",
+    "title": "紅蓮の弓矢",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_17881",
+    "title": "ブルーバード",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_71535",
+    "title": "KICK BACK",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_62317",
+    "title": "廻廻奇譚",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_17894",
+    "title": "シルエット",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_9220",
+    "title": "again",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24759",
+    "title": "青空のラプソディ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_71657",
+    "title": "祝福",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_69706",
+    "title": "喜劇",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_69705",
+    "title": "ミックスナッツ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_75023",
+    "title": "SPECIALZ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_76420",
+    "title": "Bling-Bang-Bang-Born",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23582",
+    "title": "Brave Shine",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_7898",
+    "title": "crossing field",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24378",
+    "title": "Catch the Moment",
+    "rarity": "SSR"
+  },
+  {
+    "id": "amq_23267",
+    "title": "シュガーソングとビターステップ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8577",
+    "title": "This game",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8862",
+    "title": "Redo",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8864",
+    "title": "STYX HELIX",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8371",
+    "title": "Departures ～あなたにおくるアイの歌～",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_10962",
+    "title": "奇跡の海",
+    "rarity": "N"
+  },
+  {
+    "id": "amq_18400",
+    "title": "さいごの果実",
+    "rarity": "N"
+  },
+  {
+    "id": "amq_11567",
+    "title": "Just be conscious",
+    "rarity": "N"
+  },
+  {
+    "id": "amq_9775",
+    "title": "Successful Mission",
+    "rarity": "R"
+  },
+  {
+    "id": "amq_16103",
+    "title": "ループ",
+    "rarity": "R"
+  },
+  {
+    "id": "amq_17478",
+    "title": "荒野流転",
+    "rarity": "R"
+  },
+  {
+    "id": "amq_16998",
+    "title": "Silly-Go-Round",
+    "rarity": "R"
+  },
+  {
+    "id": "amq_10175",
+    "title": "Give a reason",
+    "rarity": "SR"
+  },
+  {
+    "id": "amq_10227",
+    "title": "約束はいらない",
+    "rarity": "SR"
+  },
+  {
+    "id": "amq_14961",
+    "title": "翼はPleasure Line",
+    "rarity": "SR"
+  },
+  {
+    "id": "amq_9636",
+    "title": "ゆずれない願い",
+    "rarity": "SR"
+  },
+  {
+    "id": "amq_9645",
+    "title": "YOU GET TO BURNING",
+    "rarity": "SR"
+  },
+  {
+    "id": "amq_8169",
+    "title": "コネクト",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_17147",
+    "title": "God knows...",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_75499",
+    "title": "すずめ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8820",
+    "title": "Butter-Fly",
+    "rarity": "SSR"
+  },
+  {
+    "id": "amq_11860",
+    "title": "祝福",
+    "rarity": "SSR"
+  },
+  {
+    "id": "amq_66587",
+    "title": "Brave Shine",
+    "rarity": "SR"
+  },
+  {
+    "id": "amq_8919",
+    "title": "光るなら",
+    "rarity": "SSR"
+  },
+  {
+    "id": "amq_60036",
+    "title": "DADDY! DADDY! DO!",
+    "rarity": "SR"
+  },
+  {
+    "id": "amq_7932",
+    "title": "恋愛サーキュレーション",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_9045",
+    "title": "白金ディスコ",
+    "rarity": "SSR"
+  },
+  {
+    "id": "amq_19861",
+    "title": "ふわふわ時間",
+    "rarity": "SSR"
+  },
+  {
+    "id": "amq_8611",
+    "title": "Don't say \"lazy\"",
+    "rarity": "SSR"
+  },
+  {
+    "id": "amq_17146",
+    "title": "ハレ晴レユカイ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7688",
+    "title": "My Soul,Your Beats!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_9198",
+    "title": "Hacking to the Gate",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8370",
+    "title": "The Everlasting Guilty Crown",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_10013",
+    "title": "DUVET",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_9595",
+    "title": "Tank!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8484",
+    "title": "激動",
+    "rarity": "SR"
+  },
+  {
+    "id": "amq_17368",
+    "title": "COLORS",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_15845",
+    "title": "ALONES",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_15844",
+    "title": "Rolling star",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7708",
+    "title": "Re:Re:",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8986",
+    "title": "リライト",
+    "rarity": "SSR"
+  },
+  {
+    "id": "amq_8888",
+    "title": "遥か彼方",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8890",
+    "title": "GO!!!",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_17884",
+    "title": "Sign",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_9223",
+    "title": "Period",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_9228",
+    "title": "瞬間センチメンタル",
+    "rarity": "SSR"
+  },
+  {
+    "id": "amq_9225",
+    "title": "嘘",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8983",
+    "title": "メリッサ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7825",
+    "title": "Flyers",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23684",
+    "title": "狂乱 Hey Kids!!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_22799",
+    "title": "aLIEz",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_25055",
+    "title": "Sincerely",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_40108",
+    "title": "Violet Snow",
+    "rarity": "SSR"
+  },
+  {
+    "id": "amq_9268",
+    "title": "resonance",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_49896",
+    "title": "RESISTER",
+    "rarity": "SSR"
+  },
+  {
+    "id": "amq_48538",
+    "title": "ADAMAS",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8300",
+    "title": "IGNITE",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_63420",
+    "title": "怪物",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_75588",
+    "title": "勇者",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_71645",
+    "title": "青春コンプレックス",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8172",
+    "title": "THE HERO !! ～怒れる拳に火をつけろ～",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_9230",
+    "title": "Deal with the devil",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_7686",
+    "title": "99",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_69405",
+    "title": "チキチキバンバン",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_50131",
+    "title": "チカっとチカ千花っ♡",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24460",
+    "title": "History Maker",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8316",
+    "title": "What's up, people?!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24556",
+    "title": "ピースサイン",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_20854",
+    "title": "departure!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8863",
+    "title": "Paradisus-Paradoxum",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_48966",
+    "title": "不可思議のカルテ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8696",
+    "title": "Theme for Panty & Stocking",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_78660",
+    "title": "オトノケ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_53025",
+    "title": "お願いマッスル",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24086",
+    "title": "THE DAY",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_9676",
+    "title": "FLY ME TO THE MOON",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8315",
+    "title": "the WORLD",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23600",
+    "title": "愛のプリズン",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_50469",
+    "title": "静寂のアポストル",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_49179",
+    "title": "ラブ・ドラマティック",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_20728",
+    "title": "空想メソロギヰ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_9839",
+    "title": "CHA-LA HEAD-CHA-LA",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_52312",
+    "title": "インフェルノ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_44116",
+    "title": "Grand Blue",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_18224",
+    "title": "だんご大家族",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_7698",
+    "title": "ジョジョ ～その血の運命～",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_7817",
+    "title": "午夜の待ち合わせ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_49277",
+    "title": "Touch off",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24557",
+    "title": "空に歌えば",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_22984",
+    "title": "青春サツバツ論",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_22608",
+    "title": "Let Me Hear",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8941",
+    "title": "夢灯籠",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8395",
+    "title": "LILIUM",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_11741",
+    "title": "ウィーアー!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_33296",
+    "title": "KISS OF DEATH (Produced by HYDE)",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24670",
+    "title": "Los! Los! Los!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_18969",
+    "title": "プレパレード",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_9344",
+    "title": "ぼなぺてぃーと♡S",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8040",
+    "title": "Clattanoia",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_7699",
+    "title": "BLOODY STREAM",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_69335",
+    "title": "よふかしのうた",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_76636",
+    "title": "LEveL",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_63843",
+    "title": "僕の戦争",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_49094",
+    "title": "カワキヲアメク",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_47752",
+    "title": "君のせい",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23355",
+    "title": "くちづけDiamond",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_22379",
+    "title": "STAND PROUD",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_21908",
+    "title": "database",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_17361",
+    "title": "空色デイズ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8610",
+    "title": "Cagayake! GIRLS",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_7700",
+    "title": "ROUNDABOUT",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24384",
+    "title": "ヒトリゴト",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_46135",
+    "title": "Red Swan",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_16868",
+    "title": "ひぐらしのなく頃に",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_78151",
+    "title": "シカ色デイズ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_56098",
+    "title": "Wild Side",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_40459",
+    "title": "Black Rover",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23414",
+    "title": "Bravely You",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_10234",
+    "title": "魔訶不思議アドベンチャー!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_13599",
+    "title": "ペガサス幻想",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_61916",
+    "title": "Memento",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_59632",
+    "title": "TOP -Japanese ver.-",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_49239",
+    "title": "五等分の気持ち",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_48536",
+    "title": "Rightfully",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_43660",
+    "title": "VORACITY",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24747",
+    "title": "TOMORROW",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24669",
+    "title": "JINGO JUNGLE",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24009",
+    "title": "LAY YOUR HANDS ON ME",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_20842",
+    "title": "凶夢伝染",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_61787",
+    "title": "センチメートル",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_69892",
+    "title": "GIRI GIRI",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_57577",
+    "title": "Easy Breezy",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_49821",
+    "title": "99.9",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_45525",
+    "title": "Nameless Story",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_33185",
+    "title": "SHINY DAYS",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23779",
+    "title": "アイデンティティ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23632",
+    "title": "かくしん的☆めたまるふぉ～ぜっ!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_21712",
+    "title": "自由の翼",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_20170",
+    "title": "One Reason",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_20020",
+    "title": "God only knows 第三幕",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_17818",
+    "title": "もってけ!セーラーふく",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_9286",
+    "title": "青い栞",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8707",
+    "title": "ユキトキ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_7904",
+    "title": "Let Me Be With You",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_39450",
+    "title": "フィクション",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_49154",
+    "title": "RISE",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_38359",
+    "title": "ODD FUTURE",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23804",
+    "title": "fantastic dreamer",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23281",
+    "title": "希望の唄",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23048",
+    "title": "熱情のスペクトラム",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_20475",
+    "title": "oath sign",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_18970",
+    "title": "silky heart",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_22353",
+    "title": "イマジネーション",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_62084",
+    "title": "Realize",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_58013",
+    "title": "Black Catcher",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_49459",
+    "title": "火炎",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_45724",
+    "title": "Make my story",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24906",
+    "title": "かなしいうれしい",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24839",
+    "title": "Deep in Abyss",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23455",
+    "title": "心臓を捧げよ!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_12896",
+    "title": "ゲゲゲの鬼太郎",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23429",
+    "title": "MY GENERATION",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_17838",
+    "title": "お婿ルンバ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_47913",
+    "title": "ちび☆デビ! あいっ!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_11939",
+    "title": "ルパン三世 その1",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_17833",
+    "title": "恋のミノル伝説",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8578",
+    "title": "おねがい☆すにゃいぱー",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_12863",
+    "title": "ぼくドラえもん",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_11114",
+    "title": "ユルユルでDE-O!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_21498",
+    "title": "没落貴族のためのてーきゅう",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_78939",
+    "title": "うまぴょい伝説",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_11647",
+    "title": "ハム太郎とっとこうた",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_12862",
+    "title": "ドラえもんのうた",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_11108",
+    "title": "パカッポでGO!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_70248",
+    "title": "堕天",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_75558",
+    "title": "クリプトニンジャ咲耶",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_11942",
+    "title": "ルパン三世 その3",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_81774",
+    "title": "The Story of Us",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_53026",
+    "title": "マッチョアネーム？",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_56083",
+    "title": "しばいぬ子さんのうた",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_11213",
+    "title": "デビルマンのうた",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_12957",
+    "title": "ボクはマコについてゆく",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24730",
+    "title": "宇宙からやってきたにゃんぼー",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_59961",
+    "title": "ハム太郎とっとこうた～ノリノリでちゅ～",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_76520",
+    "title": "まんまる ボクがドラえもん",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8299",
+    "title": "ガヴリールの数え歌",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_43501",
+    "title": "ミッション！健・康・第・イチ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_45595",
+    "title": "Dark Sun...",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_45600",
+    "title": "Sis puella magica!",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_76860",
+    "title": "カランコロンの歌",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_81403",
+    "title": "IRIS OUT",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_9581",
+    "title": "ガッチャマンの歌",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_20869",
+    "title": "キルミーのベイベー！",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23318",
+    "title": "モンスター・ハイ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_56167",
+    "title": "夢をかなえてドラえもん",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_58175",
+    "title": "乙女のルートはひとつじゃない！",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_7764",
+    "title": "ブラック★ロックシューター",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_18973",
+    "title": "ホーリーナイト",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_70063",
+    "title": "気分上々↑↑",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_10245",
+    "title": "WE GOTTA POWER",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_22348",
+    "title": "ニャースのパーティ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_24226",
+    "title": "COOLEST",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_57647",
+    "title": "イこうぜ☆パラダイス",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_62565",
+    "title": "恋のうた (feat. 由崎司)",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_7821",
+    "title": "Gun's & Roses",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_80002",
+    "title": "Mirage",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8325",
+    "title": "裏切りの夕焼け",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8495",
+    "title": "battlecry",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_10310",
+    "title": "めざせポケモンマスター",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_10441",
+    "title": "微笑みの爆弾",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_25041",
+    "title": "カーストルーム",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_49928",
+    "title": "メグルモノ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_50924",
+    "title": "異世界かるてっと",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_10155",
+    "title": "ムーンライト伝説",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_11747",
+    "title": "ウィーアー！～7人の麦わら海賊団篇",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_19610",
+    "title": "Snow fairy",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23927",
+    "title": "とってもサファリ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23983",
+    "title": "Bye Bye YESTERDAY",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_38931",
+    "title": "Super Driver",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_47795",
+    "title": "Fly Me to the Star",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_61630",
+    "title": "Contradiction",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_66926",
+    "title": "愛のシュプリーム！",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_71495",
+    "title": "SOUVENIR",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_80145",
+    "title": "Theme of New PANTY & STOCKING",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_82799",
+    "title": "フライディ・チャイナタウン",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8369",
+    "title": "My Dearest",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8544",
+    "title": "to the beginning",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8920",
+    "title": "七色シンフォニー",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_9200",
+    "title": "スカイクラッドの観測者",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_19478",
+    "title": "LEVEL5 -judgelight-",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8128",
+    "title": "境界の彼方",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_12950",
+    "title": "魔法使いサリーのうた",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_22134",
+    "title": "メニメニマニマニ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_23397",
+    "title": "ファッとして桃源郷",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_33329",
+    "title": "MAN HUMAN",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_34140",
+    "title": "GO CRY GO",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_47598",
+    "title": "Fighting Gold",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_63080",
+    "title": "LOST IN PARADISE",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_64317",
+    "title": "色香水",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_64409",
+    "title": "旅人の唄",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_65443",
+    "title": "PINK BLOOD",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_67814",
+    "title": "残響散歌",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_68650",
+    "title": "旅人の唄〜帰郷〜",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_73996",
+    "title": "青のすみか",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_77999",
+    "title": "ファタール",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_79962",
+    "title": "革命道中",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_8317",
+    "title": "アルミナ",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_19112",
+    "title": "まるかいて地球",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_34405",
+    "title": "働くお兄さん",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_13187",
+    "title": "サスケ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_13949",
+    "title": "ひみつのアッコちゃん",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_21798",
+    "title": "The Other self",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_22283",
+    "title": "ぬふっとてーきゅうポトラッチ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23049",
+    "title": "Seven Deadly Sins",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23142",
+    "title": "ジョジョ その血の記憶～end of THE WORLD～",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23322",
+    "title": "Hey World",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_37635",
+    "title": "ファティマ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_45219",
+    "title": "燃えてヒーロー",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_46181",
+    "title": "UNION",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_50449",
+    "title": "Kiss Me",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_17837",
+    "title": "男の生き様",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_17831",
+    "title": "俺の忘れ物",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_11109",
+    "title": "オラはにんきもの",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_11136",
+    "title": "ママとのお約束条項の歌",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_12872",
+    "title": "まる顔のうた",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_59962",
+    "title": "ハム太郎とっとこうた 2005",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_13786",
+    "title": "ニャースのうた",
+    "rarity": "LR"
+  },
+  {
+    "id": "amq_53144",
+    "title": "Good Morning World!",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_55966",
+    "title": "しずくちゃん音頭",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_70617",
+    "title": "HOLLOW HUNGER",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7709",
+    "title": "それは小さな光のような",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_77105",
+    "title": "Nobody",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7899",
+    "title": "INNOCENCE",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8073",
+    "title": "君じゃなきゃダメみたい",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_10340",
+    "title": "前向きロケット団！",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_12406",
+    "title": "マジンガーZ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_12611",
+    "title": "ベイビーフィリックスのテーマ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_20305",
+    "title": "ヒャダインのじょーじょーゆーじょー",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_20943",
+    "title": "Can Do",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_22380",
+    "title": "Walk Like An Egyptian",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_24128",
+    "title": "Crazy Noisy Bizarre Town",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_24534",
+    "title": "ヒカリアレ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_49382",
+    "title": "燃えてヒーロー（中学生編アレンジ）",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_52033",
+    "title": "MUKANJYO",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_66368",
+    "title": "ぷっちみくパーチナィ！",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_68939",
+    "title": "The Rumbling",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_70921",
+    "title": "1",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_76531",
+    "title": "晴る",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_80986",
+    "title": "異世界こんちぇると",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8297",
+    "title": "ガヴリールドロップキック",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8541",
+    "title": "No pain, No game",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_13414",
+    "title": "魔法使いサリー",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_15509",
+    "title": "イヤンなっちゃう節",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_19586",
+    "title": "冒険でしょでしょ？",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23225",
+    "title": "無能",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23862",
+    "title": "Raise your flag",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_65363",
+    "title": "目覚めの唄",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8075",
+    "title": "シリウス",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_9001",
+    "title": "僕らは今のなかで",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_12526",
+    "title": "アンパンマンたいそう",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_20304",
+    "title": "ヒャダインのカカカタ☆カタオモイ-C",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_21728",
+    "title": "Never Say Never",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23701",
+    "title": "Qunka!",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_25004",
+    "title": "GAMERS!",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_51170",
+    "title": "FAITH",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_73734",
+    "title": "メフィスト",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_75655",
+    "title": "ふた子のモンチッチのうた",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_77104",
+    "title": "Abyss",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_77386",
+    "title": "雑踏、僕らの街",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7845",
+    "title": "エクストラ・マジック・アワー",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_79065",
+    "title": "ReawakeR",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8619",
+    "title": "KABANERI OF THE IRON FORTRESS",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_9222",
+    "title": "ゴールデンタイムラバー",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_9224",
+    "title": "レイン",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_71627",
+    "title": "HIGHEST",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_78741",
+    "title": "NOX LUX",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_9048",
+    "title": "オレンジミント",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_10132",
+    "title": "愛をとりもどせ！！",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_11755",
+    "title": "ウィーゴー!",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_11930",
+    "title": "ルパン三世のテーマ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_15840",
+    "title": "＊～アスタリスク～",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_17144",
+    "title": "恋のミクル伝説",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_20296",
+    "title": "Magia",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_21435",
+    "title": "Sparkling Daydream",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_22713",
+    "title": "Trigger",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_22985",
+    "title": "自力本願レボリューション",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23805",
+    "title": "ちいさな冒険者",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_24087",
+    "title": "HEROES",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_25058",
+    "title": "My Hero",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_50893",
+    "title": "ポノック短編劇場のテーマ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_51690",
+    "title": "憧憬と屍の道",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_57547",
+    "title": "きっと青春が聞こえる",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_60948",
+    "title": "The Great Pretender",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_63651",
+    "title": "Long shot",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_65794",
+    "title": "インパーフェクト",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_65890",
+    "title": "Cry Baby",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_75602",
+    "title": "花になって",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_76545",
+    "title": "あーーっす！",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7691",
+    "title": "一番の宝物",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7730",
+    "title": "HIGHSCHOOL OF THE DEAD",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7923",
+    "title": "旅の途中",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8041",
+    "title": "L.L.L.",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8865",
+    "title": "Stay Alive",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_10736",
+    "title": "鉄腕アトム",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_16774",
+    "title": "緋色の空",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_17328",
+    "title": "First kiss",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_18318",
+    "title": "しずくの森からこんにちは",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_22113",
+    "title": "CLICK",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7929",
+    "title": "staple stable",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7934",
+    "title": "君の知らない物語",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8076",
+    "title": "ambiguous",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_12523",
+    "title": "勇気りんりん",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_16884",
+    "title": "Red fraction",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_20857",
+    "title": "HUNTING FOR YOUR DREAM",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_21719",
+    "title": "デート・ア・ライブ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_22701",
+    "title": "Liar Mask",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23982",
+    "title": "QUESTION",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_24148",
+    "title": "ツッパリくんvs関取マン",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_34284",
+    "title": "YOUTHFUL ~from Studio Yamato~",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_35684",
+    "title": "theater D",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7930",
+    "title": "帰り道",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_65911",
+    "title": "Avid",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_70660",
+    "title": "花の塔",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_71637",
+    "title": "メイド大回転",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_74125",
+    "title": "ソングオブザデッド",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_78740",
+    "title": "Reweave",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8968",
+    "title": "全力☆Summer!",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_11742",
+    "title": "Believe",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_16975",
+    "title": "曇天",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_19190",
+    "title": "立ち上がリーヨ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_19856",
+    "title": "GO! GO! MANIAC",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_22190",
+    "title": "シドニア",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_22279",
+    "title": "地獄の沙汰も君次第",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_24131",
+    "title": "Great Days",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_49295",
+    "title": "コノユビトマレ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_55676",
+    "title": "Magical Babyrinth",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_59379",
+    "title": "Ready to",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_75193",
+    "title": "Anytime Anywhere",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8318",
+    "title": "絶望ビリー",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_21430",
+    "title": "神様はじめました",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_56273",
+    "title": "三原色",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_11090",
+    "title": "さんぽ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_11092",
+    "title": "となりのトトロ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_12521",
+    "title": "アンパンマンのマーチ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_14680",
+    "title": "鳥の詩",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_18232",
+    "title": "崖の上のポニョ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_18464",
+    "title": "未来は僕等の手の中",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_19612",
+    "title": "ft.",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_20933",
+    "title": "Trip -innocent of D-",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_20944",
+    "title": "RIMFIRE",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_21799",
+    "title": "変幻自在のマジカルスター",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_22255",
+    "title": "The♡World's♡End",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23452",
+    "title": "GATE～それは暁のように～",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23487",
+    "title": "B地区戦隊SOX",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_24285",
+    "title": "風ノ唄",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_25056",
+    "title": "みちしるべ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_35683",
+    "title": "STRAIGHT BET",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_55706",
+    "title": "TIT FOR TAT",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_64449",
+    "title": "VIVID VICE",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_70338",
+    "title": "ALIVE",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_75581",
+    "title": "クラクラ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7654",
+    "title": "Out of Control",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8321",
+    "title": "CORE PRIDE",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_9043",
+    "title": "perfect slumbers",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_9661",
+    "title": "翔べ！ガンダム",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_10519",
+    "title": "宇宙戦艦ヤマト",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_10026",
+    "title": "サクラサク",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_11293",
+    "title": "DAN DAN 心魅かれてく",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_15952",
+    "title": "HIT IN THE USA",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_16866",
+    "title": "桜キッス",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_21790",
+    "title": "太陽曰く燃えよカオス",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_22040",
+    "title": "pupa",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_24510",
+    "title": "DREAM×SCRAMBLE!",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_25069",
+    "title": "Here",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_48535",
+    "title": "スパッと！スパイ＆スパイス",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_58273",
+    "title": "異世界ショータイム",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_64381",
+    "title": "Storyteller",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_67708",
+    "title": "BOY",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_71536",
+    "title": "CHAINSAW BLOOD",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_73508",
+    "title": "Love is Show",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_77593",
+    "title": "Growing Up",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7824",
+    "title": "ニッポン笑顔百景",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_7858",
+    "title": "gravityWall",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_79134",
+    "title": "BOW AND ARROW",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8892",
+    "title": "ノーボーイ・ノークライ",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8948",
+    "title": "X.U.",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_58339",
+    "title": "スターマーカー",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_10316",
+    "title": "ライバル！",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_15731",
+    "title": "スクランブル",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_15851",
+    "title": "chAngE",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_16582",
+    "title": "disillusion",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_19857",
+    "title": "Utauyo!!MIRACLE",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_20860",
+    "title": "表裏一体",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_22540",
+    "title": "MASAYUME CHASING",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_22700",
+    "title": "Skyreach",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23686",
+    "title": "ボタン",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_24748",
+    "title": "おうちに帰りたい",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_39785",
+    "title": "旅の左手、最果ての右手",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_50808",
+    "title": "裏切り者のレクイエム",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_62626",
+    "title": "快眠！安眠！スヤリスト生活",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_65450",
+    "title": "ないない",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_66851",
+    "title": "アンダンテに恋をして！",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_67950",
+    "title": "見えないからね!?",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_70217",
+    "title": "シャル・ウィ・ダンス？",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_71381",
+    "title": "This Fffire",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_73512",
+    "title": "W●RK",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8301",
+    "title": "courage",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8579",
+    "title": "オラシオン",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_8994",
+    "title": "どんなときもずっと",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_9221",
+    "title": "ホログラム",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_16746",
+    "title": "The Sore Feet Song",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_16971",
+    "title": "Pray",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_20729",
+    "title": "Dead END",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23266",
+    "title": "Hello,world!",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23275",
+    "title": "Punky Funky Love",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_23378",
+    "title": "ふ・れ・ん・ど・し・た・い",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_25036",
+    "title": "打上花火",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_33632",
+    "title": "鏡面の波",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_55496",
+    "title": "ポラリス",
+    "rarity": "UR"
+  },
+  {
+    "id": "amq_64419",
+    "title": "優しい彗星",
+    "rarity": "UR"
+  }
+]

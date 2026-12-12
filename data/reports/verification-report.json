@@ -1,0 +1,96 @@
+{
+  "checkedAt": "2026-12-12",
+  "approved": 37,
+  "pending": [
+    {
+      "id": "amq_8169",
+      "title": "コネクト",
+      "reason": "原始录音与 reformare 重录版需进一步消歧"
+    },
+    {
+      "id": "amq_17147",
+      "title": "God knows...",
+      "reason": "艺人署名、版本或原曲检索证据尚未完成复核"
+    },
+    {
+      "id": "amq_75499",
+      "title": "Suzume",
+      "reason": "艺人署名、版本或原曲检索证据尚未完成复核"
+    },
+    {
+      "id": "amq_8820",
+      "title": "Butter-Fly",
+      "reason": "艺人署名、版本或原曲检索证据尚未完成复核"
+    },
+    {
+      "id": "amq_11860",
+      "title": "祝福",
+      "reason": "Love Hina 同名曲，不是 YOASOBI；正确版本另用 amq_71657"
+    },
+    {
+      "id": "amq_66587",
+      "title": "Brave Shine",
+      "reason": "Rieko・Slick 同名曲，不是 Aimer；正确版本另用 amq_23582"
+    },
+    {
+      "id": "amq_8919",
+      "title": "光るなら",
+      "reason": "艺人署名、版本或原曲检索证据尚未完成复核"
+    },
+    {
+      "id": "amq_60036",
+      "title": "DADDY! DADDY! DO!",
+      "reason": "艺人署名、版本或原曲检索证据尚未完成复核"
+    },
+    {
+      "id": "amq_7932",
+      "title": "恋愛サーキュレーション",
+      "reason": "艺人署名、版本或原曲检索证据尚未完成复核"
+    },
+    {
+      "id": "amq_9045",
+      "title": "白金ディスコ",
+      "reason": "艺人署名、版本或原曲检索证据尚未完成复核"
+    },
+    {
+      "id": "amq_19861",
+      "title": "ふわふわ時間",
+      "reason": "不同主唱及用途版本未厘清"
+    },
+    {
+      "id": "amq_8611",
+      "title": "Don't say \"lazy\"",
+      "reason": "艺人署名、版本或原曲检索证据尚未完成复核"
+    },
+    {
+      "id": "amq_17146",
+      "title": "ハレ晴レユカイ",
+      "reason": "艺人署名、版本或原曲检索证据尚未完成复核"
+    }
+  ],
+  "extraPending": [
+    {
+      "id": "amq_10555",
+      "title": "指輪",
+      "reason": "歌名单独搜索主要为首饰信息"
+    },
+    {
+      "id": "amq_19373",
+      "title": "SONIC BOOM",
+      "reason": "歌名单独搜索主要为其他作品"
+    },
+    {
+      "id": "amq_10380",
+      "title": "WILL",
+      "reason": "歌名单独搜索未找到米倉千尋版本"
+    }
+  ],
+  "counts": {
+    "LR": 18,
+    "UR": 6,
+    "SSR": 1,
+    "SR": 5,
+    "R": 4,
+    "N": 3
+  }
+}

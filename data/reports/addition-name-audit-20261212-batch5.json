@@ -1,0 +1,6053 @@
+{
+  "checkedAt": "2026-12-12",
+  "batch": 5,
+  "beforeSongs": 380,
+  "addedSongs": 100,
+  "afterSongs": 480,
+  "method": "每首检索歌名与艺人，优先使用动画、唱片公司及艺人官网，辅以授权发行目录、歌ネット、ORICON和ANN主题曲资料。全部动画关联展开为日文或正式原文，保留季数/版本信息。名称核对与音源检索核验分开记录。",
+  "selection": "从本地AMQ候选中选择尚未收录且有OP/ED用途的100首，排除已有ID及原名/罗马字/别名重复，优先可核对原名的常见歌曲；沿用原有辨识指标中位数与固定评级阈值。",
+  "ratingRules": {
+    "version": "amq-recognition-20261212-v1",
+    "directionConfirmed": true,
+    "thresholds": {
+      "LR": 72,
+      "UR": 52.5,
+      "SSR": 38,
+      "SR": 27,
+      "R": 21
+    },
+    "missingRarity": "R",
+    "calibrationSongs": 33111,
+    "calibrationCandidates": 33141,
+    "sourceDate": "2026-12-11",
+    "directionEvidence": "https://stats.anisongdb.com/",
+    "note": "统计页 Easiest OP 前五值 92,91,91,90,89；Hardest OP 为 1,2,3,4,4。直接使用原值。基线为去重候选的有效记录中位数。采样人群、窗口及逐条更新时间未披露，不代表实时热度。"
+  },
+  "rarities": {
+    "LR": 0,
+    "UR": 100,
+    "SSR": 0,
+    "SR": 0,
+    "R": 0,
+    "N": 0
+  },
+  "titleNamesChanged": 56,
+  "newArtists": [
+    {
+      "id": "artist_13915",
+      "before": "Ton Tokoton Staff Ichidou",
+      "after": "とんとことんスタッフ一同",
+      "evidenceUrls": [
+        "https://akibamaidwar.com/music"
+      ]
+    },
+    {
+      "id": "artist_1414",
+      "before": "Folder5",
+      "after": "Folder5",
+      "evidenceUrls": [
+        "https://www.oricon.co.jp/prof/8395/products/45569/1/",
+        "https://contents.oricon.co.jp/prof/8395/products/45569/1/"
+      ]
+    },
+    {
+      "id": "artist_3901",
+      "before": "DOES",
+      "after": "DOES",
+      "evidenceUrls": [
+        "https://contents.oricon.co.jp/prof/341512/products/762086/1/",
+        "https://www.oricon.co.jp/news/55793/full/"
+      ]
+    },
+    {
+      "id": "artist_4760",
+      "before": "T-Pistonz",
+      "after": "T-Pistonz",
+      "evidenceUrls": [
+        "https://avex.jp/t-pistonz/movie/index_4.html",
+        "https://avex.jp/t-pistonz/news/080926_303.html"
+      ]
+    },
+    {
+      "id": "artist_5887",
+      "before": "Jigoku no Sata All Stars",
+      "after": "地獄の沙汰オールスターズ",
+      "evidenceUrls": [
+        "https://junsaitomusic.com/works/post/159",
+        "https://www.oricon.co.jp/prof/603900/products/1055439/1/"
+      ]
+    },
+    {
+      "id": "artist_6625",
+      "before": "Karen Aoki",
+      "after": "青木カレン",
+      "evidenceUrls": [
+        "https://jojo-animation.com/du/music/op3.html",
+        "https://www.oricon.co.jp/prof/684430/rank/single/"
+      ]
+    },
+    {
+      "id": "artist_6107",
+      "before": "Daisuke Hasegawa",
+      "after": "ハセガワダイスケ",
+      "evidenceUrls": [
+        "https://jojo-animation.com/du/music/op3.html",
+        "https://www.oricon.co.jp/prof/684430/rank/single/"
+      ]
+    },
+    {
+      "id": "artist_6597",
+      "before": "JUNNA",
+      "after": "JUNNA",
+      "evidenceUrls": [
+        "https://www.kakegurui-anime.com/discography/detail.php?id=1016184",
+        "https://contents.oricon.co.jp/prof/682035/products/1306448/1/"
+      ]
+    },
+    {
+      "id": "artist_1844",
+      "before": "DA PUMP",
+      "after": "DA PUMP",
+      "evidenceUrls": [
+        "https://dapump.jp/news/detail.php?id=1076201",
+        "https://dapump.jp/news/detail.php?id=1077111"
+      ]
+    },
+    {
+      "id": "artist_5732",
+      "before": "Sumire Morohoshi",
+      "after": "諸星すみれ",
+      "evidenceUrls": [
+        "https://bna-anime.com/music/",
+        "https://backdropbomb.jp/news/20200409120041/",
+        "https://www.uta-net.com/anime/news/news.php?id=359"
+      ]
+    },
+    {
+      "id": "artist_5582",
+      "before": "Hanae",
+      "after": "ハナエ",
+      "evidenceUrls": [
+        "https://www.tms-e.co.jp/alltitles/2010s/672101.html",
+        "https://www.universal-music.co.jp/hanae/news/2014-12-16/"
+      ]
+    },
+    {
+      "id": "artist_6983",
+      "before": "PELICAN FANCLUB",
+      "after": "PELICAN FANCLUB",
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/PELICANFANCLUB/discography/buy/KSCL-3222",
+        "https://www.sonymusic.co.jp/artist/PELICANFANCLUB/discography/buy/KSCL-3223"
+      ]
+    },
+    {
+      "id": "artist_963",
+      "before": "Azumi Inoue",
+      "after": "井上あずみ",
+      "evidenceUrls": [
+        "https://www.tkma.co.jp/jpop_release_detail/hisaishi.html?rid=13141",
+        "https://www.tkma.co.jp/release_detail/id%3D13141"
+      ]
+    },
+    {
+      "id": "artist_215",
+      "before": "Suginami Jidou Gasshou-dan",
+      "after": "杉並児童合唱団",
+      "evidenceUrls": [
+        "https://www.tkma.co.jp/jpop_release_detail/hisaishi.html?rid=13141",
+        "https://www.tkma.co.jp/release_detail/id%3D13141"
+      ]
+    },
+    {
+      "id": "artist_4405",
+      "before": "Fujioka Fujimaki",
+      "after": "藤岡藤巻",
+      "evidenceUrls": [
+        "https://www.yamahamusic.co.jp/s/ymc/discography/451",
+        "https://www.ghibli.jp/works/ponyo/",
+        "https://www.waltdisneystudios.jp/studio/ghibli/0870"
+      ]
+    },
+    {
+      "id": "artist_4406",
+      "before": "Nozomi Oohashi",
+      "after": "大橋のぞみ",
+      "evidenceUrls": [
+        "https://www.yamahamusic.co.jp/s/ymc/discography/451",
+        "https://www.ghibli.jp/works/ponyo/",
+        "https://www.waltdisneystudios.jp/studio/ghibli/0870"
+      ]
+    },
+    {
+      "id": "artist_4494",
+      "before": "Kaiji with Red Bonchiris",
+      "after": "カイジwithレッどぼんチリーず",
+      "evidenceUrls": [
+        "https://store.vap.co.jp/syousai.asp?item=VPCG-84868"
+      ]
+    },
+    {
+      "id": "artist_5238",
+      "before": "Larval Stage Planning",
+      "after": "Larval Stage Planning",
+      "evidenceUrls": [
+        "https://www.ivesound.jp/discography/larval-stage-planning/trip-innocent-of-d/",
+        "https://lantis.jp/artist/LSP/"
+      ]
+    },
+    {
+      "id": "artist_6355",
+      "before": "SOX",
+      "after": "SOX",
+      "evidenceUrls": [
+        "https://www.kingrecords.co.jp/cs/g/gKICM-3293/",
+        "https://artist.cdjournal.com/d/-/4115041143"
+      ]
+    },
+    {
+      "id": "artist_7751",
+      "before": "Who-ya Extended",
+      "after": "Who-ya Extended",
+      "evidenceUrls": [
+        "https://jujutsukaisen.jp/music/1st_02.php",
+        "https://www.sonymusic.co.jp/artist/wyxt/info/524970"
+      ]
+    },
+    {
+      "id": "artist_13736",
+      "before": "Ado",
+      "after": "Ado",
+      "evidenceUrls": [
+        "https://www.universal-music.co.jp/ado/news/2023-10-05/",
+        "https://www.universal-music.co.jp/ado/news/2023-09-25/"
+      ]
+    },
+    {
+      "id": "artist_5366",
+      "before": "Nothing's Carved In Stone",
+      "after": "Nothing's Carved In Stone",
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/ncis/info/416351",
+        "https://www.sonymusic.co.jp/artist/ncis/info/419171"
+      ]
+    },
+    {
+      "id": "artist_84",
+      "before": "Kou Ikeda",
+      "after": "池田鴻",
+      "evidenceUrls": [
+        "https://www.uta-net.com/user/search/anime_list_2.html?tno=1015",
+        "https://www.uta-net.com/song/3279/?target=arranger"
+      ]
+    },
+    {
+      "id": "artist_39",
+      "before": "Isao Sasaki",
+      "after": "ささきいさお",
+      "evidenceUrls": [
+        "https://columbia.jp/prod-info/COCX-37273/",
+        "https://www.uta-net.com/user/search/anime_list_2.html?tno=374",
+        "https://www.uta-net.com/user/search/anime_list_2.html?tno=10001"
+      ]
+    },
+    {
+      "id": "artist_1154",
+      "before": "FIELD OF VIEW",
+      "after": "FIELD OF VIEW",
+      "evidenceUrls": [
+        "https://field-of-view.jp/news-20260205-05c5/",
+        "https://field-of-view.jp/%E3%80%902026-3-11%E3%80%91%E3%81%9D%E3%81%97%E3%81%A6%E3%80%82/"
+      ]
+    },
+    {
+      "id": "artist_3413",
+      "before": "BEAT CRUSADERS",
+      "after": "BEAT CRUSADERS",
+      "evidenceUrls": [
+        "https://www.beatcrusaders.net/bio/bio.html",
+        "https://www.sonymusic.co.jp/Music/Info/beatcrusaders/bio/bio.html"
+      ]
+    },
+    {
+      "id": "artist_3343",
+      "before": "Chieko Kawabe",
+      "after": "河辺千恵子",
+      "evidenceUrls": [
+        "https://api.uta-net.com/song/38163/",
+        "https://artist.cdjournal.com/d/sakura-kiss/4106021175"
+      ]
+    },
+    {
+      "id": "artist_5380",
+      "before": "Ushiro kara Haiyori-tai G",
+      "after": "後ろから這いより隊G",
+      "evidenceUrls": [
+        "https://akihata.jp/works/music/7903/",
+        "https://www.tv-tokyo.co.jp/anime/nyaruko/sp/music/index.html"
+      ]
+    },
+    {
+      "id": "artist_5799",
+      "before": "Ibuki Kido",
+      "after": "木戸衣吹",
+      "evidenceUrls": [
+        "https://www.anisil.com/animes/3179-pupa"
+      ]
+    },
+    {
+      "id": "artist_5800",
+      "before": "Erii Yamazaki",
+      "after": "山崎エリイ",
+      "evidenceUrls": [
+        "https://www.anisil.com/animes/3179-pupa"
+      ]
+    },
+    {
+      "id": "artist_5138",
+      "before": "AiRI",
+      "after": "AiRI",
+      "evidenceUrls": [
+        "https://airi-hightone.net/",
+        "https://www.arte-refact.com/works/6959/"
+      ]
+    },
+    {
+      "id": "artist_7425",
+      "before": "Tsukikage",
+      "after": "ツキカゲ",
+      "evidenceUrls": [
+        "https://releasethespyce.com/products/cd/oped.php",
+        "https://www.uta-net.com/user/search/anime_list_2.html?tno=13516"
+      ]
+    },
+    {
+      "id": "artist_8637",
+      "before": "Vaundy",
+      "after": "Vaundy",
+      "evidenceUrls": [
+        "https://chainsawman.dog/tvseries/music/",
+        "https://www.chainsawman.dog/tvseries/music/"
+      ]
+    },
+    {
+      "id": "artist_10119",
+      "before": "Reni Takagi",
+      "after": "高城れに",
+      "evidenceUrls": [
+        "https://kaguya.love/music/opening.html",
+        "https://www.sonymusic.co.jp/Music/Info/masayukisuzuki/loveisshow/"
+      ]
+    },
+    {
+      "id": "artist_local_momokurotei_ichimon",
+      "before": "桃黒亭一門",
+      "after": "桃黒亭一門",
+      "evidenceUrls": [
+        "https://www.momoclo.net/archives/discography/%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E7%AC%91%E9%A1%94%E7%99%BE%E6%99%AF-%E6%A1%83%E9%BB%92%E4%BA%AD%E4%B8%80%E9%96%80",
+        "https://www.kingrecords.co.jp/cs/g/gKICM-3252/"
+      ]
+    },
+    {
+      "id": "artist_local_sawanohiroyuki_nzk_tielle_gemie",
+      "before": "SawanoHiroyuki[nZk]:Tielle & Gemie",
+      "after": "SawanoHiroyuki[nZk]:Tielle & Gemie",
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/sawanohiroyukinzk/discography/VVCL-1032",
+        "https://www.sh-nzk.net/artist/sawanohiroyukinzk/info/478345"
+      ]
+    },
+    {
+      "id": "artist_2407",
+      "before": "STANCE PUNKS",
+      "after": "STANCE PUNKS",
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/StancePunks/discography/ESCL-5002?bcRefId=70002469_ESCL-5002_02SFL",
+        "https://www.tv-tokyo.co.jp/anime/naruto2002/goods/cd_0504.html"
+      ]
+    },
+    {
+      "id": "artist_local_sawanohiroyuki_nzk_gemie",
+      "before": "SawanoHiroyuki[nZk]:Gemie",
+      "after": "SawanoHiroyuki[nZk]:Gemie",
+      "evidenceUrls": [
+        "https://www.sh-nzk.net/artist/sawanohiroyukinzk/info/450875",
+        "https://www.uta-net.com/user/search/anime_list_2.html?tno=11278"
+      ]
+    },
+    {
+      "id": "artist_3360",
+      "before": "UNSCANDAL",
+      "after": "UNSCANDAL",
+      "evidenceUrls": [
+        "https://mediaarts-db.artmuseums.go.jp/id/C10972",
+        "https://horie-yui.com/discography/single.html"
+      ]
+    },
+    {
+      "id": "artist_3418",
+      "before": "miwa",
+      "after": "miwa",
+      "evidenceUrls": [
+        "https://sp-m.mu-mo.net/music/4269442/",
+        "https://www.uta-net.com/user/writer/news_kekka_listen.html?id=2149"
+      ]
+    },
+    {
+      "id": "artist_3771",
+      "before": "Sachi Tainaka",
+      "after": "タイナカサチ",
+      "evidenceUrls": [
+        "https://www.nbcuni.co.jp/rondorobe/anime/staynight/item/cd.html"
+      ]
+    },
+    {
+      "id": "artist_1058",
+      "before": "Yuzu",
+      "after": "ゆず",
+      "evidenceUrls": [
+        "https://www.toysfactory.co.jp/sp/artist/yuzu/disco/1030",
+        "https://www.toysfactory.co.jp/sp/artist/yuzu/disco/1029"
+      ]
+    },
+    {
+      "id": "artist_329",
+      "before": "BoA",
+      "after": "BoA",
+      "evidenceUrls": [
+        "https://avex.jp/boa/news/detail.php?id=1008528",
+        "https://www.oricon.co.jp/prof/270150/lyrics/128339/"
+      ]
+    },
+    {
+      "id": "artist_6326",
+      "before": "PENGUIN RESEARCH",
+      "after": "PENGUIN RESEARCH",
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/penguinresearch/discography/buy/SECL-1978",
+        "https://www.sonymusic.co.jp/artist/penguinresearch/info/469260"
+      ]
+    },
+    {
+      "id": "artist_7395",
+      "before": "ReoNa",
+      "after": "ReoNa",
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/ReoNa/info/527816",
+        "https://www.sonymusic.co.jp/artist/ReoNa/info/529127"
+      ]
+    },
+    {
+      "id": "artist_3699",
+      "before": "Franz Ferdinand",
+      "after": "Franz Ferdinand",
+      "evidenceUrls": [
+        "https://eiga.com/news/20220708/3/"
+      ]
+    },
+    {
+      "id": "artist_7695",
+      "before": "millennium parade",
+      "after": "millennium parade",
+      "evidenceUrls": [
+        "https://www.kronekodow.com/news_detail.php?id=7463&r_page=9",
+        "https://www.kronekodow.com/news_detail.php?id=7504&r_page=9"
+      ]
+    },
+    {
+      "id": "artist_2335",
+      "before": "Ringo Sheena",
+      "after": "椎名林檎",
+      "evidenceUrls": [
+        "https://www.kronekodow.com/news_detail.php?id=7463&r_page=9",
+        "https://www.kronekodow.com/news_detail.php?id=7504&r_page=9"
+      ]
+    },
+    {
+      "id": "artist_4441",
+      "before": "Haruka Tomatsu",
+      "after": "戸松遥",
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/SMCL-369?bcRefId=70005303_SMCL-369_01VFL",
+        "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/buy/SMCL-369"
+      ]
+    },
+    {
+      "id": "artist_4247",
+      "before": "NICO Touches the Walls",
+      "after": "NICO Touches the Walls",
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/nicotouchesthewalls/discography/KSCL-1438",
+        "https://bigiphealthcheck.oricon.co.jp/prof/386109/products/826673/1/"
+      ]
+    },
+    {
+      "id": "artist_3830",
+      "before": "Ally Kerr",
+      "after": "Ally Kerr",
+      "evidenceUrls": [
+        "https://artist.cdjournal.com/d/the-sore-feet-song/4105081853"
+      ]
+    },
+    {
+      "id": "artist_3324",
+      "before": "Tommy heavenly⁶",
+      "after": "Tommy heavenly⁶",
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/Tommyheavenly6/profile/",
+        "https://www.sonymusic.co.jp/artist/Tommyheavenly6/discography/SEJL-90"
+      ]
+    },
+    {
+      "id": "artist_3387",
+      "before": "Faylan",
+      "after": "飛蘭",
+      "evidenceUrls": [
+        "https://www.faylan.jp/disco/026/index.html"
+      ]
+    },
+    {
+      "id": "artist_6311",
+      "before": "Gakuen Seikatsu-bu",
+      "after": "学園生活部",
+      "evidenceUrls": [
+        "https://gakkougurashi.com/news/index00250000.html",
+        "https://gakkougurashi.com/news/index00180000.html"
+      ]
+    },
+    {
+      "id": "artist_5976",
+      "before": "DAOKO",
+      "after": "DAOKO",
+      "evidenceUrls": [
+        "https://daoko.jp/discography/daoko-3rd-single%E3%80%8E%E6%89%93%E4%B8%8A%E8%8A%B1%E7%81%AB%E3%80%8F/",
+        "https://daoko.jp/discography/%E6%8B%9D%E5%95%93%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E3%81%95%E3%82%88%E3%81%86%E3%81%AA%E3%82%89%E9%85%8D%E4%BF%A1%E9%99%90%E5%AE%9A%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9/"
+      ]
+    },
+    {
+      "id": "artist_6819",
+      "before": "YURiKA",
+      "after": "YURiKA",
+      "evidenceUrls": [
+        "https://www.toho-ent.co.jp/actor/1127",
+        "https://www.land-of-the-lustrous.com/music/op.html"
+      ]
+    },
+    {
+      "id": "artist_6318",
+      "before": "BLUE ENCOUNT",
+      "after": "BLUE ENCOUNT",
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/BLUEENCOUNT/discography/buy/KSCL-3202",
+        "https://heroaca.com/music/music_4th/"
+      ]
+    }
+  ],
+  "newAnime": [
+    {
+      "id": "anime_23089",
+      "before": "86 Eighty-Six",
+      "after": "８６―エイティシックス―",
+      "year": 2021,
+      "evidenceUrls": [
+        "https://anime-86.com/music/ed/",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23089"
+      ]
+    },
+    {
+      "id": "anime_24481",
+      "before": "86 Eighty-Six",
+      "after": "８６―エイティシックス―（第2クール）",
+      "year": 2021,
+      "evidenceUrls": [
+        "https://anime-86.com/music/ed/",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24481"
+      ]
+    },
+    {
+      "id": "anime_25104",
+      "before": "Lycoris Recoil",
+      "after": "リコリス・リコイル",
+      "year": 2022,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25104"
+      ]
+    },
+    {
+      "id": "anime_32964",
+      "before": "Lycoris Recoil: Friends Are Thieves of Time.",
+      "after": "『リコリス・リコイル』Friends are thieves of time.",
+      "year": 2025,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=32964"
+      ]
+    },
+    {
+      "id": "anime_25911",
+      "before": "Akiba Meido Sensou",
+      "after": "アキバ冥途戦争",
+      "year": 2022,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25911"
+      ]
+    },
+    {
+      "id": "anime_26825",
+      "before": "Zom 100: Zombie ni Naru made ni Shitai 100 no Koto",
+      "after": "ゾン100～ゾンビになるまでにしたい100のこと～",
+      "year": 2023,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26825"
+      ]
+    },
+    {
+      "id": "anime_19022",
+      "before": "Aho-Girl",
+      "after": "アホガール",
+      "year": 2017,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19022"
+      ]
+    },
+    {
+      "id": "anime_3206",
+      "before": "One Piece: Nejimaki-jima no Bouken",
+      "after": "ワンピース ねじまき島の冒険",
+      "year": 2001,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3206"
+      ]
+    },
+    {
+      "id": "anime_3709",
+      "before": "One Piece: Umi no Heso no Daibouken",
+      "after": "ワンピース TVスペシャル 海のヘソの大冒険篇",
+      "year": 2000,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3709"
+      ]
+    },
+    {
+      "id": "anime_6236",
+      "before": "Gintama",
+      "after": "銀魂",
+      "year": 2006,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6236"
+      ]
+    },
+    {
+      "id": "anime_12835",
+      "before": "Gintama'",
+      "after": "銀魂’",
+      "year": 2011,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12835"
+      ]
+    },
+    {
+      "id": "anime_10236",
+      "before": "Inazuma Eleven",
+      "after": "イナズマイレブン",
+      "year": 2008,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10236"
+      ]
+    },
+    {
+      "id": "anime_17234",
+      "before": "Inazuma Eleven: Choujigen Dream Match",
+      "after": "イナズマイレブン 超次元ドリームマッチ",
+      "year": 2014,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17234"
+      ]
+    },
+    {
+      "id": "anime_16149",
+      "before": "Sidonia no Kishi: Dai-kyuu Wakusei Seneki",
+      "after": "シドニアの騎士 第九惑星戦役",
+      "year": 2015,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16149"
+      ]
+    },
+    {
+      "id": "anime_15496",
+      "before": "Sidonia no Kishi",
+      "after": "シドニアの騎士",
+      "year": 2014,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15496"
+      ]
+    },
+    {
+      "id": "anime_23512",
+      "before": "Sidonia no Kishi: Ai Tsumugu Hoshi",
+      "after": "シドニアの騎士 あいつむぐほし",
+      "year": 2021,
+      "evidenceUrls": [
+        "https://sidonia-anime.jp/",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23512"
+      ]
+    },
+    {
+      "id": "anime_15573",
+      "before": "Hoozuki no Reitetsu",
+      "after": "鬼灯の冷徹",
+      "year": 2014,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15573"
+      ]
+    },
+    {
+      "id": "anime_19364",
+      "before": "Hoozuki no Reitetsu",
+      "after": "鬼灯の冷徹 第弐期",
+      "year": 2017,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19364"
+      ]
+    },
+    {
+      "id": "anime_21988",
+      "before": "Hoozuki no Reitetsu",
+      "after": "鬼灯の冷徹 OAD",
+      "year": 2019,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21988"
+      ]
+    },
+    {
+      "id": "anime_21927",
+      "before": "Mairimashita! Iruma-kun",
+      "after": "魔入りました！入間くん",
+      "year": 2019,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21927"
+      ]
+    },
+    {
+      "id": "anime_22924",
+      "before": "BNA",
+      "after": "BNA ビー・エヌ・エー",
+      "year": 2020,
+      "evidenceUrls": [
+        "https://bna-anime.com/music/",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22924"
+      ]
+    },
+    {
+      "id": "anime_14441",
+      "before": "Kamisama Hajimemashita",
+      "after": "神様はじめました",
+      "year": 2012,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14441"
+      ]
+    },
+    {
+      "id": "anime_16346",
+      "before": "Kamisama Hajimemashita",
+      "after": "神様はじめました 過去編",
+      "year": 2013,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16346"
+      ]
+    },
+    {
+      "id": "anime_22942",
+      "before": "Dr. Stone: Stone Wars",
+      "after": "Dr.STONE STONE WARS",
+      "year": 2021,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22942"
+      ]
+    },
+    {
+      "id": "anime_534",
+      "before": "Tonari no Totoro",
+      "after": "となりのトトロ",
+      "year": 1988,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=534"
+      ]
+    },
+    {
+      "id": "anime_20523",
+      "before": "Soreike! Anpanman: Anpanman to Yukai na Nakama-tachi",
+      "after": "それいけ!アンパンマン アンパンマンとゆかいな仲間たち",
+      "year": 1992,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20523"
+      ]
+    },
+    {
+      "id": "anime_20524",
+      "before": "Soreike! Anpanman: Anpanman to Happy Otanjoubi",
+      "after": "それいけ!アンパンマン アンパンマンとハッピーおたんじょう日",
+      "year": 1995,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20524"
+      ]
+    },
+    {
+      "id": "anime_15123",
+      "before": "Eiga Soreike! Anpanman: Tobase! Kibou no Handkerchief",
+      "after": "それいけ!アンパンマン とばせ!希望のハンカチ",
+      "year": 2013,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15123"
+      ]
+    },
+    {
+      "id": "anime_2480",
+      "before": "Air",
+      "after": "AIR",
+      "year": 2004,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2480"
+      ]
+    },
+    {
+      "id": "anime_4093",
+      "before": "Air",
+      "after": "劇場版AIR",
+      "year": 2005,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4093"
+      ]
+    },
+    {
+      "id": "anime_5428",
+      "before": "Air in Summer",
+      "after": "AIR イン サマー",
+      "year": 2005,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=5428"
+      ]
+    },
+    {
+      "id": "anime_7814",
+      "before": "Gake no Ue no Ponyo",
+      "after": "崖の上のポニョ",
+      "year": 2008,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7814"
+      ]
+    },
+    {
+      "id": "anime_8550",
+      "before": "Gyakkyou Burai Kaiji",
+      "after": "逆境無頼カイジ",
+      "year": 2007,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=8550"
+      ]
+    },
+    {
+      "id": "anime_12435",
+      "before": "Gyakkyou Burai Kaiji: Hakairoku-hen",
+      "after": "逆境無頼カイジ 破戒録篇",
+      "year": 2011,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12435"
+      ]
+    },
+    {
+      "id": "anime_13558",
+      "before": "High School DxD",
+      "after": "ハイスクールD×D",
+      "year": 2012,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13558"
+      ]
+    },
+    {
+      "id": "anime_15548",
+      "before": "Golden Time",
+      "after": "ゴールデンタイム",
+      "year": 2013,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15548"
+      ]
+    },
+    {
+      "id": "anime_16679",
+      "before": "Gate: Jieitai Kanochi nite, Kaku Tatakaeri",
+      "after": "GATE(ゲート) 自衛隊 彼の地にて、斯く戦えり",
+      "year": 2015,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16679"
+      ]
+    },
+    {
+      "id": "anime_16731",
+      "before": "Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai",
+      "after": "下ネタという概念が存在しない退屈な世界",
+      "year": 2015,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16731"
+      ]
+    },
+    {
+      "id": "anime_18072",
+      "before": "Tales of Zestiria the X",
+      "after": "テイルズ オブ ゼスティリア ザ クロス",
+      "year": 2016,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18072"
+      ]
+    },
+    {
+      "id": "anime_18918",
+      "before": "Tales of Zestiria the X",
+      "after": "テイルズ オブ ゼスティリア ザ クロス 第2期",
+      "year": 2017,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18918"
+      ]
+    },
+    {
+      "id": "anime_22376",
+      "before": "Gekijouban Violet Evergarden",
+      "after": "劇場版 ヴァイオレット・エヴァーガーデン",
+      "year": 2020,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22376"
+      ]
+    },
+    {
+      "id": "anime_22213",
+      "before": "Shinchou Yuusha: Kono Yuusha ga Ore Tueee Kuse ni Shinchou Sugiru",
+      "after": "慎重勇者 ～この勇者が俺TUEEEくせに慎重すぎる～",
+      "year": 2019,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22213"
+      ]
+    },
+    {
+      "id": "anime_26746",
+      "before": "Spy × Family",
+      "after": "SPY×FAMILY Season 2",
+      "year": 2023,
+      "evidenceUrls": [
+        "https://www.universal-music.co.jp/ado/news/2023-10-05/",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26746"
+      ]
+    },
+    {
+      "id": "anime_14195",
+      "before": "Psycho-Pass",
+      "after": "PSYCHO-PASS サイコパス",
+      "year": 2012,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14195"
+      ]
+    },
+    {
+      "id": "anime_12210",
+      "before": "Ao no Exorcist",
+      "after": "青の祓魔師",
+      "year": 2011,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12210"
+      ]
+    },
+    {
+      "id": "anime_14954",
+      "before": "Nekomonogatari (Kuro)",
+      "after": "猫物語（黒）",
+      "year": 2012,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14954"
+      ]
+    },
+    {
+      "id": "anime_46",
+      "before": "Kidou Senshi Gundam",
+      "after": "機動戦士ガンダム",
+      "year": 1979,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=46"
+      ]
+    },
+    {
+      "id": "anime_338",
+      "before": "Uchuu Senkan Yamato",
+      "after": "宇宙戦艦ヤマト",
+      "year": 1974,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=338"
+      ]
+    },
+    {
+      "id": "anime_1199",
+      "before": "Uchuu Senkan Yamato 2",
+      "after": "宇宙戦艦ヤマト2",
+      "year": 1978,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1199"
+      ]
+    },
+    {
+      "id": "anime_1200",
+      "before": "Uchuu Senkan Yamato 3",
+      "after": "宇宙戦艦ヤマト3",
+      "year": 1980,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1200"
+      ]
+    },
+    {
+      "id": "anime_3751",
+      "before": "Uchuu Senkan Yamato",
+      "after": "宇宙戦艦ヤマト",
+      "year": 1977,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3751"
+      ]
+    },
+    {
+      "id": "anime_13776",
+      "before": "Uchuu Senkan Yamato 2199",
+      "after": "宇宙戦艦ヤマト2199",
+      "year": 2012,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13776"
+      ]
+    },
+    {
+      "id": "anime_16187",
+      "before": "Uchuu Senkan Yamato 2199: Tsuioku no Koukai",
+      "after": "宇宙戦艦ヤマト2199「追憶の航海」",
+      "year": 2014,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16187"
+      ]
+    },
+    {
+      "id": "anime_24448",
+      "before": "Uchuu Senkan Yamato 2205: Aratanaru Tabidachi",
+      "after": "宇宙戦艦ヤマト2205 新たなる旅立ち",
+      "year": 2021,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24448"
+      ]
+    },
+    {
+      "id": "anime_25145",
+      "before": "Yamato yo Towa ni: Rebel 3199",
+      "after": "ヤマトよ永遠に REBEL3199",
+      "year": 2024,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25145"
+      ]
+    },
+    {
+      "id": "anime_168",
+      "before": "Love Hina",
+      "after": "ラブひな",
+      "year": 2000,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=168"
+      ]
+    },
+    {
+      "id": "anime_866",
+      "before": "Love Hina Haru Special: Kimi Sakura Chiru Nakare!!",
+      "after": "ラブひな 春スペシャル ～キミサクラチルナカレ!!～",
+      "year": 2001,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=866"
+      ]
+    },
+    {
+      "id": "anime_616",
+      "before": "Dragon Ball GT",
+      "after": "ドラゴンボールGT",
+      "year": 1996,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=616"
+      ]
+    },
+    {
+      "id": "anime_2400",
+      "before": "Dragon Ball: Saikyou e no Michi",
+      "after": "ドラゴンボール 最強への道",
+      "year": 1996,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2400"
+      ]
+    },
+    {
+      "id": "anime_4308",
+      "before": "Dragon Ball GT: Goku Gaiden! Yuuki no Akashi wa Suushinchuu",
+      "after": "ドラゴンボールGT 悟空外伝！勇気の証は四星球",
+      "year": 1997,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4308"
+      ]
+    },
+    {
+      "id": "anime_4404",
+      "before": "BECK: Mongolian Chop Squad",
+      "after": "BECK",
+      "year": 2004,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4404"
+      ]
+    },
+    {
+      "id": "anime_6122",
+      "before": "Ouran Koukou Host Club",
+      "after": "桜蘭高校ホスト部",
+      "year": 2006,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6122"
+      ]
+    },
+    {
+      "id": "anime_13719",
+      "before": "Haiyore! Nyaruko-san",
+      "after": "這いよれ！ニャル子さん",
+      "year": 2012,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13719"
+      ]
+    },
+    {
+      "id": "anime_16604",
+      "before": "Haiyore! Nyaruko-san F",
+      "after": "這いよれ！ニャル子さんF",
+      "year": 2015,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16604"
+      ]
+    },
+    {
+      "id": "anime_15248",
+      "before": "Pupa",
+      "after": "pupa",
+      "year": 2014,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15248"
+      ]
+    },
+    {
+      "id": "anime_18413",
+      "before": "Keijo!!!!!!!!",
+      "after": "競女!!!!!!!!",
+      "year": 2016,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18413"
+      ]
+    },
+    {
+      "id": "anime_19762",
+      "before": "Mahoutsukai no Yome",
+      "after": "魔法使いの嫁",
+      "year": 2017,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19762"
+      ]
+    },
+    {
+      "id": "anime_20595",
+      "before": "Release the Spyce",
+      "after": "RELEASE THE SPYCE",
+      "year": 2018,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20595"
+      ]
+    },
+    {
+      "id": "anime_22549",
+      "before": "Isekai Quartet 2",
+      "after": "異世界かるてっと2",
+      "year": 2020,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22549"
+      ]
+    },
+    {
+      "id": "anime_23358",
+      "before": "Tensei shitara Slime Datta Ken",
+      "after": "転生したらスライムだった件 第2期",
+      "year": 2021,
+      "evidenceUrls": [
+        "https://true.lantis.jp/news/news-release/2847/",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23358"
+      ]
+    },
+    {
+      "id": "anime_24246",
+      "before": "Ousama Ranking",
+      "after": "王様ランキング",
+      "year": 2021,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24246"
+      ]
+    },
+    {
+      "id": "anime_26193",
+      "before": "Ousama Ranking: Yuuki no Takarabako",
+      "after": "王様ランキング 勇気の宝箱",
+      "year": 2023,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26193"
+      ]
+    },
+    {
+      "id": "anime_26033",
+      "before": "Kaguya-sama wa Kokurasetai: First Kiss wa Owaranai",
+      "after": "かぐや様は告らせたい-ファーストキッスは終わらない-",
+      "year": 2022,
+      "evidenceUrls": [
+        "https://kaguya.love/music/opening.html",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26033"
+      ]
+    },
+    {
+      "id": "anime_25730",
+      "before": "Kono Subarashii Sekai ni Shukufuku o! 3",
+      "after": "この素晴らしい世界に祝福を！3",
+      "year": 2024,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25730"
+      ]
+    },
+    {
+      "id": "anime_14207",
+      "before": "Joshiraku",
+      "after": "じょしらく",
+      "year": 2012,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14207"
+      ]
+    },
+    {
+      "id": "anime_18943",
+      "before": "Re:Creators",
+      "after": "Re:CREATORS",
+      "year": 2017,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18943"
+      ]
+    },
+    {
+      "id": "anime_28262",
+      "before": "Medalist",
+      "after": "メダリスト",
+      "year": 2025,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=28262"
+      ]
+    },
+    {
+      "id": "anime_16357",
+      "before": "Owari no Seraph",
+      "after": "終わりのセラフ",
+      "year": 2015,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16357"
+      ]
+    },
+    {
+      "id": "anime_22265",
+      "before": "Boku no Hero Academia",
+      "after": "僕のヒーローアカデミア 第4期",
+      "year": 2019,
+      "evidenceUrls": [
+        "https://heroaca.com/music/music_4th/",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22265"
+      ]
+    },
+    {
+      "id": "anime_23572",
+      "before": "Boku no Hero Academia: Ikinokore! Kesshi no Survival Kunren",
+      "after": "僕のヒーローアカデミア 生き残れ！決死のサバイバル訓練",
+      "year": 2020,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23572"
+      ]
+    },
+    {
+      "id": "anime_830",
+      "before": "Pocket Monsters: Maboroshi no Pokemon Lugia Bakutan",
+      "after": "ポケットモンスター 幻のポケモンルギア爆誕",
+      "year": 1999,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=830"
+      ]
+    },
+    {
+      "id": "anime_4114",
+      "before": "School Rumble",
+      "after": "スクールランブル",
+      "year": 2004,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4114"
+      ]
+    },
+    {
+      "id": "anime_5957",
+      "before": "School Rumble: Ichi Gakki Hoshuu",
+      "after": "スクールランブルOVA一学期補習",
+      "year": 2005,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=5957"
+      ]
+    },
+    {
+      "id": "anime_9814",
+      "before": "School Rumble: San Gakki",
+      "after": "スクールランブル三学期",
+      "year": 2008,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=9814"
+      ]
+    },
+    {
+      "id": "anime_5394",
+      "before": "Fate/stay night",
+      "after": "Fate/stay night",
+      "year": 2005,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=5394"
+      ]
+    },
+    {
+      "id": "anime_15112",
+      "before": "Hunter x Hunter: The Last Mission",
+      "after": "ハンター X ハンター: ザ・ラスト・ミッション",
+      "year": 2013,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15112"
+      ]
+    },
+    {
+      "id": "anime_15799",
+      "before": "Fairy Tail",
+      "after": "FAIRY TAIL（第2期）",
+      "year": 2014,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15799"
+      ]
+    },
+    {
+      "id": "anime_16917",
+      "before": "ReLIFE",
+      "after": "ReLIFE",
+      "year": 2016,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16917"
+      ]
+    },
+    {
+      "id": "anime_20461",
+      "before": "ReLIFE",
+      "after": "ReLIFE 完結編",
+      "year": 2018,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20461"
+      ]
+    },
+    {
+      "id": "anime_23362",
+      "before": "Maou-jou de Oyasumi",
+      "after": "魔王城でおやすみ",
+      "year": 2020,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23362"
+      ]
+    },
+    {
+      "id": "anime_23751",
+      "before": "Shadows House",
+      "after": "シャドーハウス",
+      "year": 2021,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23751"
+      ]
+    },
+    {
+      "id": "anime_24156",
+      "before": "Mieruko-chan",
+      "after": "見える子ちゃん",
+      "year": 2021,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24156"
+      ]
+    },
+    {
+      "id": "anime_24715",
+      "before": "Shadows House 2nd Season",
+      "after": "シャドーハウス 2nd Season",
+      "year": 2022,
+      "evidenceUrls": [
+        "https://shadowshouse-anime.com/music/op.html",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24715"
+      ]
+    },
+    {
+      "id": "anime_25775",
+      "before": "Cyberpunk: Edgerunners",
+      "after": "サイバーパンク エッジランナーズ",
+      "year": 2022,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25775"
+      ]
+    },
+    {
+      "id": "anime_23963",
+      "before": "Jigokuraku",
+      "after": "地獄楽",
+      "year": 2023,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23963"
+      ]
+    },
+    {
+      "id": "anime_5923",
+      "before": "Mushishi",
+      "after": "蟲師",
+      "year": 2005,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=5923"
+      ]
+    },
+    {
+      "id": "anime_14996",
+      "before": "Gekijouban Gintama Kanketsu-hen: Yorozuya yo Eien Nare",
+      "after": "劇場版 銀魂 完結篇 万事屋よ永遠なれ",
+      "year": 2013,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14996"
+      ]
+    },
+    {
+      "id": "anime_16343",
+      "before": "Kuroko no Basuke",
+      "after": "黒子のバスケ 第3期",
+      "year": 2015,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16343"
+      ]
+    },
+    {
+      "id": "anime_16603",
+      "before": "Gakkou Gurashi!",
+      "after": "がっこうぐらし！",
+      "year": 2015,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16603"
+      ]
+    },
+    {
+      "id": "anime_19481",
+      "before": "Uchiage Hanabi, Shita kara Miru ka? Yoko kara Miru ka?",
+      "after": "打ち上げ花火、下から見るか？横から見るか？",
+      "year": 2017,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19481"
+      ]
+    },
+    {
+      "id": "anime_19614",
+      "before": "Houseki no Kuni",
+      "after": "宝石の国",
+      "year": 2017,
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19614"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "id": "amq_7930",
+      "beforeTitle": "Kaerimichi",
+      "title": "帰り道",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_3765",
+          "name": "加藤英美里",
+          "evidenceUrls": [
+            "https://akihata.jp/works/music/53570/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_17938",
+          "type": "OP",
+          "number": 3,
+          "animeYear": 2016,
+          "name": "暦物語",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17938"
+          ]
+        },
+        {
+          "animeId": "anime_10196",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2009,
+          "name": "化物語",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10196"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 67.5,
+      "evidenceUrls": [
+        "https://www.monogatari-series.com/digitalmusic/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_65911",
+      "beforeTitle": "Avid",
+      "title": "Avid",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_local_sawanohiroyuki_nzk_mizuki",
+          "name": "SawanoHiroyuki[nZk]:mizuki",
+          "evidenceUrls": [
+            "https://www.sh-nzk.net/discography/DFCL-2082"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_23089",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2021,
+          "name": "８６―エイティシックス―",
+          "evidenceUrls": [
+            "https://anime-86.com/music/ed/",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23089"
+          ]
+        },
+        {
+          "animeId": "anime_24481",
+          "type": "ED",
+          "number": 2,
+          "animeYear": 2021,
+          "name": "８６―エイティシックス―（第2クール）",
+          "evidenceUrls": [
+            "https://anime-86.com/music/ed/",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24481"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 67,
+      "evidenceUrls": [
+        "https://anime-86.com/music/ed/",
+        "https://www.sonymusic.co.jp/artist/sawanohiroyukinzk/discography/VVCL-1870"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": "恢复官方完整署名 SawanoHiroyuki[nZk]:mizuki，复用已有组合署名实体。"
+    },
+    {
+      "id": "amq_70660",
+      "beforeTitle": "Hana no Tou",
+      "title": "花の塔",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_2039",
+          "name": "さユり",
+          "evidenceUrls": [
+            "https://www.sayuri-official.com/discography/sore-wa-chiisana-hikari-no-youna-limited-A/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_25104",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2022,
+          "name": "リコリス・リコイル",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25104"
+          ]
+        },
+        {
+          "animeId": "anime_32964",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2025,
+          "name": "『リコリス・リコイル』Friends are thieves of time.",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=32964"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 67,
+      "evidenceUrls": [
+        "https://lycoris-recoil.com/music/ed.html",
+        "https://lycoris-recoil.com/news/?id=60792"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_71637",
+      "beforeTitle": "Maid Daikaiten",
+      "title": "メイド大回転",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_13915",
+          "name": "とんとことんスタッフ一同",
+          "evidenceUrls": [
+            "https://akibamaidwar.com/music"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_25911",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2022,
+          "name": "アキバ冥途戦争",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25911"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 67,
+      "evidenceUrls": [
+        "https://akibamaidwar.com/music"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_74125",
+      "beforeTitle": "Song of the Dead",
+      "title": "ソングオブザデッド",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_4253",
+          "name": "KANA-BOON",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7293"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_26825",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2023,
+          "name": "ゾン100～ゾンビになるまでにしたい100のこと～",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26825"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 67,
+      "evidenceUrls": [
+        "https://zom100.com/music.html",
+        "https://sp.kanaboon.jp/discography/detail/46/",
+        "https://sp.kanaboon.jp/news/detail/2297"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_78740",
+      "beforeTitle": "Reweave",
+      "title": "Reweave",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_5440",
+          "name": "鈴木このみ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15784",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17360"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_27619",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2024,
+          "name": "Re:ゼロから始める異世界生活 3rd season 襲撃編",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=27619"
+          ]
+        },
+        {
+          "animeId": "anime_34168",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2025,
+          "name": "Re:ゼロから始める異世界生活 3rd season 反撃編",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=34168"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 67,
+      "evidenceUrls": [
+        "https://www.konomi-suzuki.net/posts/discography/wtwxpt",
+        "https://www.konomi-suzuki.net/posts/news/bjhpyq"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_8968",
+      "beforeTitle": "Zenryoku☆Summer!",
+      "title": "全力☆Summer!",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_163",
+          "name": "angela",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22339"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_19022",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2017,
+          "name": "アホガール",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19022"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 67,
+      "evidenceUrls": [
+        "https://angela-official.com/news/5053",
+        "https://store.kingrecords.co.jp/shop/g/gKICM-91781/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_11742",
+      "beforeTitle": "Believe",
+      "title": "Believe",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_1414",
+          "name": "Folder5",
+          "evidenceUrls": [
+            "https://www.oricon.co.jp/prof/8395/products/45569/1/",
+            "https://contents.oricon.co.jp/prof/8395/products/45569/1/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_836",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 1999,
+          "name": "ワンピース",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=836"
+          ]
+        },
+        {
+          "animeId": "anime_3206",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2001,
+          "name": "ワンピース ねじまき島の冒険",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3206"
+          ]
+        },
+        {
+          "animeId": "anime_3709",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2000,
+          "name": "ワンピース TVスペシャル 海のヘソの大冒険篇",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3709"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 66,
+      "evidenceUrls": [
+        "https://www.oricon.co.jp/prof/8395/products/45569/1/",
+        "https://contents.oricon.co.jp/prof/8395/products/45569/1/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_16975",
+      "beforeTitle": "Donten",
+      "title": "曇天",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_3901",
+          "name": "DOES",
+          "evidenceUrls": [
+            "https://contents.oricon.co.jp/prof/341512/products/762086/1/",
+            "https://www.oricon.co.jp/news/55793/full/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_6236",
+          "type": "OP",
+          "number": 5,
+          "animeYear": 2006,
+          "name": "銀魂",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6236"
+          ]
+        },
+        {
+          "animeId": "anime_12835",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2011,
+          "name": "銀魂’",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12835"
+          ]
+        },
+        {
+          "animeId": "anime_23119",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2008,
+          "name": "銀魂 白夜叉降誕",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23119"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 66,
+      "evidenceUrls": [
+        "https://contents.oricon.co.jp/prof/341512/products/762086/1/",
+        "https://www.oricon.co.jp/news/55793/full/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_19190",
+      "beforeTitle": "Tachiagariyo",
+      "title": "立ち上がリーヨ",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_4760",
+          "name": "T-Pistonz",
+          "evidenceUrls": [
+            "https://avex.jp/t-pistonz/movie/index_4.html",
+            "https://avex.jp/t-pistonz/news/080926_303.html"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_10236",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2008,
+          "name": "イナズマイレブン",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10236"
+          ]
+        },
+        {
+          "animeId": "anime_17234",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2014,
+          "name": "イナズマイレブン 超次元ドリームマッチ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17234"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 66,
+      "evidenceUrls": [
+        "https://avex.jp/t-pistonz/movie/index_4.html",
+        "https://avex.jp/t-pistonz/news/080926_303.html"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_19856",
+      "beforeTitle": "GO! GO! MANIAC",
+      "title": "GO! GO! MANIAC",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_4811",
+          "name": "放課後ティータイム",
+          "evidenceUrls": [
+            "https://www.tbs.co.jp/anime/k-on/k-on_tv/disc/cd_1.html"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_11262",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2010,
+          "name": "けいおん!!",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11262"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 66,
+      "evidenceUrls": [
+        "https://www.tbs.co.jp/anime/k-on/k-on_tv/news/news1002.html",
+        "https://www.oricon.co.jp/news/73690/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_22190",
+      "beforeTitle": "Sidonia",
+      "title": "シドニア",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_163",
+          "name": "angela",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22339"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_16149",
+          "type": "ED",
+          "number": 2,
+          "animeYear": 2015,
+          "name": "シドニアの騎士 第九惑星戦役",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16149"
+          ]
+        },
+        {
+          "animeId": "anime_15496",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2014,
+          "name": "シドニアの騎士",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15496"
+          ]
+        },
+        {
+          "animeId": "anime_23512",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2021,
+          "name": "シドニアの騎士 あいつむぐほし",
+          "evidenceUrls": [
+            "https://sidonia-anime.jp/",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23512"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 66,
+      "evidenceUrls": [
+        "https://angela-official.com/news/4051",
+        "https://angela-official.com/news/3936"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_22279",
+      "beforeTitle": "Jigoku no Sata mo Kimi Shidai",
+      "title": "地獄の沙汰も君次第",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_5887",
+          "name": "地獄の沙汰オールスターズ",
+          "evidenceUrls": [
+            "https://junsaitomusic.com/works/post/159",
+            "https://www.oricon.co.jp/prof/603900/products/1055439/1/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_15573",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2014,
+          "name": "鬼灯の冷徹",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15573"
+          ]
+        },
+        {
+          "animeId": "anime_19364",
+          "type": "ED",
+          "number": 2,
+          "animeYear": 2017,
+          "name": "鬼灯の冷徹 第弐期",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19364"
+          ]
+        },
+        {
+          "animeId": "anime_21988",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2019,
+          "name": "鬼灯の冷徹 OAD",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21988"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 66,
+      "evidenceUrls": [
+        "https://junsaitomusic.com/works/post/159",
+        "https://www.oricon.co.jp/prof/603900/products/1055439/1/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_24131",
+      "beforeTitle": "Great Days",
+      "title": "Great Days",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_6625",
+          "name": "青木カレン",
+          "evidenceUrls": [
+            "https://jojo-animation.com/du/music/op3.html",
+            "https://www.oricon.co.jp/prof/684430/rank/single/"
+          ]
+        },
+        {
+          "id": "artist_6107",
+          "name": "ハセガワダイスケ",
+          "evidenceUrls": [
+            "https://jojo-animation.com/du/music/op3.html",
+            "https://www.oricon.co.jp/prof/684430/rank/single/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_17832",
+          "type": "OP",
+          "number": 4,
+          "animeYear": 2016,
+          "name": "ジョジョの奇妙な冒険 ダイヤモンドは砕けない",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17832"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 66,
+      "evidenceUrls": [
+        "https://jojo-animation.com/du/music/op3.html",
+        "https://www.oricon.co.jp/prof/684430/rank/single/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_49295",
+      "beforeTitle": "Kono Yubi Tomare",
+      "title": "コノユビトマレ",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_6597",
+          "name": "JUNNA",
+          "evidenceUrls": [
+            "https://www.kakegurui-anime.com/discography/detail.php?id=1016184",
+            "https://contents.oricon.co.jp/prof/682035/products/1306448/1/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_21292",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2019,
+          "name": "賭ケグルイ××",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21292"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 66,
+      "evidenceUrls": [
+        "https://www.kakegurui-anime.com/discography/detail.php?id=1016184",
+        "https://contents.oricon.co.jp/prof/682035/products/1306448/1/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_55676",
+      "beforeTitle": "Magical Babyrinth",
+      "title": "Magical Babyrinth",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_1844",
+          "name": "DA PUMP",
+          "evidenceUrls": [
+            "https://dapump.jp/news/detail.php?id=1076201",
+            "https://dapump.jp/news/detail.php?id=1077111"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_21927",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2019,
+          "name": "魔入りました！入間くん",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21927"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 66,
+      "evidenceUrls": [
+        "https://dapump.jp/news/detail.php?id=1076201",
+        "https://dapump.jp/news/detail.php?id=1077111"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_59379",
+      "beforeTitle": "Ready to",
+      "title": "Ready to",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_5732",
+          "name": "諸星すみれ",
+          "evidenceUrls": [
+            "https://bna-anime.com/music/",
+            "https://backdropbomb.jp/news/20200409120041/",
+            "https://www.uta-net.com/anime/news/news.php?id=359"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_22924",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2020,
+          "name": "BNA ビー・エヌ・エー",
+          "evidenceUrls": [
+            "https://bna-anime.com/music/",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22924"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 66,
+      "evidenceUrls": [
+        "https://bna-anime.com/music/",
+        "https://backdropbomb.jp/news/20200409120041/",
+        "https://www.uta-net.com/anime/news/news.php?id=359"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_75193",
+      "beforeTitle": "Anytime Anywhere",
+      "title": "Anytime Anywhere",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_7471",
+          "name": "milet",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=33628"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_26334",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2023,
+          "name": "葬送のフリーレン",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26334"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 66,
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/milet_music/info/555460",
+        "https://sp-m.mu-mo.net/music/12802739/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_8318",
+      "beforeTitle": "Zetsubou Billy",
+      "title": "絶望ビリー",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_187",
+          "name": "マキシマム ザ ホルモン",
+          "evidenceUrls": [
+            "https://www.55mth.com/pc/discography/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_6592",
+          "type": "ED",
+          "number": 2,
+          "animeYear": 2006,
+          "name": "デスノート",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6592"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 66,
+      "evidenceUrls": [
+        "https://www.uta-net.com/song/52715/",
+        "https://www.uta-net.com/song/52715/?target=tieup"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_21430",
+      "beforeTitle": "Kamisama Hajimemashita",
+      "title": "神様はじめました",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_5582",
+          "name": "ハナエ",
+          "evidenceUrls": [
+            "https://www.tms-e.co.jp/alltitles/2010s/672101.html",
+            "https://www.universal-music.co.jp/hanae/news/2014-12-16/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_14441",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2012,
+          "name": "神様はじめました",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14441"
+          ]
+        },
+        {
+          "animeId": "anime_16346",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2013,
+          "name": "神様はじめました 過去編",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16346"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65.5,
+      "evidenceUrls": [
+        "https://www.tms-e.co.jp/alltitles/2010s/672101.html",
+        "https://www.universal-music.co.jp/hanae/news/2014-12-16/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_56273",
+      "beforeTitle": "Sangenshoku",
+      "title": "三原色",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_6983",
+          "name": "PELICAN FANCLUB",
+          "evidenceUrls": [
+            "https://www.sonymusic.co.jp/artist/PELICANFANCLUB/discography/buy/KSCL-3222",
+            "https://www.sonymusic.co.jp/artist/PELICANFANCLUB/discography/buy/KSCL-3223"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_21703",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2019,
+          "name": "Dr. STONE",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21703"
+          ]
+        },
+        {
+          "animeId": "anime_22942",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2021,
+          "name": "Dr.STONE STONE WARS",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22942"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65.5,
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/PELICANFANCLUB/discography/buy/KSCL-3222",
+        "https://www.sonymusic.co.jp/artist/PELICANFANCLUB/discography/buy/KSCL-3223"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_11090",
+      "beforeTitle": "Sanpo",
+      "title": "さんぽ",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_963",
+          "name": "井上あずみ",
+          "evidenceUrls": [
+            "https://www.tkma.co.jp/jpop_release_detail/hisaishi.html?rid=13141",
+            "https://www.tkma.co.jp/release_detail/id%3D13141"
+          ]
+        },
+        {
+          "id": "artist_215",
+          "name": "杉並児童合唱団",
+          "evidenceUrls": [
+            "https://www.tkma.co.jp/jpop_release_detail/hisaishi.html?rid=13141",
+            "https://www.tkma.co.jp/release_detail/id%3D13141"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_534",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1988,
+          "name": "となりのトトロ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=534"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://www.tkma.co.jp/jpop_release_detail/hisaishi.html?rid=13141",
+        "https://www.tkma.co.jp/release_detail/id%3D13141"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": "按德间发行曲目表补齐杉並児童合唱団的合唱署名。"
+    },
+    {
+      "id": "amq_11092",
+      "beforeTitle": "Tonari no Totoro",
+      "title": "となりのトトロ",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_963",
+          "name": "井上あずみ",
+          "evidenceUrls": [
+            "https://www.tkma.co.jp/jpop_release_detail/hisaishi.html?rid=13141",
+            "https://www.tkma.co.jp/release_detail/id%3D13141"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_534",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 1988,
+          "name": "となりのトトロ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=534"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://www.waltdisneystudios.jp/studio/ghibli/0242",
+        "https://www.tkma.co.jp/jpop_release_detail/hisaishi.html?rid=13141"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_12521",
+      "beforeTitle": "Anpanman no March",
+      "title": "アンパンマンのマーチ",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_1876",
+          "name": "ドリーミング",
+          "evidenceUrls": [
+            "https://museum.anpanman-acm.co.jp/pdf/corporate/news/c2dbc5lmb7a1j5khd5xqte9qjrmfjm.pdf"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_1158",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1988,
+          "name": "それいけ！アンパンマン",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1158"
+          ]
+        },
+        {
+          "animeId": "anime_2516",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1995,
+          "name": "それいけ！アンパンマン ゆうれい船をやっつけろ!!",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2516"
+          ]
+        },
+        {
+          "animeId": "anime_2517",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1996,
+          "name": "それいけ！アンパンマン 空とぶ絵本とガラスの靴",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2517"
+          ]
+        },
+        {
+          "animeId": "anime_2519",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1998,
+          "name": "それいけ！アンパンマン てのひらを太陽に",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2519"
+          ]
+        },
+        {
+          "animeId": "anime_2522",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2001,
+          "name": "それいけ！アンパンマン ゴミラの星",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2522"
+          ]
+        },
+        {
+          "animeId": "anime_2658",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2003,
+          "name": "それいけ！アンパンマン ルビーの願い",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2658"
+          ]
+        },
+        {
+          "animeId": "anime_6689",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2005,
+          "name": "それいけ！アンパンマン ハピーの大冒険",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6689"
+          ]
+        },
+        {
+          "animeId": "anime_7839",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1990,
+          "name": "それいけ！アンパンマン ばいきんまんの逆襲",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7839"
+          ]
+        },
+        {
+          "animeId": "anime_8289",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2006,
+          "name": "それいけ！アンパンマン いのちの星のドーリィ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=8289"
+          ]
+        },
+        {
+          "animeId": "anime_8337",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2004,
+          "name": "それいけ！アンパンマン 夢猫の国のニャニィ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=8337"
+          ]
+        },
+        {
+          "animeId": "anime_20523",
+          "type": "IN",
+          "number": null,
+          "animeYear": 1992,
+          "name": "それいけ!アンパンマン アンパンマンとゆかいな仲間たち",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20523"
+          ]
+        },
+        {
+          "animeId": "anime_11574",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1992,
+          "name": "それいけ！アンパンマン つみき城のひみつ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11574"
+          ]
+        },
+        {
+          "animeId": "anime_2518",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1997,
+          "name": "それいけ！アンパンマン 虹のピラミッド",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2518"
+          ]
+        },
+        {
+          "animeId": "anime_11575",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1993,
+          "name": "それいけ！アンパンマン 恐竜ノッシーの大冒険",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11575"
+          ]
+        },
+        {
+          "animeId": "anime_2521",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2000,
+          "name": "それいけ！アンパンマン 人魚姫のなみだ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2521"
+          ]
+        },
+        {
+          "animeId": "anime_11576",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2002,
+          "name": "それいけ！アンパンマン ロールとローラ うきぐも城のひみつ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11576"
+          ]
+        },
+        {
+          "animeId": "anime_8270",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2007,
+          "name": "それいけ！アンパンマン シャボン玉のプルン",
+          "evidenceUrls": [
+            "https://www.tms-e.co.jp/alltitles/anpanman/060343.html"
+          ]
+        },
+        {
+          "animeId": "anime_2515",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1994,
+          "name": "それいけ！アンパンマン リリカル☆マジカルまほうの学校",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2515"
+          ]
+        },
+        {
+          "animeId": "anime_12388",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1990,
+          "name": "それいけ!アンパンマン みなみの海をすくえ!",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12388"
+          ]
+        },
+        {
+          "animeId": "anime_11572",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1989,
+          "name": "それいけ！アンパンマン キラキラ星の涙",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11572"
+          ]
+        },
+        {
+          "animeId": "anime_15851",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2014,
+          "name": "それいけ！アンパンマン りんごぼうやとみんなの願い",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15851"
+          ]
+        },
+        {
+          "animeId": "anime_11573",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1991,
+          "name": "それいけ！アンパンマン とべ！とべ！ちびごん",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11573"
+          ]
+        },
+        {
+          "animeId": "anime_20524",
+          "type": "IN",
+          "number": null,
+          "animeYear": 1995,
+          "name": "それいけ!アンパンマン アンパンマンとハッピーおたんじょう日",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20524"
+          ]
+        },
+        {
+          "animeId": "anime_10164",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2008,
+          "name": "それいけ！アンパンマン 妖精リンリンのひみつ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10164"
+          ]
+        },
+        {
+          "animeId": "anime_15123",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2013,
+          "name": "それいけ!アンパンマン とばせ!希望のハンカチ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15123"
+          ]
+        },
+        {
+          "animeId": "anime_10841",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2009,
+          "name": "それいけ！アンパンマン だだんだんとふたごの星",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10841"
+          ]
+        },
+        {
+          "animeId": "anime_12839",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2011,
+          "name": "それいけ！アンパンマン すくえ！ココリンと奇跡の星",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12839"
+          ]
+        },
+        {
+          "animeId": "anime_2520",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1999,
+          "name": "それいけ！アンパンマン 勇気の花がひらくとき",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2520"
+          ]
+        },
+        {
+          "animeId": "anime_11577",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2010,
+          "name": "それいけ！アンパンマン ブラックノーズと魔法の歌",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11577"
+          ]
+        },
+        {
+          "animeId": "anime_25114",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2022,
+          "name": "映画 それいけ！アンパンマン ドロリンとバケ～るカーニバル",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25114"
+          ]
+        },
+        {
+          "animeId": "anime_23118",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2019,
+          "name": "それいけ! アンパンマン きらめけ! アイスの国のバニラ姫",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23118"
+          ]
+        },
+        {
+          "animeId": "anime_19589",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2017,
+          "name": "それいけ!アンパンマン ブルブルの宝探し大冒険!",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19589"
+          ]
+        },
+        {
+          "animeId": "anime_17585",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2015,
+          "name": "それいけ！アンパンマン ミージャと魔法のランプ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17585"
+          ]
+        },
+        {
+          "animeId": "anime_23772",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2021,
+          "name": "映画 それいけ!アンパンマン ふわふわフワリーと雲の国",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23772"
+          ]
+        },
+        {
+          "animeId": "anime_18452",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2016,
+          "name": "それいけ!アンパンマン おもちゃの星のナンダとルンダ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18452"
+          ]
+        },
+        {
+          "animeId": "anime_20503",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2018,
+          "name": "それいけ！アンパンマン かがやけ！クルンといのちの星",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20503"
+          ]
+        },
+        {
+          "animeId": "anime_14105",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2012,
+          "name": "それいけ！アンパンマン よみがえれ バナナ島",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14105"
+          ]
+        },
+        {
+          "animeId": "anime_26829",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2023,
+          "name": "映画『それいけ！アンパンマン ロボリィとぽかぽかプレゼント』",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26829"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://www.vap.co.jp/data/html/product/sikktqgwofgnu43b.html",
+        "https://mediaarts-db.artmuseums.go.jp/id/C411358",
+        "https://mediaarts-db.artmuseums.go.jp/id/C411122"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_14680",
+      "beforeTitle": "Tori no Uta",
+      "title": "鳥の詩",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_2916",
+          "name": "Lia",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10885",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16649"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_2480",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2004,
+          "name": "AIR",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2480"
+          ]
+        },
+        {
+          "animeId": "anime_4093",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2005,
+          "name": "劇場版AIR",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4093"
+          ]
+        },
+        {
+          "animeId": "anime_5428",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2005,
+          "name": "AIR イン サマー",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=5428"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://lia-music.net/contents/menu/116750",
+        "https://www.ivesound.jp/music/ta/tori-no-uta/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_18232",
+      "beforeTitle": "Gake no Ue no Ponyo",
+      "title": "崖の上のポニョ",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_4405",
+          "name": "藤岡藤巻",
+          "evidenceUrls": [
+            "https://www.yamahamusic.co.jp/s/ymc/discography/451",
+            "https://www.ghibli.jp/works/ponyo/",
+            "https://www.waltdisneystudios.jp/studio/ghibli/0870"
+          ]
+        },
+        {
+          "id": "artist_4406",
+          "name": "大橋のぞみ",
+          "evidenceUrls": [
+            "https://www.yamahamusic.co.jp/s/ymc/discography/451",
+            "https://www.ghibli.jp/works/ponyo/",
+            "https://www.waltdisneystudios.jp/studio/ghibli/0870"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_7814",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2008,
+          "name": "崖の上のポニョ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7814"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://www.yamahamusic.co.jp/s/ymc/discography/451",
+        "https://www.ghibli.jp/works/ponyo/",
+        "https://www.waltdisneystudios.jp/studio/ghibli/0870"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_18464",
+      "beforeTitle": "Mirai wa Bokura no Te no Naka",
+      "title": "未来は僕等の手の中",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_4494",
+          "name": "カイジwithレッどぼんチリーず",
+          "evidenceUrls": [
+            "https://store.vap.co.jp/syousai.asp?item=VPCG-84868"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_8550",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2007,
+          "name": "逆境無頼カイジ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=8550"
+          ]
+        },
+        {
+          "animeId": "anime_12435",
+          "type": "ED",
+          "number": 2,
+          "animeYear": 2011,
+          "name": "逆境無頼カイジ 破戒録篇",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12435"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://store.vap.co.jp/syousai.asp?item=VPCG-84868"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_19612",
+      "beforeTitle": "ft.",
+      "title": "ft.",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_4893",
+          "name": "FUNKIST",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10942"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_10942",
+          "type": "OP",
+          "number": 3,
+          "animeYear": 2009,
+          "name": "FAIRY TAIL",
+          "evidenceUrls": [
+            "https://www.fairytail-tv.com/"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://funkist.info/about",
+        "https://funkist.info/discography"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_20933",
+      "beforeTitle": "Trip -innocent of D-",
+      "title": "Trip -innocent of D-",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_5238",
+          "name": "Larval Stage Planning",
+          "evidenceUrls": [
+            "https://www.ivesound.jp/discography/larval-stage-planning/trip-innocent-of-d/",
+            "https://lantis.jp/artist/LSP/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_13558",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2012,
+          "name": "ハイスクールD×D",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13558"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://www.ivesound.jp/discography/larval-stage-planning/trip-innocent-of-d/",
+        "https://lantis.jp/artist/LSP/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_20944",
+      "beforeTitle": "RIMFIRE",
+      "title": "RIMFIRE",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_3821",
+          "name": "GRANRODEO",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15002"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_13616",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2012,
+          "name": "黒子のバスケ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13616"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://granrodeo.net/musics/11495",
+        "https://www.oricon.co.jp/prof/376812/products/968676/1/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_21799",
+      "beforeTitle": "Hengenjizai no Magical Star",
+      "title": "変幻自在のマジカルスター",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_3821",
+          "name": "GRANRODEO",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15002"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_15002",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2013,
+          "name": "黒子のバスケ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15002"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://granrodeo.net/musics/11480",
+        "https://granrodeo.net/musics/11479"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_22255",
+      "beforeTitle": "The♡World's♡End",
+      "title": "The♡World's♡End",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_348",
+          "name": "堀江由衣",
+          "evidenceUrls": [
+            "https://www.joysound.com/web/search/song/150620"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_15548",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2013,
+          "name": "ゴールデンタイム",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15548"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://horie-yui.com/discography/",
+        "https://horie-yui.com/discography/album.html"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_23452",
+      "beforeTitle": "GATE~Sore wa Akatsuki no You ni~",
+      "title": "GATE～それは暁のように～",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_5003",
+          "name": "岸田教団＆THE明星ロケッツ",
+          "evidenceUrls": [
+            "https://kisidakyoudan.jp/biography/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_16679",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2015,
+          "name": "GATE(ゲート) 自衛隊 彼の地にて、斯く戦えり",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16679"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://kisidakyoudan.jp/news/index00180000.html",
+        "https://kisidakyoudan.jp/discography/single/index00050000.html"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_23487",
+      "beforeTitle": "B Chiku Sentai SOX",
+      "title": "B地区戦隊SOX",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_6355",
+          "name": "SOX",
+          "evidenceUrls": [
+            "https://www.kingrecords.co.jp/cs/g/gKICM-3293/",
+            "https://artist.cdjournal.com/d/-/4115041143"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_16731",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2015,
+          "name": "下ネタという概念が存在しない退屈な世界",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16731"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://www.kingrecords.co.jp/cs/g/gKICM-3293/",
+        "https://artist.cdjournal.com/d/-/4115041143"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_24285",
+      "beforeTitle": "Kaze no Uta",
+      "title": "風ノ唄",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_2405",
+          "name": "FLOW",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6704"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_18072",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2016,
+          "name": "テイルズ オブ ゼスティリア ザ クロス",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18072"
+          ]
+        },
+        {
+          "animeId": "anime_18918",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2017,
+          "name": "テイルズ オブ ゼスティリア ザ クロス 第2期",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18918"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://www.flow-official.jp/news/detail.php?bu=&id=567",
+        "https://www.sonymusic.co.jp/artist/Flow/discography/buy/VVBL-144"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_25056",
+      "beforeTitle": "Michishirube",
+      "title": "みちしるべ",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_3557",
+          "name": "茅原実里",
+          "evidenceUrls": [
+            "https://akihata.jp/works/music/8184/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_19665",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2018,
+          "name": "ヴァイオレット・エヴァーガーデン",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19665"
+          ]
+        },
+        {
+          "animeId": "anime_21959",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2018,
+          "name": "ヴァイオレット・エヴァーガーデン Extra Episode",
+          "evidenceUrls": [
+            "https://tv.violet-evergarden.jp/"
+          ]
+        },
+        {
+          "animeId": "anime_22376",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2020,
+          "name": "劇場版 ヴァイオレット・エヴァーガーデン",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22376"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://tv.violet-evergarden.jp/music/",
+        "https://tower.jp/item/4630876",
+        "https://tower.jp/item/4630861"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_35683",
+      "beforeTitle": "STRAIGHT BET",
+      "title": "STRAIGHT BET",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_6508",
+          "name": "MYTH & ROID",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17360"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_17360",
+          "type": "ED",
+          "number": 2,
+          "animeYear": 2016,
+          "name": "Re：ゼロから始める異世界生活",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17360"
+          ]
+        },
+        {
+          "animeId": "anime_23779",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2021,
+          "name": "Re:ゼロから始める異世界生活",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23779"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://mythandroid.com/musics/15593",
+        "https://mythandroid.com/musics/15583"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_55706",
+      "beforeTitle": "TIT FOR TAT",
+      "title": "TIT FOR TAT",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_6508",
+          "name": "MYTH & ROID",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17360"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_22213",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2019,
+          "name": "慎重勇者 ～この勇者が俺TUEEEくせに慎重すぎる～",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22213"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://mythandroid.com/musics/15591"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_64449",
+      "beforeTitle": "VIVID VICE",
+      "title": "VIVID VICE",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_7751",
+          "name": "Who-ya Extended",
+          "evidenceUrls": [
+            "https://jujutsukaisen.jp/music/1st_02.php",
+            "https://www.sonymusic.co.jp/artist/wyxt/info/524970"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_22944",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2020,
+          "name": "呪術廻戦",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22944"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://jujutsukaisen.jp/music/1st_02.php",
+        "https://www.sonymusic.co.jp/artist/wyxt/info/524970"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_70338",
+      "beforeTitle": "ALIVE",
+      "title": "ALIVE",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_5068",
+          "name": "ClariS",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12120"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_25104",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2022,
+          "name": "リコリス・リコイル",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25104"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://lycoris-recoil.com/music/op.html",
+        "https://www.sonymusic.co.jp/artist/claris/info/542277"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_75581",
+      "beforeTitle": "Kura Kura",
+      "title": "クラクラ",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_13736",
+          "name": "Ado",
+          "evidenceUrls": [
+            "https://www.universal-music.co.jp/ado/news/2023-10-05/",
+            "https://www.universal-music.co.jp/ado/news/2023-09-25/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_26746",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2023,
+          "name": "SPY×FAMILY Season 2",
+          "evidenceUrls": [
+            "https://www.universal-music.co.jp/ado/news/2023-10-05/",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26746"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://www.universal-music.co.jp/ado/news/2023-10-05/",
+        "https://www.universal-music.co.jp/ado/news/2023-09-25/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_7654",
+      "beforeTitle": "Out of Control",
+      "title": "Out of Control",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_5366",
+          "name": "Nothing's Carved In Stone",
+          "evidenceUrls": [
+            "https://www.sonymusic.co.jp/artist/ncis/info/416351",
+            "https://www.sonymusic.co.jp/artist/ncis/info/419171"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_14195",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2012,
+          "name": "PSYCHO-PASS サイコパス",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14195"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/ncis/info/416351",
+        "https://www.sonymusic.co.jp/artist/ncis/info/419171"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_8321",
+      "beforeTitle": "CORE PRIDE",
+      "title": "CORE PRIDE",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_3412",
+          "name": "UVERworld",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6764",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21552"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_12210",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2011,
+          "name": "青の祓魔師",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12210"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://www.uverworld.jp/discography/detail/12/",
+        "https://www.sonymusic.co.jp/artist/UVERworld/info/368397"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_9043",
+      "beforeTitle": "perfect slumbers",
+      "title": "perfect slumbers",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_348",
+          "name": "堀江由衣",
+          "evidenceUrls": [
+            "https://www.joysound.com/web/search/song/150620"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_17938",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2016,
+          "name": "暦物語",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17938"
+          ]
+        },
+        {
+          "animeId": "anime_14954",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2012,
+          "name": "猫物語（黒）",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14954"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://www.monogatari-series.com/nekomonogatarikuro/music/index.html",
+        "https://horie-yui.com/discography/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_9661",
+      "beforeTitle": "Tobe! Gundam",
+      "title": "翔べ！ガンダム",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_84",
+          "name": "池田鴻",
+          "evidenceUrls": [
+            "https://www.uta-net.com/user/search/anime_list_2.html?tno=1015",
+            "https://www.uta-net.com/song/3279/?target=arranger"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_46",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1979,
+          "name": "機動戦士ガンダム",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=46"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 65,
+      "evidenceUrls": [
+        "https://www.uta-net.com/user/search/anime_list_2.html?tno=1015",
+        "https://www.uta-net.com/song/3279/?target=arranger"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_10519",
+      "beforeTitle": "Uchuu Senkan Yamato",
+      "title": "宇宙戦艦ヤマト",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_39",
+          "name": "ささきいさお",
+          "evidenceUrls": [
+            "https://columbia.jp/prod-info/COCX-37273/",
+            "https://www.uta-net.com/user/search/anime_list_2.html?tno=374",
+            "https://www.uta-net.com/user/search/anime_list_2.html?tno=10001"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_338",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1974,
+          "name": "宇宙戦艦ヤマト",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=338"
+          ]
+        },
+        {
+          "animeId": "anime_1199",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1978,
+          "name": "宇宙戦艦ヤマト2",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1199"
+          ]
+        },
+        {
+          "animeId": "anime_1200",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1980,
+          "name": "宇宙戦艦ヤマト3",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1200"
+          ]
+        },
+        {
+          "animeId": "anime_3751",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1977,
+          "name": "宇宙戦艦ヤマト",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3751"
+          ]
+        },
+        {
+          "animeId": "anime_13776",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2012,
+          "name": "宇宙戦艦ヤマト2199",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13776"
+          ]
+        },
+        {
+          "animeId": "anime_16187",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2014,
+          "name": "宇宙戦艦ヤマト2199「追憶の航海」",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16187"
+          ]
+        },
+        {
+          "animeId": "anime_24448",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2021,
+          "name": "宇宙戦艦ヤマト2205 新たなる旅立ち",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24448"
+          ]
+        },
+        {
+          "animeId": "anime_25145",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2024,
+          "name": "ヤマトよ永遠に REBEL3199",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25145"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64.5,
+      "evidenceUrls": [
+        "https://columbia.jp/prod-info/COCX-37273/",
+        "https://www.uta-net.com/user/search/anime_list_2.html?tno=374",
+        "https://www.uta-net.com/user/search/anime_list_2.html?tno=10001"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_10026",
+      "beforeTitle": "Sakura Saku",
+      "title": "サクラサク",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_13",
+          "name": "林原めぐみ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=738",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=77"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_168",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2000,
+          "name": "ラブひな",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=168"
+          ]
+        },
+        {
+          "animeId": "anime_860",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2000,
+          "name": "ラブひな クリスマススペシャル～サイレント・イヴ～",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=860"
+          ]
+        },
+        {
+          "animeId": "anime_866",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2001,
+          "name": "ラブひな 春スペシャル ～キミサクラチルナカレ!!～",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=866"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://mediaarts-db.artmuseums.go.jp/id/C10044",
+        "https://mediaarts-db.artmuseums.go.jp/id/C9964"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_11293",
+      "beforeTitle": "DAN DAN Kokoro Hikareteku",
+      "title": "DAN DAN 心魅かれてく",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_1154",
+          "name": "FIELD OF VIEW",
+          "evidenceUrls": [
+            "https://field-of-view.jp/news-20260205-05c5/",
+            "https://field-of-view.jp/%E3%80%902026-3-11%E3%80%91%E3%81%9D%E3%81%97%E3%81%A6%E3%80%82/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_616",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1996,
+          "name": "ドラゴンボールGT",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=616"
+          ]
+        },
+        {
+          "animeId": "anime_2400",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 1996,
+          "name": "ドラゴンボール 最強への道",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2400"
+          ]
+        },
+        {
+          "animeId": "anime_4308",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1997,
+          "name": "ドラゴンボールGT 悟空外伝！勇気の証は四星球",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4308"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://field-of-view.jp/news-20260205-05c5/",
+        "https://field-of-view.jp/%E3%80%902026-3-11%E3%80%91%E3%81%9D%E3%81%97%E3%81%A6%E3%80%82/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_15952",
+      "beforeTitle": "HIT IN THE USA",
+      "title": "HIT IN THE USA",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_3413",
+          "name": "BEAT CRUSADERS",
+          "evidenceUrls": [
+            "https://www.beatcrusaders.net/bio/bio.html",
+            "https://www.sonymusic.co.jp/Music/Info/beatcrusaders/bio/bio.html"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_4404",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2004,
+          "name": "BECK",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4404"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://www.beatcrusaders.net/bio/bio.html",
+        "https://www.sonymusic.co.jp/Music/Info/beatcrusaders/bio/bio.html"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_16866",
+      "beforeTitle": "Sakura Kiss",
+      "title": "桜キッス",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_3343",
+          "name": "河辺千恵子",
+          "evidenceUrls": [
+            "https://api.uta-net.com/song/38163/",
+            "https://artist.cdjournal.com/d/sakura-kiss/4106021175"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_6122",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2006,
+          "name": "桜蘭高校ホスト部",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6122"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://api.uta-net.com/song/38163/",
+        "https://artist.cdjournal.com/d/sakura-kiss/4106021175"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_21790",
+      "beforeTitle": "Taiyou Iwaku Moeyo Chaos",
+      "title": "太陽曰く燃えよカオス",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_5380",
+          "name": "後ろから這いより隊G",
+          "evidenceUrls": [
+            "https://akihata.jp/works/music/7903/",
+            "https://www.tv-tokyo.co.jp/anime/nyaruko/sp/music/index.html"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_13719",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2012,
+          "name": "這いよれ！ニャル子さん",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13719"
+          ]
+        },
+        {
+          "animeId": "anime_16604",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2015,
+          "name": "這いよれ！ニャル子さんF",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16604"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://akihata.jp/works/music/7903/",
+        "https://www.tv-tokyo.co.jp/anime/nyaruko/sp/music/index.html"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_22040",
+      "beforeTitle": "pupa",
+      "title": "pupa",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_5799",
+          "name": "木戸衣吹",
+          "evidenceUrls": [
+            "https://www.anisil.com/animes/3179-pupa"
+          ]
+        },
+        {
+          "id": "artist_5800",
+          "name": "山崎エリイ",
+          "evidenceUrls": [
+            "https://www.anisil.com/animes/3179-pupa"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_15248",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2014,
+          "name": "pupa",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15248"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://www.anisil.com/animes/3179-pupa"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_24510",
+      "beforeTitle": "DREAM×SCRAMBLE!",
+      "title": "DREAM×SCRAMBLE!",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_5138",
+          "name": "AiRI",
+          "evidenceUrls": [
+            "https://airi-hightone.net/",
+            "https://www.arte-refact.com/works/6959/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_18413",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2016,
+          "name": "競女!!!!!!!!",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18413"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://airi-hightone.net/",
+        "https://www.arte-refact.com/works/6959/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_25069",
+      "beforeTitle": "Here",
+      "title": "Here",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_6597",
+          "name": "JUNNA",
+          "evidenceUrls": [
+            "https://www.kakegurui-anime.com/discography/detail.php?id=1016184",
+            "https://contents.oricon.co.jp/prof/682035/products/1306448/1/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_19762",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2017,
+          "name": "魔法使いの嫁",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19762"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://junnarockyou.com/jp/news/?id=43&page_no=",
+        "https://junnarockyou.com/jp/news/?id=55&news_category_id=&ym="
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_48535",
+      "beforeTitle": "Spatto! Spy & Spyce",
+      "title": "スパッと！スパイ＆スパイス",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_7425",
+          "name": "ツキカゲ",
+          "evidenceUrls": [
+            "https://releasethespyce.com/products/cd/oped.php",
+            "https://www.uta-net.com/user/search/anime_list_2.html?tno=13516"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_20595",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2018,
+          "name": "RELEASE THE SPYCE",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20595"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://releasethespyce.com/products/cd/oped.php",
+        "https://www.uta-net.com/user/search/anime_list_2.html?tno=13516"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_58273",
+      "beforeTitle": "Isekai Showtime",
+      "title": "異世界ショータイム",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_4643",
+          "name": "日野聡",
+          "evidenceUrls": [
+            "https://isekai-quartet.com/music-s1.html"
+          ]
+        },
+        {
+          "id": "artist_7332",
+          "name": "福島潤",
+          "evidenceUrls": [
+            "https://isekai-quartet.com/music-s1.html"
+          ]
+        },
+        {
+          "id": "artist_7334",
+          "name": "小林裕介",
+          "evidenceUrls": [
+            "https://isekai-quartet.com/music-s1.html"
+          ]
+        },
+        {
+          "id": "artist_4982",
+          "name": "悠木碧",
+          "evidenceUrls": [
+            "https://youjo-senki.jp/tv/staffcast/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_22549",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2020,
+          "name": "異世界かるてっと2",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22549"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://isekai-quartet.com/music-s2.html",
+        "https://www.uta-net.com/user/search/anime_list_2.html?tno=14508"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_64381",
+      "beforeTitle": "Storyteller",
+      "title": "Storyteller",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_5935",
+          "name": "TRUE",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19665"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_23358",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2021,
+          "name": "転生したらスライムだった件 第2期",
+          "evidenceUrls": [
+            "https://true.lantis.jp/news/news-release/2847/",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23358"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://true.lantis.jp/discography/storyteller/",
+        "https://true.lantis.jp/news/news-release/2847/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_67708",
+      "beforeTitle": "BOY",
+      "title": "BOY",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_7293",
+          "name": "King Gnu",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25346"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_24246",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2021,
+          "name": "王様ランキング",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24246"
+          ]
+        },
+        {
+          "animeId": "anime_26193",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023,
+          "name": "王様ランキング 勇気の宝箱",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26193"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://kinggnu.jp/music/boy/",
+        "https://www.sonymusic.co.jp/artist/kinggnu/info/532086"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_71536",
+      "beforeTitle": "CHAINSAW BLOOD",
+      "title": "CHAINSAW BLOOD",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_8637",
+          "name": "Vaundy",
+          "evidenceUrls": [
+            "https://chainsawman.dog/tvseries/music/",
+            "https://www.chainsawman.dog/tvseries/music/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_23843",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2022,
+          "name": "チェンソーマン",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23843"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://chainsawman.dog/tvseries/music/",
+        "https://www.chainsawman.dog/tvseries/music/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_73508",
+      "beforeTitle": "Love is Show",
+      "title": "Love is Show",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_242",
+          "name": "鈴木雅之",
+          "evidenceUrls": [
+            "https://www.airisuzuki-officialweb.com/news/?id=254"
+          ]
+        },
+        {
+          "id": "artist_10119",
+          "name": "高城れに",
+          "evidenceUrls": [
+            "https://kaguya.love/music/opening.html",
+            "https://www.sonymusic.co.jp/Music/Info/masayukisuzuki/loveisshow/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_26033",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2022,
+          "name": "かぐや様は告らせたい-ファーストキッスは終わらない-",
+          "evidenceUrls": [
+            "https://kaguya.love/music/opening.html",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26033"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://kaguya.love/music/opening.html",
+        "https://www.sonymusic.co.jp/Music/Info/masayukisuzuki/loveisshow/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_77593",
+      "beforeTitle": "Growing Up",
+      "title": "Growing Up",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_6453",
+          "name": "Machico",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18777",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17123"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_25730",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2024,
+          "name": "この素晴らしい世界に祝福を！3",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25730"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://machi.co/contents/728373",
+        "https://columbia.jp/artist-info/machico/info/86669.html"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_7824",
+      "beforeTitle": "Nippon Egao Hyakkei",
+      "title": "ニッポン笑顔百景",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_local_momokurotei_ichimon",
+          "name": "桃黒亭一門",
+          "evidenceUrls": [
+            "https://www.momoclo.net/archives/discography/%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E7%AC%91%E9%A1%94%E7%99%BE%E6%99%AF-%E6%A1%83%E9%BB%92%E4%BA%AD%E4%B8%80%E9%96%80",
+            "https://www.kingrecords.co.jp/cs/g/gKICM-3252/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_14207",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2012,
+          "name": "じょしらく",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14207"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://www.momoclo.net/archives/discography/%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E7%AC%91%E9%A1%94%E7%99%BE%E6%99%AF-%E6%A1%83%E9%BB%92%E4%BA%AD%E4%B8%80%E9%96%80",
+        "https://www.kingrecords.co.jp/cs/g/gKICM-3252/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": "按本曲发行署名使用桃黒亭一門，不将艺人实体显示为母团ももいろクローバーZ。"
+    },
+    {
+      "id": "amq_7858",
+      "beforeTitle": "gravityWall",
+      "title": "gravityWall",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_local_sawanohiroyuki_nzk_tielle_gemie",
+          "name": "SawanoHiroyuki[nZk]:Tielle & Gemie",
+          "evidenceUrls": [
+            "https://www.sonymusic.co.jp/artist/sawanohiroyukinzk/discography/VVCL-1032",
+            "https://www.sh-nzk.net/artist/sawanohiroyukinzk/info/478345"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_18943",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2017,
+          "name": "Re:CREATORS",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18943"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/sawanohiroyukinzk/discography/VVCL-1032",
+        "https://www.sh-nzk.net/artist/sawanohiroyukinzk/info/478345"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": "采用官方署名 SawanoHiroyuki[nZk]:Tielle & Gemie，保留两位主唱信息。"
+    },
+    {
+      "id": "amq_79134",
+      "beforeTitle": "BOW AND ARROW",
+      "title": "BOW AND ARROW",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_6730",
+          "name": "米津玄師",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23843",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18485"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_28262",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2025,
+          "name": "メダリスト",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=28262"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://reissuerecords.net/bowandarrow_en/",
+        "https://reissuerecords.net/2025/01/27/bow-and-arrow_release/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_8892",
+      "beforeTitle": "No Boy No Cry",
+      "title": "ノーボーイ・ノークライ",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_2407",
+          "name": "STANCE PUNKS",
+          "evidenceUrls": [
+            "https://www.sonymusic.co.jp/artist/StancePunks/discography/ESCL-5002?bcRefId=70002469_ESCL-5002_02SFL",
+            "https://www.tv-tokyo.co.jp/anime/naruto2002/goods/cd_0504.html"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_1825",
+          "type": "OP",
+          "number": 6,
+          "animeYear": 2002,
+          "name": "ナルト",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1825"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/StancePunks/discography/ESCL-5002?bcRefId=70002469_ESCL-5002_02SFL",
+        "https://www.tv-tokyo.co.jp/anime/naruto2002/goods/cd_0504.html"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_8948",
+      "beforeTitle": "X.U.",
+      "title": "X.U.",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_local_sawanohiroyuki_nzk_gemie",
+          "name": "SawanoHiroyuki[nZk]:Gemie",
+          "evidenceUrls": [
+            "https://www.sh-nzk.net/artist/sawanohiroyukinzk/info/450875",
+            "https://www.uta-net.com/user/search/anime_list_2.html?tno=11278"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_16357",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2015,
+          "name": "終わりのセラフ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16357"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 64,
+      "evidenceUrls": [
+        "https://www.sh-nzk.net/artist/sawanohiroyukinzk/info/450875",
+        "https://www.uta-net.com/user/search/anime_list_2.html?tno=11278"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": "采用官方署名 SawanoHiroyuki[nZk]:Gemie。"
+    },
+    {
+      "id": "amq_58339",
+      "beforeTitle": "Star Marker",
+      "title": "スターマーカー",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_4253",
+          "name": "KANA-BOON",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7293"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_22265",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2019,
+          "name": "僕のヒーローアカデミア 第4期",
+          "evidenceUrls": [
+            "https://heroaca.com/music/music_4th/",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22265"
+          ]
+        },
+        {
+          "animeId": "anime_23572",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2020,
+          "name": "僕のヒーローアカデミア 生き残れ！決死のサバイバル訓練",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23572"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63.5,
+      "evidenceUrls": [
+        "https://heroaca.com/music/musicc/music_4th/music_4th_2/",
+        "https://sp.kanaboon.jp/discography/detail/32/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_10316",
+      "beforeTitle": "Rival!",
+      "title": "ライバル！",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_300",
+          "name": "松本梨香",
+          "evidenceUrls": [
+            "https://www.pokemon-movie.jp/?hl=ja"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_270",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 1997,
+          "name": "ポケットモンスター",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=270"
+          ]
+        },
+        {
+          "animeId": "anime_830",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1999,
+          "name": "ポケットモンスター 幻のポケモンルギア爆誕",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=830"
+          ]
+        },
+        {
+          "animeId": "anime_1873",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2002,
+          "name": "ポケットモンスター ADVANCED GENERATION",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1873"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://contents.oricon.co.jp/prof/220653/products/314949/1/",
+        "https://www.uta-net.com/song/11937/?target=composer"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_15731",
+      "beforeTitle": "Scramble",
+      "title": "スクランブル",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_348",
+          "name": "堀江由衣",
+          "evidenceUrls": [
+            "https://www.joysound.com/web/search/song/150620"
+          ]
+        },
+        {
+          "id": "artist_3360",
+          "name": "UNSCANDAL",
+          "evidenceUrls": [
+            "https://mediaarts-db.artmuseums.go.jp/id/C10972",
+            "https://horie-yui.com/discography/single.html"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_4114",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2004,
+          "name": "スクールランブル",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4114"
+          ]
+        },
+        {
+          "animeId": "anime_5957",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2005,
+          "name": "スクールランブルOVA一学期補習",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=5957"
+          ]
+        },
+        {
+          "animeId": "anime_9814",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2008,
+          "name": "スクールランブル三学期",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=9814"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://mediaarts-db.artmuseums.go.jp/id/C10972",
+        "https://horie-yui.com/discography/single.html"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_15851",
+      "beforeTitle": "chAngE",
+      "title": "chAngE",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_3418",
+          "name": "miwa",
+          "evidenceUrls": [
+            "https://sp-m.mu-mo.net/music/4269442/",
+            "https://www.uta-net.com/user/writer/news_kekka_listen.html?id=2149"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_4240",
+          "type": "OP",
+          "number": 12,
+          "animeYear": 2004,
+          "name": "BLEACH",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4240"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://sp-m.mu-mo.net/music/4269442/",
+        "https://www.uta-net.com/user/writer/news_kekka_listen.html?id=2149"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_16582",
+      "beforeTitle": "disillusion",
+      "title": "disillusion",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_3771",
+          "name": "タイナカサチ",
+          "evidenceUrls": [
+            "https://www.nbcuni.co.jp/rondorobe/anime/staynight/item/cd.html"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_5394",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2005,
+          "name": "Fate/stay night",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=5394"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://www.nbcuni.co.jp/rondorobe/anime/staynight/item/cd.html"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_19857",
+      "beforeTitle": "Utauyo!!MIRACLE",
+      "title": "Utauyo!!MIRACLE",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_4811",
+          "name": "放課後ティータイム",
+          "evidenceUrls": [
+            "https://www.tbs.co.jp/anime/k-on/k-on_tv/disc/cd_1.html"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_11262",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2010,
+          "name": "けいおん!!",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11262"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://www.tbs.co.jp/anime/k-on/k-on_tv/disc/cd_3.html",
+        "https://www.oricon.co.jp/news/77975/full/",
+        "https://www.uta-net.com/song/99070/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_20860",
+      "beforeTitle": "Hyouri Ittai",
+      "title": "表裏一体",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_1058",
+          "name": "ゆず",
+          "evidenceUrls": [
+            "https://www.toysfactory.co.jp/sp/artist/yuzu/disco/1030",
+            "https://www.toysfactory.co.jp/sp/artist/yuzu/disco/1029"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_13262",
+          "type": "ED",
+          "number": 6,
+          "animeYear": 2011,
+          "name": "HUNTER×HUNTER",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13262"
+          ]
+        },
+        {
+          "animeId": "anime_15112",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2013,
+          "name": "ハンター X ハンター: ザ・ラスト・ミッション",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15112"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://www.toysfactory.co.jp/sp/artist/yuzu/disco/1030",
+        "https://www.toysfactory.co.jp/sp/artist/yuzu/disco/1029"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_22540",
+      "beforeTitle": "MASAYUME CHASING",
+      "title": "MASAYUME CHASING",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_329",
+          "name": "BoA",
+          "evidenceUrls": [
+            "https://avex.jp/boa/news/detail.php?id=1008528",
+            "https://www.oricon.co.jp/prof/270150/lyrics/128339/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_15799",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2014,
+          "name": "FAIRY TAIL（第2期）",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15799"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://avex.jp/boa/news/detail.php?id=1008528",
+        "https://www.oricon.co.jp/prof/270150/lyrics/128339/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_22700",
+      "beforeTitle": "Skyreach",
+      "title": "Skyreach",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_5927",
+          "name": "雨宮天",
+          "evidenceUrls": [
+            "https://konosuba.com/10th_anniv/event/report/day/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_15919",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2014,
+          "name": "アカメが斬る！",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15919"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/amamiyasora/info/441328",
+        "https://www.oricon.co.jp/prof/597207/products/1083617/1/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_23686",
+      "beforeTitle": "Button",
+      "title": "ボタン",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_6326",
+          "name": "PENGUIN RESEARCH",
+          "evidenceUrls": [
+            "https://www.sonymusic.co.jp/artist/penguinresearch/discography/buy/SECL-1978",
+            "https://www.sonymusic.co.jp/artist/penguinresearch/info/469260"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_16917",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2016,
+          "name": "ReLIFE",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16917"
+          ]
+        },
+        {
+          "animeId": "anime_20461",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2018,
+          "name": "ReLIFE 完結編",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20461"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/penguinresearch/discography/buy/SECL-1978",
+        "https://www.sonymusic.co.jp/artist/penguinresearch/info/469260"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_24748",
+      "beforeTitle": "Ouchi ni Kaeritai",
+      "title": "おうちに帰りたい",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_5151",
+          "name": "茅野愛衣",
+          "evidenceUrls": [
+            "https://konosuba.com/10th_anniv/event/report/day/"
+          ]
+        },
+        {
+          "id": "artist_6454",
+          "name": "高橋李依",
+          "evidenceUrls": [
+            "https://konosuba.com/10th_anniv/event/report/day/"
+          ]
+        },
+        {
+          "id": "artist_5927",
+          "name": "雨宮天",
+          "evidenceUrls": [
+            "https://konosuba.com/10th_anniv/event/report/day/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_18777",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2017,
+          "name": "この素晴らしい世界に祝福を！2",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18777"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://konosuba.com/2nd/music/",
+        "https://tower.jp/item/7954413",
+        "https://www.uta-net.com/song/223208/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_39785",
+      "beforeTitle": "Tabi no Hidarite, Saihate no Migite",
+      "title": "旅の左手、最果ての右手",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_6603",
+          "name": "富田美憂",
+          "evidenceUrls": [
+            "https://miabyss.com/music_1st_op.html"
+          ]
+        },
+        {
+          "id": "artist_4327",
+          "name": "伊瀬茉莉也",
+          "evidenceUrls": [
+            "https://miabyss.com/music_1st_op.html"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_18952",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2017,
+          "name": "メイドインアビス",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18952"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://miabyss.com/music_1st_ed.html",
+        "https://www.uta-net.com/user/search/anime_list_2.html?tno=12602"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_50808",
+      "beforeTitle": "Uragirimono no Requiem",
+      "title": "裏切り者のレクイエム",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_6107",
+          "name": "ハセガワダイスケ",
+          "evidenceUrls": [
+            "https://jojo-animation.com/du/music/op3.html",
+            "https://www.oricon.co.jp/prof/684430/rank/single/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_21131",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2018,
+          "name": "ジョジョの奇妙な冒険 黄金の風",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21131"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://jojo-animation.com/news/2019/01/news4.php",
+        "https://jojo-animation.com/music/2019/01/bm01.php"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_62626",
+      "beforeTitle": "Kaimin! Anmin! Syalist Seikatsu",
+      "title": "快眠！安眠！スヤリスト生活",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_5038",
+          "name": "水瀬いのり",
+          "evidenceUrls": [
+            "https://ao-buta.com/news/?id=47970"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_23362",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2020,
+          "name": "魔王城でおやすみ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23362"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://www.youtube.com/watch?v=Ui-KKFZKIq4",
+        "https://contents.oricon.co.jp/prof/586696/products/1367973/1/",
+        "https://contents.oricon.co.jp/prof/586696/lyrics/45089/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_65450",
+      "beforeTitle": "Nainai",
+      "title": "ないない",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_7395",
+          "name": "ReoNa",
+          "evidenceUrls": [
+            "https://www.sonymusic.co.jp/artist/ReoNa/info/527816",
+            "https://www.sonymusic.co.jp/artist/ReoNa/info/529127"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_23751",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2021,
+          "name": "シャドーハウス",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23751"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/ReoNa/info/527816",
+        "https://www.sonymusic.co.jp/artist/ReoNa/info/529127"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_66851",
+      "beforeTitle": "Andante ni Koi o Shite!",
+      "title": "アンダンテに恋をして！",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_163",
+          "name": "angela",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22339"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_23895",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2021,
+          "name": "乙女ゲームの破滅フラグしかない 悪役令嬢に転生してしまった…X",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23895"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://hamehura-anime.com/music-op/",
+        "https://angela-official.com/news/8714"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_67950",
+      "beforeTitle": "Mienai kara ne!?",
+      "title": "見えないからね!?",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_5927",
+          "name": "雨宮天",
+          "evidenceUrls": [
+            "https://konosuba.com/10th_anniv/event/report/day/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_24156",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2021,
+          "name": "見える子ちゃん",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24156"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://mierukochan.jp/music.html",
+        "https://www.uta-net.com/user/search/anime_list_2.html?tno=15691"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_70217",
+      "beforeTitle": "Shall we Dance?",
+      "title": "シャル・ウィ・ダンス？",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_7395",
+          "name": "ReoNa",
+          "evidenceUrls": [
+            "https://www.sonymusic.co.jp/artist/ReoNa/info/527816",
+            "https://www.sonymusic.co.jp/artist/ReoNa/info/529127"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_24715",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2022,
+          "name": "シャドーハウス 2nd Season",
+          "evidenceUrls": [
+            "https://shadowshouse-anime.com/music/op.html",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24715"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://shadowshouse-anime.com/music/op.html",
+        "https://www.sonymusic.co.jp/artist/ReoNa/discography/VVCL-2073",
+        "https://www.sonymusic.co.jp/artist/ReoNa/discography/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_71381",
+      "beforeTitle": "This Fffire",
+      "title": "This Fffire",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_3699",
+          "name": "Franz Ferdinand",
+          "evidenceUrls": [
+            "https://eiga.com/news/20220708/3/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_25775",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2022,
+          "name": "サイバーパンク エッジランナーズ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25775"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://eiga.com/news/20220708/3/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_73512",
+      "beforeTitle": "W●RK",
+      "title": "W●RK",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_7695",
+          "name": "millennium parade",
+          "evidenceUrls": [
+            "https://www.kronekodow.com/news_detail.php?id=7463&r_page=9",
+            "https://www.kronekodow.com/news_detail.php?id=7504&r_page=9"
+          ]
+        },
+        {
+          "id": "artist_2335",
+          "name": "椎名林檎",
+          "evidenceUrls": [
+            "https://www.kronekodow.com/news_detail.php?id=7463&r_page=9",
+            "https://www.kronekodow.com/news_detail.php?id=7504&r_page=9"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_23963",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2023,
+          "name": "地獄楽",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23963"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://www.kronekodow.com/news_detail.php?id=7463&r_page=9",
+        "https://www.kronekodow.com/news_detail.php?id=7504&r_page=9"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_8301",
+      "beforeTitle": "courage",
+      "title": "courage",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_4441",
+          "name": "戸松遥",
+          "evidenceUrls": [
+            "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/SMCL-369?bcRefId=70005303_SMCL-369_01VFL",
+            "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/buy/SMCL-369"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_15804",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2014,
+          "name": "ソードアート・オンライン II",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15804"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/SMCL-369?bcRefId=70005303_SMCL-369_01VFL",
+        "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/buy/SMCL-369"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_8579",
+      "beforeTitle": "Oración",
+      "title": "オラシオン",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_5151",
+          "name": "茅野愛衣",
+          "evidenceUrls": [
+            "https://konosuba.com/10th_anniv/event/report/day/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_15784",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2014,
+          "name": "ノーゲーム･ノーライフ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15784"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://ngnl.jp/tv/goods/music.html",
+        "https://artist.cdjournal.com/d/orasion/4114032470"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_8994",
+      "beforeTitle": "Donna Toki mo Zutto",
+      "title": "どんなときもずっと",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_5478",
+          "name": "μ's",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14062"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_15812",
+          "type": "ED",
+          "number": 2,
+          "animeYear": 2014,
+          "name": "ラブライブ！ School idol project",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15812"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://www.bandainamco.co.jp/cgi-bin/releases/index.cgi/press/5461?entry_id=4973#page=2",
+        "https://tower.jp/item/3472956"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_9221",
+      "beforeTitle": "Hologram",
+      "title": "ホログラム",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_4247",
+          "name": "NICO Touches the Walls",
+          "evidenceUrls": [
+            "https://www.sonymusic.co.jp/artist/nicotouchesthewalls/discography/KSCL-1438",
+            "https://bigiphealthcheck.oricon.co.jp/prof/386109/products/826673/1/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_10216",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2009,
+          "name": "鋼の錬金術師 FULLMETAL ALCHEMIST",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10216"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 63,
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/nicotouchesthewalls/discography/KSCL-1438",
+        "https://bigiphealthcheck.oricon.co.jp/prof/386109/products/826673/1/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_16746",
+      "beforeTitle": "The Sore Feet Song",
+      "title": "The Sore Feet Song",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_3830",
+          "name": "Ally Kerr",
+          "evidenceUrls": [
+            "https://artist.cdjournal.com/d/the-sore-feet-song/4105081853"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_5923",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2005,
+          "name": "蟲師",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=5923"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 62,
+      "evidenceUrls": [
+        "https://artist.cdjournal.com/d/the-sore-feet-song/4105081853"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_16971",
+      "beforeTitle": "Pray",
+      "title": "Pray",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_3324",
+          "name": "Tommy heavenly⁶",
+          "evidenceUrls": [
+            "https://www.sonymusic.co.jp/artist/Tommyheavenly6/profile/",
+            "https://www.sonymusic.co.jp/artist/Tommyheavenly6/discography/SEJL-90"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_6236",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2006,
+          "name": "銀魂",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6236"
+          ]
+        },
+        {
+          "animeId": "anime_14996",
+          "type": "ED",
+          "number": 2,
+          "animeYear": 2013,
+          "name": "劇場版 銀魂 完結篇 万事屋よ永遠なれ",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14996"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 62,
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/Tommyheavenly6/profile/",
+        "https://www.sonymusic.co.jp/artist/Tommyheavenly6/discography/SEJL-90"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_20729",
+      "beforeTitle": "Dead END",
+      "title": "Dead END",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_3387",
+          "name": "飛蘭",
+          "evidenceUrls": [
+            "https://www.faylan.jp/disco/026/index.html"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_12896",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2011,
+          "name": "未来日記",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12896"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 62,
+      "evidenceUrls": [
+        "https://www.faylan.jp/disco/026/index.html"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_23266",
+      "beforeTitle": "Hello,world!",
+      "title": "Hello,world!",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_2878",
+          "name": "BUMP OF CHICKEN",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25920"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_16340",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2015,
+          "name": "血界戦線",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16340"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 62,
+      "evidenceUrls": [
+        "https://kekkaisensen.com/1st/products/music/index.html",
+        "https://www.bumpofchicken.com/videos/144"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_23275",
+      "beforeTitle": "Punky Funky Love",
+      "title": "Punky Funky Love",
+      "titleDecision": "official-letter-title-retained",
+      "artists": [
+        {
+          "id": "artist_3821",
+          "name": "GRANRODEO",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15002"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_16343",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2015,
+          "name": "黒子のバスケ 第3期",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16343"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 62,
+      "evidenceUrls": [
+        "https://granrodeo.net/musics/11471",
+        "https://granrodeo.net/musics/11473"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_23378",
+      "beforeTitle": "F・Rie・N・D・Shi・Ta・I",
+      "title": "ふ・れ・ん・ど・し・た・い",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_6311",
+          "name": "学園生活部",
+          "evidenceUrls": [
+            "https://gakkougurashi.com/news/index00250000.html",
+            "https://gakkougurashi.com/news/index00180000.html"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_16603",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2015,
+          "name": "がっこうぐらし！",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16603"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 62,
+      "evidenceUrls": [
+        "https://gakkougurashi.com/news/index00250000.html",
+        "https://gakkougurashi.com/news/index00180000.html"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_25036",
+      "beforeTitle": "Uchiage Hanabi",
+      "title": "打上花火",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_5976",
+          "name": "DAOKO",
+          "evidenceUrls": [
+            "https://daoko.jp/discography/daoko-3rd-single%E3%80%8E%E6%89%93%E4%B8%8A%E8%8A%B1%E7%81%AB%E3%80%8F/",
+            "https://daoko.jp/discography/%E6%8B%9D%E5%95%93%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E3%81%95%E3%82%88%E3%81%86%E3%81%AA%E3%82%89%E9%85%8D%E4%BF%A1%E9%99%90%E5%AE%9A%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9/"
+          ]
+        },
+        {
+          "id": "artist_6730",
+          "name": "米津玄師",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23843",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18485"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_19481",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2017,
+          "name": "打ち上げ花火、下から見るか？横から見るか？",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19481"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 62,
+      "evidenceUrls": [
+        "https://daoko.jp/discography/daoko-3rd-single%E3%80%8E%E6%89%93%E4%B8%8A%E8%8A%B1%E7%81%AB%E3%80%8F/",
+        "https://daoko.jp/discography/%E6%8B%9D%E5%95%93%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E3%81%95%E3%82%88%E3%81%86%E3%81%AA%E3%82%89%E9%85%8D%E4%BF%A1%E9%99%90%E5%AE%9A%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_33632",
+      "beforeTitle": "Kyoumen no Nami",
+      "title": "鏡面の波",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_6819",
+          "name": "YURiKA",
+          "evidenceUrls": [
+            "https://www.toho-ent.co.jp/actor/1127",
+            "https://www.land-of-the-lustrous.com/music/op.html"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_19614",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2017,
+          "name": "宝石の国",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19614"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 62,
+      "evidenceUrls": [
+        "https://www.toho-ent.co.jp/actor/1127",
+        "https://www.land-of-the-lustrous.com/music/op.html"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_55496",
+      "beforeTitle": "Polaris",
+      "title": "ポラリス",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_6318",
+          "name": "BLUE ENCOUNT",
+          "evidenceUrls": [
+            "https://www.sonymusic.co.jp/artist/BLUEENCOUNT/discography/buy/KSCL-3202",
+            "https://heroaca.com/music/music_4th/"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_22265",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2019,
+          "name": "僕のヒーローアカデミア 第4期",
+          "evidenceUrls": [
+            "https://heroaca.com/music/music_4th/",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22265"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 62,
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/BLUEENCOUNT/discography/buy/KSCL-3202",
+        "https://heroaca.com/music/music_4th/"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    },
+    {
+      "id": "amq_64419",
+      "beforeTitle": "Yasashii Suisei",
+      "title": "優しい彗星",
+      "titleDecision": "restored-original-japanese-title",
+      "artists": [
+        {
+          "id": "artist_8355",
+          "name": "YOASOBI",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25783",
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24724"
+          ]
+        }
+      ],
+      "anime": [
+        {
+          "animeId": "anime_23749",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2021,
+          "name": "BEASTARS",
+          "evidenceUrls": [
+            "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23749"
+          ]
+        }
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 62,
+      "evidenceUrls": [
+        "https://www.youtube.com/watch?v=1dr4HfjgtUU",
+        "https://tower.jp/article/news/2021/01/14/tg005",
+        "https://www.lc.tower.jp/article/feature_item/2021/01/20/0701"
+      ],
+      "nameReviewStatus": "reviewed",
+      "audioSearchStatus": "pending",
+      "note": null
+    }
+  ]
+}

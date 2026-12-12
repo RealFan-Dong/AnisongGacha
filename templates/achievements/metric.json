@@ -1,0 +1,1 @@
+{"id":"template_metric","enabled":false,"title":"【模板】累计抽取","description":"累计抽取 {target} 次，当前 {current} 次","icon":"🎵","category":"draw","hidden":false,"rule":{"kind":"metric","metric":"totalDraws"},"tiers":[{"id":"stage_1","target":10,"points":5},{"id":"stage_2","target":100,"points":10}]}

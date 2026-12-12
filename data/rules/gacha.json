@@ -1,0 +1,17 @@
+{
+  "version": "gacha-owned-weight-v1",
+  "rates": {
+    "LR": 1,
+    "UR": 2.5,
+    "SSR": 6,
+    "SR": 12,
+    "R": 30,
+    "N": 48.5
+  },
+  "ownershipWeights": {
+    "version": "ownership-fixed-v1",
+    "unownedWeight": 1,
+    "ownedWeight": 0.25,
+    "strategy": "batch-start"
+  }
+}

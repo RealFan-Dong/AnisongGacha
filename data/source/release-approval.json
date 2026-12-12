@@ -1,0 +1,7 @@
+{
+  "catalogVersion": "local-verified-20261212-v1",
+  "scope": "local-only",
+  "metadataRedistributionConfirmed": false,
+  "difficultyDirectionConfirmed": true,
+  "note": "仅本机使用已核对事实元数据；公开再分发许可尚未确认，不授权公开部署。"
+}

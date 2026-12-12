@@ -1,0 +1,4942 @@
+{
+  "checkedAt": "2026-12-12",
+  "batch": 6,
+  "topic": "Aqours",
+  "beforeSongs": 480,
+  "addedSongs": 100,
+  "afterSongs": 580,
+  "counts": {
+    "LR": 0,
+    "UR": 3,
+    "SSR": 14,
+    "SR": 10,
+    "R": 73,
+    "N": 0
+  },
+  "provisionalRatings": 72,
+  "measuredRatings": 28,
+  "animationSongs": 24,
+  "projectRelatedSongs": 76,
+  "method": [
+    "从三套Aqours CHRONICLE官方日文曲目表选取91首，并补齐九位成员各一首TV动画第2期Blu-ray特典独唱，合计100个不重复曲名。",
+    "不收录同曲不同主唱或现场版本来凑数量；空も心も晴れるから只取9人版；不收录两首Saint Aqours Snow合作曲。",
+    "歌名采用官方日文栏；官方字母曲名、Aqours和feat.初音ミク等原始署名保留。角色名与声优名展开为日文，分组和二人/三人曲逐曲对应实际成员。",
+    "唱片公司目录、企划官网、官方Blu-ray介绍为主要证据；LL-Fans逐曲阵容为交叉参考。地元愛曲名的问号按官网与原始发行资料恢复为♡。",
+    "仅将有真实TV/电影用途的曲目标为OP/ED/IN；其余明确标为IM企划关联曲或特典曲，不虚构动画插曲用途。",
+    "可准确匹配AMQ ID的曲目沿用有效指标中位数；其余recognitionPercent=null、provisional=true，依原缺失值规则暂定R。名称核对不等于音源检索核验，新增保持pending并手动入池。"
+  ],
+  "newArtists": [
+    {
+      "id": "artist_6648",
+      "name": "Aqours",
+      "aliases": [],
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+      ]
+    },
+    {
+      "id": "artist_local_aqours_chika",
+      "name": "高海千歌（CV.伊波杏樹）",
+      "aliases": [
+        "Chika Takami",
+        "Anju Inami"
+      ],
+      "evidenceUrls": [
+        "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ]
+    },
+    {
+      "id": "artist_local_aqours_riko",
+      "name": "桜内梨子（CV.逢田梨香子）",
+      "aliases": [
+        "Riko Sakurauchi",
+        "Rikako Aida"
+      ],
+      "evidenceUrls": [
+        "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ]
+    },
+    {
+      "id": "artist_local_aqours_kanan",
+      "name": "松浦果南（CV.諏訪ななか）",
+      "aliases": [
+        "Kanan Matsuura",
+        "Nanaka Suwa"
+      ],
+      "evidenceUrls": [
+        "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ]
+    },
+    {
+      "id": "artist_local_aqours_dia",
+      "name": "黒澤ダイヤ（CV.小宮有紗）",
+      "aliases": [
+        "Dia Kurosawa",
+        "Arisa Komiya"
+      ],
+      "evidenceUrls": [
+        "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ]
+    },
+    {
+      "id": "artist_local_aqours_you",
+      "name": "渡辺 曜（CV.斉藤朱夏）",
+      "aliases": [
+        "You Watanabe",
+        "Shuka Saito"
+      ],
+      "evidenceUrls": [
+        "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ]
+    },
+    {
+      "id": "artist_local_aqours_yoshiko",
+      "name": "津島善子（CV.小林愛香）",
+      "aliases": [
+        "Yoshiko Tsushima",
+        "Aika Kobayashi"
+      ],
+      "evidenceUrls": [
+        "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ]
+    },
+    {
+      "id": "artist_local_aqours_hanamaru",
+      "name": "国木田花丸（CV.高槻かなこ）",
+      "aliases": [
+        "Hanamaru Kunikida",
+        "Kanako Takatsuki"
+      ],
+      "evidenceUrls": [
+        "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ]
+    },
+    {
+      "id": "artist_local_aqours_mari",
+      "name": "小原鞠莉（CV.鈴木愛奈）",
+      "aliases": [
+        "Mari Ohara",
+        "Aina Suzuki"
+      ],
+      "evidenceUrls": [
+        "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ]
+    },
+    {
+      "id": "artist_local_aqours_ruby",
+      "name": "黒澤ルビィ（CV.降幡愛）",
+      "aliases": [
+        "Ruby Kurosawa",
+        "Ai Furihata"
+      ],
+      "evidenceUrls": [
+        "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ]
+    }
+  ],
+  "newOrigins": [
+    {
+      "id": "project_local_lovelive_sunshine",
+      "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+      "zhHans": null,
+      "year": null,
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+      ]
+    },
+    {
+      "id": "anime_17985",
+      "name": "ラブライブ！サンシャイン!!",
+      "zhHans": null,
+      "year": 2016,
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      ]
+    },
+    {
+      "id": "anime_20000",
+      "name": "ラブライブ！サンシャイン!! 第2期",
+      "zhHans": null,
+      "year": 2017,
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+      ]
+    },
+    {
+      "id": "anime_21110",
+      "name": "ラブライブ！サンシャイン!! The School Idol Movie Over the Rainbow",
+      "zhHans": null,
+      "year": 2019,
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.lovelive-anime.jp/uranohoshi/movie/"
+      ]
+    },
+    {
+      "id": "anime_25928",
+      "name": "幻日のヨハネ -SUNSHINE in the MIRROR-",
+      "zhHans": null,
+      "year": 2023,
+      "evidenceUrls": [
+        "https://www.yohane.net/news/detail/?page=01_2217"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "id": "amq_34003",
+      "title": "君のこころは輝いてるかい？",
+      "oldTitle": "Kimi no Kokoro wa Kagayaiteru kai?",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/120",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2017,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 1,
+        "track": 1,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/120",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 52,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_9e105fa88994",
+      "title": "Step! ZERO to ONE",
+      "oldTitle": "Step! ZERO to ONE",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/121",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 1,
+        "track": 2,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/121",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_1378e2c6ad49",
+      "title": "Aqours☆HEROES",
+      "oldTitle": "Aqours☆HEROES",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/122",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 1,
+        "track": 3,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/122",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_51774",
+      "title": "恋になりたいAQUARIUM",
+      "oldTitle": "Koi ni Naritai AQUARIUM",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/123",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 1,
+        "track": 4,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/123",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SR",
+      "recognitionPercent": 36,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_0e5e2b87a811",
+      "title": "待ってて愛のうた",
+      "oldTitle": "Mattete Aino Uta",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/124",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 1,
+        "track": 5,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/124",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_af4daefe0e0d",
+      "title": "届かない星だとしても",
+      "oldTitle": "Todokanai Hoshidatoshitemo",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/125",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 1,
+        "track": 6,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/125",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_51773",
+      "title": "HAPPY PARTY TRAIN",
+      "oldTitle": "HAPPY PARTY TRAIN",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/155",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 1,
+        "track": 7,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/155",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 42,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_c8b800d6565a",
+      "title": "SKY JOURNEY",
+      "oldTitle": "SKY JOURNEY",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/156",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 1,
+        "track": 8,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/156",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_6d8e9ff2ae7c",
+      "title": "少女以上の恋がしたい",
+      "oldTitle": "Shojo Ijo no Koi ga Shitai",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/157",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 1,
+        "track": 9,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/157",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_24200",
+      "title": "青空Jumping Heart",
+      "oldTitle": "Aozora Jumping Heart",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/132",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_17985",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2016,
+          "name": "ラブライブ！サンシャイン!!",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+          ]
+        },
+        {
+          "animeId": "anime_20000",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2017,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 1,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/132",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 61.5,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_24203",
+      "title": "決めたよHand in Hand",
+      "oldTitle": "Kimeta yo Hand in Hand",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_chika",
+          "name": "高海千歌（CV.伊波杏樹）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/134",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_riko",
+          "name": "桜内梨子（CV.逢田梨香子）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/134",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_you",
+          "name": "渡辺 曜（CV.斉藤朱夏）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/134",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_17985",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2016,
+          "name": "ラブライブ！サンシャイン!!",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 2,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/134",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 48,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_24202",
+      "title": "ダイスキだったらダイジョウブ！",
+      "oldTitle": "Daisuki Dattara Daijoubu!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_chika",
+          "name": "高海千歌（CV.伊波杏樹）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/135",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_riko",
+          "name": "桜内梨子（CV.逢田梨香子）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/135",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_you",
+          "name": "渡辺 曜（CV.斉藤朱夏）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/135",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_17985",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2016,
+          "name": "ラブライブ！サンシャイン!!",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 3,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/135",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 38,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_24209",
+      "title": "夢で夜空を照らしたい",
+      "oldTitle": "Yume de Yozora o Terashitai",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_chika",
+          "name": "高海千歌（CV.伊波杏樹）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/138",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_riko",
+          "name": "桜内梨子（CV.逢田梨香子）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/138",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_you",
+          "name": "渡辺 曜（CV.斉藤朱夏）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/138",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_yoshiko",
+          "name": "津島善子（CV.小林愛香）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/138",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_hanamaru",
+          "name": "国木田花丸（CV.高槻かなこ）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/138",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_ruby",
+          "name": "黒澤ルビィ（CV.降幡愛）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/138",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_17985",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2016,
+          "name": "ラブライブ！サンシャイン!!",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 4,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/138",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 38,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_24204",
+      "title": "未熟DREAMER",
+      "oldTitle": "Mijuku DREAMER",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/139",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_17985",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2016,
+          "name": "ラブライブ！サンシャイン!!",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 5,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/139",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 39,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_24206",
+      "title": "想いよひとつになれ",
+      "oldTitle": "Omoi yo Hitotsu ni Nare",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_chika",
+          "name": "高海千歌（CV.伊波杏樹）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/142",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_kanan",
+          "name": "松浦果南（CV.諏訪ななか）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/142",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_dia",
+          "name": "黒澤ダイヤ（CV.小宮有紗）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/142",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_you",
+          "name": "渡辺 曜（CV.斉藤朱夏）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/142",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_yoshiko",
+          "name": "津島善子（CV.小林愛香）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/142",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_hanamaru",
+          "name": "国木田花丸（CV.高槻かなこ）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/142",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_mari",
+          "name": "小原鞠莉（CV.鈴木愛奈）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/142",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_ruby",
+          "name": "黒澤ルビィ（CV.降幡愛）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/142",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_17985",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2016,
+          "name": "ラブライブ！サンシャイン!!",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 6,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/142",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 41,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_24205",
+      "title": "MIRAI TICKET",
+      "oldTitle": "MIRAI TICKET",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/143",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_17985",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2016,
+          "name": "ラブライブ！サンシャイン!!",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 7,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/143",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 46,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_24201",
+      "title": "ユメ語るよりユメ歌おう",
+      "oldTitle": "Yume Kataru yori Yume Utaou",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/136",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_17985",
+          "type": "ED",
+          "number": 2,
+          "animeYear": 2016,
+          "name": "ラブライブ！サンシャイン!!",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 8,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/136",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 60,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_db73e0d6cf89",
+      "title": "Pops heartで踊るんだもん！",
+      "oldTitle": "Pops heart de Odorundamon!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/140",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 9,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/140",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_f0b4e5c246cb",
+      "title": "Waku-Waku-Week!",
+      "oldTitle": "Waku-Waku-Week!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_yoshiko",
+          "name": "津島善子（CV.小林愛香）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/146",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_hanamaru",
+          "name": "国木田花丸（CV.高槻かなこ）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/146",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_ruby",
+          "name": "黒澤ルビィ（CV.降幡愛）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/146",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 11,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/146",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_365bb2825924",
+      "title": "Daydream Warrior",
+      "oldTitle": "Daydream Warrior",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/148",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 12,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/148",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_0230e600a46e",
+      "title": "G線上のシンデレラ",
+      "oldTitle": "G Senjono Cinderella",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_kanan",
+          "name": "松浦果南（CV.諏訪ななか）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/149",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_dia",
+          "name": "黒澤ダイヤ（CV.小宮有紗）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/149",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_mari",
+          "name": "小原鞠莉（CV.鈴木愛奈）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/149",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 13,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/149",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_4c4b922ade69",
+      "title": "スリリング・ワンウェイ",
+      "oldTitle": "thrilling one way",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/150",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 14,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/150",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_5f239344b9c0",
+      "title": "太陽を追いかけろ！",
+      "oldTitle": "Taiyo o Oikakero!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/151",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 2,
+        "track": 15,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/151",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_7651",
+      "title": "未来の僕らは知ってるよ",
+      "oldTitle": "Mirai no Bokura wa Shitteru yo",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/169",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2017,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 3,
+        "track": 1,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/169",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 50,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_34009",
+      "title": "MY舞☆TONIGHT",
+      "oldTitle": "MY Mai☆TONIGHT",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/173",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2017,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 3,
+        "track": 2,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/173",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 47,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_34008",
+      "title": "MIRACLE WAVE",
+      "oldTitle": "MIRACLE WAVE",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/174",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2017,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 3,
+        "track": 3,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/174",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 43,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_34010",
+      "title": "空も心も晴れるから",
+      "oldTitle": "Sora mo Kokoro mo Hareru kara",
+      "versionLabel": "9人Ver",
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/141",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2017,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 3,
+        "track": 4,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/141",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SR",
+      "recognitionPercent": 36,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_36504",
+      "title": "WATER BLUE NEW WORLD",
+      "oldTitle": "WATER BLUE NEW WORLD",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/179",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2017,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 3,
+        "track": 6,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/179",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 40,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_36505",
+      "title": "WONDERFUL STORIES",
+      "oldTitle": "WONDERFUL STORIES",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/180",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2017,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 3,
+        "track": 7,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/180",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 43,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_34002",
+      "title": "勇気はどこに？君の胸に！",
+      "oldTitle": "Yuuki wa Doko ni? Kimi no Mune ni!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/171",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "ED",
+          "number": 2,
+          "animeYear": 2017,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 3,
+        "track": 8,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/171",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "UR",
+      "recognitionPercent": 58,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_51987",
+      "title": "キセキヒカル",
+      "oldTitle": "Kiseki Hikaru",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/189",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_21110",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2019,
+          "name": "ラブライブ！サンシャイン!! The School Idol Movie Over the Rainbow",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+            "https://www.lovelive-anime.jp/uranohoshi/movie/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 3,
+        "track": 9,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/189",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SR",
+      "recognitionPercent": 28,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_ce62e5db37c1",
+      "title": "Landing action Yeah!!",
+      "oldTitle": "Landing action Yeah!!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/164",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 4,
+        "track": 1,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/164",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_a67d5b9c0343",
+      "title": "ハミングフレンド",
+      "oldTitle": "Humming Friend",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/133",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 4,
+        "track": 2,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/133",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_6bfa23691a06",
+      "title": "サンシャインぴっかぴか音頭",
+      "oldTitle": "Sunshine Pikkapika Ondo",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/137",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 4,
+        "track": 3,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/137",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_fa0bc5baaf55",
+      "title": "君の瞳を巡る冒険",
+      "oldTitle": "Kimi no Hitomi o Meguru Boken",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/170",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 4,
+        "track": 4,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/170",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_ee082b478edd",
+      "title": "“MY LIST” to you!",
+      "oldTitle": "MY LIST to you!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/172",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 4,
+        "track": 5,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/172",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_2e95458b458e",
+      "title": "夏への扉 Never end ver.",
+      "oldTitle": "Natsu e no Tobira: Never end ver.",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_riko",
+          "name": "桜内梨子（CV.逢田梨香子）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/165",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_hanamaru",
+          "name": "国木田花丸（CV.高槻かなこ）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/165",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_mari",
+          "name": "小原鞠莉（CV.鈴木愛奈）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/165",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 4,
+        "track": 6,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/165",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_33a5ac63c97c",
+      "title": "真夏は誰のモノ？",
+      "oldTitle": "Manatsu wa Dare no Mono?",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_dia",
+          "name": "黒澤ダイヤ（CV.小宮有紗）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/166",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_ruby",
+          "name": "黒澤ルビィ（CV.降幡愛）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/166",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 4,
+        "track": 7,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/166",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_e856a0f66ec3",
+      "title": "地元愛♡満タン☆サマーライフ",
+      "oldTitle": "Jimoai?Mantan☆Summer Life",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_you",
+          "name": "渡辺 曜（CV.斉藤朱夏）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/167",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_yoshiko",
+          "name": "津島善子（CV.小林愛香）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/167",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 4,
+        "track": 8,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/167",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_a9adb4e83efc",
+      "title": "夏の終わりの雨音が",
+      "oldTitle": "Natsu no Owari no Amaoto ga",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_chika",
+          "name": "高海千歌（CV.伊波杏樹）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/168",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_kanan",
+          "name": "松浦果南（CV.諏訪ななか）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/168",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 4,
+        "track": 9,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/168",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_ff48d677535d",
+      "title": "ジングルベルがとまらない",
+      "oldTitle": "Jingle Bells ga Tomaranai",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/144",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 4,
+        "track": 10,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/144",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_44cc7a08e080",
+      "title": "聖なる日の祈り",
+      "oldTitle": "Seinaru Hino Inori",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/145",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 4,
+        "track": 11,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/145",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_5afceb364e0a",
+      "title": "Future flight",
+      "oldTitle": "Future flight",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/286",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2015～2017)",
+        "disc": 4,
+        "track": 12,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69200/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+        "https://www.ll-fans.jp/data/song/286",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_b83a024ae647",
+      "title": "ホップ・ステップ・ワーイ！",
+      "oldTitle": "Hop Step Yippee!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/193",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 1,
+        "track": 1,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/193",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_575cc8613c3b",
+      "title": "Thank you, FRIENDS!!",
+      "oldTitle": "Thank you, FRIENDS!!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/194",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 1,
+        "track": 2,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/194",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_7cd93c27f1ca",
+      "title": "No.10",
+      "oldTitle": "No.10",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/195",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 1,
+        "track": 3,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/195",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_60f7088a3b4d",
+      "title": "ハジマリロード",
+      "oldTitle": "HAJIMARI ROAD",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_yoshiko",
+          "name": "津島善子（CV.小林愛香）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/196",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_hanamaru",
+          "name": "国木田花丸（CV.高槻かなこ）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/196",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_ruby",
+          "name": "黒澤ルビィ（CV.降幡愛）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/196",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 1,
+        "track": 4,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/196",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_610e98562123",
+      "title": "Marine Border Parasol",
+      "oldTitle": "Marine Border Parasol",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_chika",
+          "name": "高海千歌（CV.伊波杏樹）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/198",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_riko",
+          "name": "桜内梨子（CV.逢田梨香子）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/198",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_you",
+          "name": "渡辺 曜（CV.斉藤朱夏）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/198",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 1,
+        "track": 5,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/198",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_0f8ce74e7c3e",
+      "title": "予測不可能Driving!",
+      "oldTitle": "Yosoku Fukano Driving!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_kanan",
+          "name": "松浦果南（CV.諏訪ななか）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/197",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_dia",
+          "name": "黒澤ダイヤ（CV.小宮有紗）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/197",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_mari",
+          "name": "小原鞠莉（CV.鈴木愛奈）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/197",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 1,
+        "track": 6,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/197",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_51982",
+      "title": "僕らの走ってきた道は…",
+      "oldTitle": "Bokura no Hashittekita Michi wa...",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/199",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_21110",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2019,
+          "name": "ラブライブ！サンシャイン!! The School Idol Movie Over the Rainbow",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+            "https://www.lovelive-anime.jp/uranohoshi/movie/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 1,
+        "track": 7,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/199",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SR",
+      "recognitionPercent": 29,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_51988",
+      "title": "逃走迷走メビウスループ",
+      "oldTitle": "Tousou Meisou Möbius Loop",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_kanan",
+          "name": "松浦果南（CV.諏訪ななか）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/201",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_dia",
+          "name": "黒澤ダイヤ（CV.小宮有紗）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/201",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_mari",
+          "name": "小原鞠莉（CV.鈴木愛奈）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/201",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_21110",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2019,
+          "name": "ラブライブ！サンシャイン!! The School Idol Movie Over the Rainbow",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+            "https://www.lovelive-anime.jp/uranohoshi/movie/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 1,
+        "track": 8,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/201",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SR",
+      "recognitionPercent": 27,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_51986",
+      "title": "Hop? Stop? Nonstop!",
+      "oldTitle": "Hop? Stop? Nonstop!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/202",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_21110",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2019,
+          "name": "ラブライブ！サンシャイン!! The School Idol Movie Over the Rainbow",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+            "https://www.lovelive-anime.jp/uranohoshi/movie/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 1,
+        "track": 9,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/202",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SR",
+      "recognitionPercent": 29,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_51985",
+      "title": "Brightest Melody",
+      "oldTitle": "Brightest Melody",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/204",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_21110",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2019,
+          "name": "ラブライブ！サンシャイン!! The School Idol Movie Over the Rainbow",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+            "https://www.lovelive-anime.jp/uranohoshi/movie/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 1,
+        "track": 10,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/204",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": 25,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_51983",
+      "title": "Next SPARKLING!!",
+      "oldTitle": "Next SPARKLING!!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/200",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_21110",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2019,
+          "name": "ラブライブ！サンシャイン!! The School Idol Movie Over the Rainbow",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+            "https://www.lovelive-anime.jp/uranohoshi/movie/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 1,
+        "track": 11,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/200",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SR",
+      "recognitionPercent": 28,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_477c4e7ac061",
+      "title": "i-n-g, I TRY!!",
+      "oldTitle": "i-n-g, I TRY!!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/207",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 1,
+        "track": 13,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/207",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_1095ad6f8f7c",
+      "title": "Jump up HIGH!!",
+      "oldTitle": "Jump up HIGH!!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/206",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 1,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/206",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_1b7c5e7e1537",
+      "title": "冒険Type A, B, C!!",
+      "oldTitle": "Boken Type A, B, C!!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/208",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 2,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/208",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_64839",
+      "title": "未体験HORIZON",
+      "oldTitle": "Mitaiken HORIZON",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/209",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 3,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/209",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SR",
+      "recognitionPercent": 35,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_a023fb1b8da6",
+      "title": "Deep Resonance",
+      "oldTitle": "Deep Resonance",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/210",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 4,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/210",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_de39e909fc47",
+      "title": "Dance with Minotaurus",
+      "oldTitle": "Dance with Minotaurus",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/211",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 5,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/211",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_259796c1e634",
+      "title": "KOKORO Magic \"A to Z\"",
+      "oldTitle": "KOKORO Magic \"A to Z\"",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/212",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 6,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/212",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_c83e9c5db1e4",
+      "title": "Wake up, Challenger!!",
+      "oldTitle": "Wake up, Challenger!!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/213",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 7,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/213",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_a0feb2be2173",
+      "title": "Fantastic Departure!",
+      "oldTitle": "Fantastic Departure!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/253",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 8,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/253",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_331960d17924",
+      "title": "Aqours Pirates Desire",
+      "oldTitle": "Aqours Pirates Desire",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/254",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 9,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/254",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_581631837ff5",
+      "title": "JIMO-AI Dash!",
+      "oldTitle": "JIMO-AI Dash!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/272",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 10,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/272",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_6398b5a6fad3",
+      "title": "キモチもユメも一緒だね！",
+      "oldTitle": "Kimochi mo Yume mo Issho da ne!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_hanamaru",
+          "name": "国木田花丸（CV.高槻かなこ）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/297",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_ruby",
+          "name": "黒澤ルビィ（CV.降幡愛）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/297",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 11,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/297",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_664679f60d4b",
+      "title": "涙が雪になる前に",
+      "oldTitle": "Namida ga Yuki ni Naru Mae ni",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_kanan",
+          "name": "松浦果南（CV.諏訪ななか）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/298",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_mari",
+          "name": "小原鞠莉（CV.鈴木愛奈）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/298",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 12,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/298",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_3e78587a549a",
+      "title": "Misty Frosty Love",
+      "oldTitle": "Misty Frosty Love",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_riko",
+          "name": "桜内梨子（CV.逢田梨香子）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/299",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_you",
+          "name": "渡辺 曜（CV.斉藤朱夏）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/299",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 13,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/299",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_0b7ac616369a",
+      "title": "Party! Party! PaPaPaParty!",
+      "oldTitle": "Party! Party! PaPaPaParty!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_local_aqours_chika",
+          "name": "高海千歌（CV.伊波杏樹）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/300",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_dia",
+          "name": "黒澤ダイヤ（CV.小宮有紗）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/300",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_local_aqours_yoshiko",
+          "name": "津島善子（CV.小林愛香）",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/300",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 14,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/300",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_916c548bdb82",
+      "title": "涙×",
+      "oldTitle": "Namida×",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/367",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2018～2020)",
+        "disc": 2,
+        "track": 15,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/69793/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/69793/",
+        "https://www.ll-fans.jp/data/song/367",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_92e28aacee02",
+      "title": "smile smile ship Start!",
+      "oldTitle": "smile smile ship Start!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/310",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 1,
+        "track": 1,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/310",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_1d0f3d442dda",
+      "title": "心の羽よ君へ飛んでけ！",
+      "oldTitle": "Kokoro no Hane yo Kimi e Tondeke!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/311",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 1,
+        "track": 2,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/311",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_b51737162daa",
+      "title": "DREAMY COLOR",
+      "oldTitle": "DREAMY COLOR",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/333",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 1,
+        "track": 3,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/333",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_67726",
+      "title": "KU-RU-KU-RU Cruller!",
+      "oldTitle": "KU-RU-KU-RU Cruller!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/348",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 1,
+        "track": 4,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/348",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SR",
+      "recognitionPercent": 29,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_108d13a4d53a",
+      "title": "SUKI for you, DREAM for you!",
+      "oldTitle": "SUKI for you, DREAM for you!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/349",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 1,
+        "track": 5,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/349",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_314112e1167a",
+      "title": "not ALONE not HITORI",
+      "oldTitle": "not ALONE not HITORI",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/387",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 1,
+        "track": 6,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/387",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_192b6a3f8003",
+      "title": "GEMSTONE \"DE‐A‐I\"",
+      "oldTitle": "GEMSTONE \"DE‐A‐I\"",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/419",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 1,
+        "track": 7,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/419",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_a98cd695c99e",
+      "title": "なんどだって約束！",
+      "oldTitle": "Nando datte YAKUSOKU!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/421",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 1,
+        "track": 8,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/421",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_ee78e4780edd",
+      "title": "ユメ+ミライ＝無限大",
+      "oldTitle": "Yume to Mirai de MUGENDAI",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/451",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 1,
+        "track": 9,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/451",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_a1490ca235e7",
+      "title": "BANZAI! digital trippers",
+      "oldTitle": "BANZAI! digital trippers",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/422",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_4753",
+          "name": "初音ミク",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+            "https://www.youtube.com/watch?v=HnsDEV7us08"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 1,
+        "track": 10,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/422",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_6c382da56984",
+      "title": "KA-GA-YA-KI-RA-RI-RA",
+      "oldTitle": "KA-GA-YA-KI-RA-RI-RA",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/443",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        },
+        {
+          "id": "artist_4753",
+          "name": "初音ミク",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+            "https://www.youtube.com/watch?v=HnsDEV7us08"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 1,
+        "track": 11,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/443",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_32dd6226d2ae",
+      "title": "SORA, FUJI, SUNSHINE!",
+      "oldTitle": "SORA, FUJI, SUNSHINE!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/550",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 2,
+        "track": 1,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/550",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_74513",
+      "title": "幻日ミステリウム",
+      "oldTitle": "Genjitsu Mysterium",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/556",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_25928",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2023,
+          "name": "幻日のヨハネ -SUNSHINE in the MIRROR-",
+          "evidenceUrls": [
+            "https://www.yohane.net/news/detail/?page=01_2217"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 2,
+        "track": 2,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/556",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SSR",
+      "recognitionPercent": 48,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_b3edf7ec91b2",
+      "title": "GAME ON！",
+      "oldTitle": "GAME ON!",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/568",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 2,
+        "track": 3,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/568",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "amq_74512",
+      "title": "キミノタメボクノタメ",
+      "oldTitle": "Kimi no Tame Boku no Tame",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/557",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_25928",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2023,
+          "name": "幻日のヨハネ -SUNSHINE in the MIRROR-",
+          "evidenceUrls": [
+            "https://www.yohane.net/news/detail/?page=01_2217"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 2,
+        "track": 4,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/557",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "SR",
+      "recognitionPercent": 36,
+      "provisional": false,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_fc41478c4e92",
+      "title": "SILENT PAIN",
+      "oldTitle": "SILENT PAIN",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/569",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 2,
+        "track": 5,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/569",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_ff7b93126292",
+      "title": "Deep Blue",
+      "oldTitle": "Deep Blue",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/610",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 2,
+        "track": 6,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/610",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_88decdc7b3df",
+      "title": "SAKURA-saku KOKORO-saku",
+      "oldTitle": "SAKURA-saku KOKORO-saku",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/668",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 2,
+        "track": 7,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/668",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_53cb03ddb5e4",
+      "title": "僕らの海でまた会おう",
+      "oldTitle": "Bokura no Umi de mata aou",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/669",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 2,
+        "track": 8,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/669",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_aa7ccaa34f08",
+      "title": "永久hours",
+      "oldTitle": "EIKYU hours",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/673",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 2,
+        "track": 9,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/673",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_444b32dbabaa",
+      "title": "僕らの旅は終わらない",
+      "oldTitle": "Bokura no Tabi wa Owaranai",
+      "versionLabel": null,
+      "artists": [
+        {
+          "id": "artist_6648",
+          "name": "Aqours",
+          "evidenceUrls": [
+            "https://www.ll-fans.jp/data/song/698",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_lovelive_sunshine",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!!（音楽プロジェクト）",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/artist/74947/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "ラブライブ！サンシャイン!! Aqours CHRONICLE (2021～2024)",
+        "disc": 2,
+        "track": 10,
+        "evidenceUrl": "https://catalog.bandainamcomusiclive.co.jp/release/84295/"
+      },
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+        "https://www.ll-fans.jp/data/song/698",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_8f12fe901758",
+      "title": "One More Sunshine Story",
+      "oldTitle": "One More Sunshine Story",
+      "versionLabel": "TVアニメ2期Blu-ray特典CD版",
+      "artists": [
+        {
+          "id": "artist_local_aqours_chika",
+          "name": "高海千歌（CV.伊波杏樹）",
+          "evidenceUrls": [
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "TVアニメ「ラブライブ！サンシャイン!!」2期 Blu-ray 特装限定版封入オリジナルソングCD",
+        "disc": null,
+        "track": null,
+        "evidenceUrl": "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+      },
+      "evidenceUrls": [
+        "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_fca8752aad55",
+      "title": "Pianoforte Monologue",
+      "oldTitle": "Pianoforte Monologue",
+      "versionLabel": "TVアニメ2期Blu-ray特典CD版",
+      "artists": [
+        {
+          "id": "artist_local_aqours_riko",
+          "name": "桜内梨子（CV.逢田梨香子）",
+          "evidenceUrls": [
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "TVアニメ「ラブライブ！サンシャイン!!」2期 Blu-ray 特装限定版封入オリジナルソングCD",
+        "disc": null,
+        "track": null,
+        "evidenceUrl": "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+      },
+      "evidenceUrls": [
+        "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_fea7acf81649",
+      "title": "さかなかなんだか？",
+      "oldTitle": null,
+      "versionLabel": "TVアニメ2期Blu-ray特典CD版",
+      "artists": [
+        {
+          "id": "artist_local_aqours_kanan",
+          "name": "松浦果南（CV.諏訪ななか）",
+          "evidenceUrls": [
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "TVアニメ「ラブライブ！サンシャイン!!」2期 Blu-ray 特装限定版封入オリジナルソングCD",
+        "disc": null,
+        "track": null,
+        "evidenceUrl": "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+      },
+      "evidenceUrls": [
+        "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_8ac1fbfbf261",
+      "title": "WHITE FIRST LOVE",
+      "oldTitle": "WHITE FIRST LOVE",
+      "versionLabel": "TVアニメ2期Blu-ray特典CD版",
+      "artists": [
+        {
+          "id": "artist_local_aqours_dia",
+          "name": "黒澤ダイヤ（CV.小宮有紗）",
+          "evidenceUrls": [
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "TVアニメ「ラブライブ！サンシャイン!!」2期 Blu-ray 特装限定版封入オリジナルソングCD",
+        "disc": null,
+        "track": null,
+        "evidenceUrl": "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+      },
+      "evidenceUrls": [
+        "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_63b39fcf9846",
+      "title": "Beginner's Sailing",
+      "oldTitle": "Beginner's Sailing",
+      "versionLabel": "TVアニメ2期Blu-ray特典CD版",
+      "artists": [
+        {
+          "id": "artist_local_aqours_you",
+          "name": "渡辺 曜（CV.斉藤朱夏）",
+          "evidenceUrls": [
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "TVアニメ「ラブライブ！サンシャイン!!」2期 Blu-ray 特装限定版封入オリジナルソングCD",
+        "disc": null,
+        "track": null,
+        "evidenceUrl": "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+      },
+      "evidenceUrls": [
+        "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_3567225dc3ca",
+      "title": "in this unstable world",
+      "oldTitle": "in this unstable world",
+      "versionLabel": "TVアニメ2期Blu-ray特典CD版",
+      "artists": [
+        {
+          "id": "artist_local_aqours_yoshiko",
+          "name": "津島善子（CV.小林愛香）",
+          "evidenceUrls": [
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "TVアニメ「ラブライブ！サンシャイン!!」2期 Blu-ray 特装限定版封入オリジナルソングCD",
+        "disc": null,
+        "track": null,
+        "evidenceUrl": "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+      },
+      "evidenceUrls": [
+        "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_5a53f7b81f4b",
+      "title": "おやすみなさん！",
+      "oldTitle": null,
+      "versionLabel": "TVアニメ2期Blu-ray特典CD版",
+      "artists": [
+        {
+          "id": "artist_local_aqours_hanamaru",
+          "name": "国木田花丸（CV.高槻かなこ）",
+          "evidenceUrls": [
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "TVアニメ「ラブライブ！サンシャイン!!」2期 Blu-ray 特装限定版封入オリジナルソングCD",
+        "disc": null,
+        "track": null,
+        "evidenceUrl": "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+      },
+      "evidenceUrls": [
+        "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_bc9737320263",
+      "title": "New winding road",
+      "oldTitle": "New winding road",
+      "versionLabel": "TVアニメ2期Blu-ray特典CD版",
+      "artists": [
+        {
+          "id": "artist_local_aqours_mari",
+          "name": "小原鞠莉（CV.鈴木愛奈）",
+          "evidenceUrls": [
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "TVアニメ「ラブライブ！サンシャイン!!」2期 Blu-ray 特装限定版封入オリジナルソングCD",
+        "disc": null,
+        "track": null,
+        "evidenceUrl": "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+      },
+      "evidenceUrls": [
+        "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    },
+    {
+      "id": "aqours_c266c9306269",
+      "title": "RED GEM WINK",
+      "oldTitle": "RED GEM WINK",
+      "versionLabel": "TVアニメ2期Blu-ray特典CD版",
+      "artists": [
+        {
+          "id": "artist_local_aqours_ruby",
+          "name": "黒澤ルビィ（CV.降幡愛）",
+          "evidenceUrls": [
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+            "https://www.bandainamcomusiclive.co.jp/info/pdf.php?id=906"
+          ]
+        }
+      ],
+      "origins": [
+        {
+          "animeId": "anime_20000",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "ラブライブ！サンシャイン!! 第2期",
+          "evidenceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+          ]
+        }
+      ],
+      "release": {
+        "title": "TVアニメ「ラブライブ！サンシャイン!!」2期 Blu-ray 特装限定版封入オリジナルソングCD",
+        "disc": null,
+        "track": null,
+        "evidenceUrl": "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/"
+      },
+      "evidenceUrls": [
+        "https://www.lovelive-anime.jp/uranohoshi/bd/tv2nd/",
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php"
+      ],
+      "rarity": "R",
+      "recognitionPercent": null,
+      "provisional": true,
+      "nameReview": "reviewed",
+      "audioSearchVerification": "pending"
+    }
+  ]
+}

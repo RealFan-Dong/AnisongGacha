@@ -1,0 +1,5559 @@
+{
+  "auditedAt": "2026-12-12",
+  "totalSongs": 380,
+  "counts": {
+    "kept-existing-japanese": 86,
+    "kept-original-letter-title": 165,
+    "localized-to-original-japanese": 129
+  },
+  "scope": "当前卡池每首歌的 title.original；日文原曲名替换英文译名与罗马字转写；官方原名为字母或数字的保留。",
+  "sourcePolicy": "优先唱片公司、艺人及动画官网；旧曲与角色歌辅以国立国会图书馆、授权发行目录、歌ネット及 ANN 主题曲条目。每项改名附直接页面链接，不用机器翻译生成曲名。",
+  "retainedLetterTitleExamples": [
+    {
+      "title": "MUKANJYO",
+      "url": "https://survivesaidtheprophet.com/music/"
+    },
+    {
+      "title": "Qunka!",
+      "url": "https://www.te-kyu.com/bluraydvd/"
+    },
+    {
+      "title": "staple stable",
+      "url": "https://www.monogatari-series.com/digitalmusic/"
+    }
+  ],
+  "verificationScope": "歌名元数据核对与现有音源/检索核验分开记录；本轮不将 pending 提升为 verified。历史新增清单保留当时的标题快照，当前 ID 对照表随构建更新。",
+  "rows": [
+    {
+      "id": "amq_73733",
+      "before": "アイドル",
+      "after": "アイドル",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_8355"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25783"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9310",
+      "before": "unravel",
+      "after": "unravel",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4055"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16087",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20173"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9675",
+      "before": "残酷な天使のテーゼ",
+      "after": "残酷な天使のテーゼ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_98"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=49",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20288",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22557",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23937"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_51101",
+      "before": "紅蓮華",
+      "after": "紅蓮華",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_4885"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21101"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_19477",
+      "before": "only my railgun",
+      "after": "only my railgun",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4647"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10706"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_21711",
+      "before": "紅蓮の弓矢",
+      "after": "紅蓮の弓矢",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5687"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14950",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17609"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_17881",
+      "before": "ブルーバード",
+      "after": "ブルーバード",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_3423"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7293"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_71535",
+      "before": "KICK BACK",
+      "after": "KICK BACK",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6730"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23843"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_62317",
+      "before": "廻廻奇譚",
+      "after": "廻廻奇譚",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_10350"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22944"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_17894",
+      "before": "シルエット",
+      "after": "シルエット",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_4253"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7293"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9220",
+      "before": "again",
+      "after": "again",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3414"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10216"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24759",
+      "before": "青空のラプソディ",
+      "after": "青空のラプソディ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5783"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23562",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18807"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_71657",
+      "before": "祝福",
+      "after": "祝福",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_8355"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24724",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26855"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_69706",
+      "before": "喜劇",
+      "after": "喜劇",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5535"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24917"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_69705",
+      "before": "ミックスナッツ",
+      "after": "ミックスナッツ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5536"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24917"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_75023",
+      "before": "SPECIALZ",
+      "after": "SPECIALZ",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7293"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25346"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_76420",
+      "before": "Bling-Bang-Bang-Born",
+      "after": "Bling-Bang-Bang-Born",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6251"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=28834"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23582",
+      "before": "Brave Shine",
+      "after": "Brave Shine",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3441"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16825"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7898",
+      "before": "crossing field",
+      "after": "crossing field",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4885"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15743",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13858",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=34802"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24378",
+      "before": "Catch the Moment",
+      "after": "Catch the Moment",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4885"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18141"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23267",
+      "before": "シュガーソングとビターステップ",
+      "after": "シュガーソングとビターステップ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_4589"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16340"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8577",
+      "before": "This game",
+      "after": "This game",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5440"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15784"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8862",
+      "before": "Redo",
+      "after": "Redo",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5440"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17360"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8864",
+      "before": "STYX HELIX",
+      "after": "STYX HELIX",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6508"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17360"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8371",
+      "before": "Departures ～あなたにおくるアイの歌～",
+      "after": "Departures ～あなたにおくるアイの歌～",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5320"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13001"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_10962",
+      "before": "奇跡の海",
+      "after": "奇跡の海",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_261"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=471"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_18400",
+      "before": "さいごの果実",
+      "after": "さいごの果実",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_261"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=8292"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_11567",
+      "before": "Just be conscious",
+      "after": "Just be conscious",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_13"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=738"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9775",
+      "before": "Successful Mission",
+      "after": "Successful Mission",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_13"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=77"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_16103",
+      "before": "ループ",
+      "after": "ループ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_261"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4591"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_17478",
+      "before": "荒野流転",
+      "after": "荒野流転",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_1540"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6819"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_16998",
+      "before": "Silly-Go-Round",
+      "after": "Silly-Go-Round",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_1540"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6248"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_10175",
+      "before": "Give a reason",
+      "after": "Give a reason",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_13"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=220",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10305"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_10227",
+      "before": "約束はいらない",
+      "after": "約束はいらない",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_261"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=240"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_14961",
+      "before": "翼はPleasure Line",
+      "after": "翼はPleasure Line",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_2434"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2884"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9636",
+      "before": "ゆずれない願い",
+      "after": "ゆずれない願い",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_58"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=38"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9645",
+      "before": "YOU GET TO BURNING",
+      "after": "YOU GET TO BURNING",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_77"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=42"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8169",
+      "before": "コネクト",
+      "after": "コネクト",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5068"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12120",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14364",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26787"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_17147",
+      "before": "God knows...",
+      "after": "God knows...",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_1559"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6430"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_75499",
+      "before": "Suzume",
+      "after": "すずめ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_6736",
+        "artist_19059"
+      ],
+      "evidenceUrls": [
+        "https://radwimps.jp/news/13417/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_8820",
+      "before": "Butter-Fly",
+      "after": "Butter-Fly",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_1338"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=794",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2170",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2523",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2524",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22613"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_11860",
+      "before": "祝福",
+      "after": "祝福",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_348",
+        "artist_350",
+        "artist_349",
+        "artist_354",
+        "artist_351",
+        "artist_352",
+        "artist_1484"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=860"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_66587",
+      "before": "Brave Shine",
+      "after": "Brave Shine",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_1498"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=863"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8919",
+      "before": "光るなら",
+      "after": "光るなら",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5936"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16108",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21943"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_60036",
+      "before": "DADDY! DADDY! DO!",
+      "after": "DADDY! DADDY! DO!",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_242",
+        "artist_7975"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22587"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7932",
+      "before": "恋愛サーキュレーション",
+      "after": "恋愛サーキュレーション",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_4437"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17938",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10196"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9045",
+      "before": "白金ディスコ",
+      "after": "白金ディスコ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_2934"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17938",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13556"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_19861",
+      "before": "ふわふわ時間",
+      "after": "ふわふわ時間",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_4811"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10562",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11262",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11963"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8611",
+      "before": "Don't say \"lazy\"",
+      "after": "Don't say \"lazy\"",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_local_sakurakou_keionbu"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10562"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_17146",
+      "before": "ハレ晴レユカイ",
+      "after": "ハレ晴レユカイ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_1559",
+        "artist_3557",
+        "artist_3703"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6430",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7222"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7688",
+      "before": "My Soul,Your Beats!",
+      "after": "My Soul,Your Beats!",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2916"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10885"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9198",
+      "before": "Hacking to the Gate",
+      "after": "Hacking to the Gate",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2977"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11770",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20446"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8370",
+      "before": "The Everlasting Guilty Crown",
+      "after": "The Everlasting Guilty Crown",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5320"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13001"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_10013",
+      "before": "DUVET",
+      "after": "DUVET",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_345"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=166"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9595",
+      "before": "Tank!",
+      "after": "Tank!",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_19"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8484",
+      "before": "激動",
+      "after": "激動",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_3412"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6764"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_17368",
+      "before": "COLORS",
+      "after": "COLORS",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2405"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6704",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20158"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_15845",
+      "before": "ALONES",
+      "after": "ALONES",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3415"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4240"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_15844",
+      "before": "Rolling star",
+      "after": "Rolling star",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3414"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4240"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7708",
+      "before": "Re:Re:",
+      "after": "Re:Re:",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2403"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17217"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8986",
+      "before": "リライト",
+      "after": "リライト",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_2403"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2960"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8888",
+      "before": "遥か彼方",
+      "after": "遥か彼方",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_2403"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1825",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14834"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8890",
+      "before": "GO!!!",
+      "after": "GO!!!",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2405"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1825"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_17884",
+      "before": "Sign",
+      "after": "Sign",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2405"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7293"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9223",
+      "before": "Period",
+      "after": "Period",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2536"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10216"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9228",
+      "before": "瞬間センチメンタル",
+      "after": "瞬間センチメンタル",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_3417"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10216"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9225",
+      "before": "嘘",
+      "after": "嘘",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_3419"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10216"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8983",
+      "before": "メリッサ",
+      "after": "メリッサ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_310"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2960"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7825",
+      "before": "Flyers",
+      "after": "Flyers",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6285"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16375"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23684",
+      "before": "狂乱 Hey Kids!!",
+      "after": "狂乱 Hey Kids!!",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6414"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16906"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_22799",
+      "before": "aLIEz",
+      "after": "aLIEz",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_local_sawanohiroyuki_nzk_mizuki"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16028"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_25055",
+      "before": "Sincerely",
+      "after": "Sincerely",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5935"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19665",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21959"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_40108",
+      "before": "Violet Snow",
+      "after": "Violet Snow",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3936"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19665"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9268",
+      "before": "resonance",
+      "after": "resonance",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_158"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=9070"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_49896",
+      "before": "RESISTER",
+      "after": "RESISTER",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5548"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20665"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_48538",
+      "before": "ADAMAS",
+      "after": "ADAMAS",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4885"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20665"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8300",
+      "before": "IGNITE",
+      "after": "IGNITE",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4057"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15804"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_63420",
+      "before": "怪物",
+      "after": "怪物",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_8355"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23749"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_75588",
+      "before": "勇者",
+      "after": "勇者",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_8355"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26334"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_71645",
+      "before": "青春コンプレックス",
+      "after": "青春コンプレックス",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_13916"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24062"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8172",
+      "before": "THE HERO !! ～怒れる拳に火をつけろ～",
+      "after": "THE HERO !! ～怒れる拳に火をつけろ～",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_575"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16840",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17989"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9230",
+      "before": "Deal with the devil",
+      "after": "Deal with the devil",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2495"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19102",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21292"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7686",
+      "before": "99",
+      "after": "99",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6678"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18064",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20761",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24878"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_69405",
+      "before": "チキチキバンバン",
+      "after": "チキチキバンバン",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_8791"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24971",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=30894"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_50131",
+      "before": "チカっとチカ千花っ♡",
+      "after": "チカっとチカ千花っ♡",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_7417"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21401"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24460",
+      "before": "History Maker",
+      "after": "History Maker",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6778"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18191"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8316",
+      "before": "What's up, people?!",
+      "after": "What's up, people?!",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_187"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6592"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24556",
+      "before": "ピースサイン",
+      "after": "ピースサイン",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6730"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18485"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_20854",
+      "before": "departure!",
+      "after": "departure!",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2520"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13262"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8863",
+      "before": "Paradisus-Paradoxum",
+      "after": "Paradisus-Paradoxum",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6508"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17360"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_48966",
+      "before": "不可思議のカルテ",
+      "after": "不可思議のカルテ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5316",
+        "artist_5072",
+        "artist_6721",
+        "artist_5074",
+        "artist_5480",
+        "artist_5038"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20848",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=27636",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=34802"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8696",
+      "before": "Theme for Panty & Stocking",
+      "after": "Theme for Panty & Stocking",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5080"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11605",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=32871"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_78660",
+      "before": "オトノケ",
+      "after": "オトノケ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6251"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=30869"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_53025",
+      "before": "お願いマッスル",
+      "after": "お願いマッスル",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_7709",
+        "artist_6183"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21764"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24086",
+      "before": "THE DAY",
+      "after": "THE DAY",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_310"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17786"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9676",
+      "before": "FLY ME TO THE MOON",
+      "after": "FLY ME TO THE MOON",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_103"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=49"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8315",
+      "before": "the WORLD",
+      "after": "the WORLD",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2931"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6592"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23600",
+      "before": "愛のプリズン",
+      "after": "愛のプリズン",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6381"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16838",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17891"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_50469",
+      "before": "静寂のアポストル",
+      "after": "静寂のアポストル",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_575"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21282"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_49179",
+      "before": "ラブ・ドラマティック",
+      "after": "ラブ・ドラマティック",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_242",
+        "artist_7632"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21401"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_20728",
+      "before": "空想メソロギヰ",
+      "after": "空想メソロギヰ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_4025"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12896"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9839",
+      "before": "CHA-LA HEAD-CHA-LA",
+      "after": "CHA-LA HEAD-CHA-LA",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=104",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=133",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=139",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=140",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=244",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=248",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=316",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=985",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=986",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=987",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=994",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=995",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10623",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23828"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_52312",
+      "before": "インフェルノ",
+      "after": "インフェルノ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5950"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21852",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22952"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_44116",
+      "before": "Grand Blue",
+      "after": "Grand Blue",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6838"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20709"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_18224",
+      "before": "だんご大家族",
+      "after": "だんご大家族",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_4316"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7809"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7698",
+      "before": "ジョジョ ～その血の運命～",
+      "after": "ジョジョ ～その血の運命～",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5583"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14445"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7817",
+      "before": "午夜の待ち合わせ",
+      "after": "午夜の待ち合わせ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5889"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15585",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15837"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_49277",
+      "before": "Touch off",
+      "after": "Touch off",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3412"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21552"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24557",
+      "before": "空に歌えば",
+      "after": "空に歌えば",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6255"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18485"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_22984",
+      "before": "青春サツバツ論",
+      "after": "青春サツバツ論",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6136"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16142"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_22608",
+      "before": "Let Me Hear",
+      "after": "Let Me Hear",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5244"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15855"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8941",
+      "before": "夢灯籠",
+      "after": "夢灯籠",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6736"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18171"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8395",
+      "before": "LILIUM",
+      "after": "LILIUM",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_8564"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4148"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_11741",
+      "before": "ウィーアー!",
+      "after": "ウィーアー!",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_179"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=836",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3708",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14938",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19806",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23119"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_33296",
+      "before": "KISS OF DEATH (Produced by HYDE)",
+      "after": "KISS OF DEATH (Produced by HYDE)",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_1539"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19850"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24670",
+      "before": "Los! Los! Los!",
+      "after": "Los! Los! Los!",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4982"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18692",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20509"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_18969",
+      "before": "プレパレード",
+      "after": "プレパレード",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_1493",
+        "artist_348",
+        "artist_2834"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10050"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9344",
+      "before": "ぼなぺてぃーと♡S",
+      "after": "ぼなぺてぃーと♡S",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_7144"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19669"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8040",
+      "before": "Clattanoia",
+      "after": "Clattanoia",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6380"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16729"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7699",
+      "before": "BLOODY STREAM",
+      "after": "BLOODY STREAM",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5587"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14445"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_69335",
+      "before": "よふかしのうた",
+      "after": "よふかしのうた",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6251"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24963",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=32406"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_76636",
+      "before": "LEveL",
+      "after": "LEveL",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_local_sawanohiroyuki_nzk_txt"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26000",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=32617"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_63843",
+      "before": "僕の戦争",
+      "after": "僕の戦争",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6339"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22277"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_49094",
+      "before": "カワキヲアメク",
+      "after": "カワキヲアメク",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_10343"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21205"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_47752",
+      "before": "君のせい",
+      "after": "君のせい",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6970"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20848"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23355",
+      "before": "くちづけDiamond",
+      "after": "くちづけDiamond",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6198"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16279",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16583"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_22379",
+      "before": "STAND PROUD",
+      "after": "STAND PROUD",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2807"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15692",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16303"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_21908",
+      "before": "database",
+      "after": "database",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5764",
+        "artist_19602"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15118",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16134"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_17361",
+      "before": "空色デイズ",
+      "after": "空色デイズ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_3623"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6698"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8610",
+      "before": "Cagayake! GIRLS",
+      "after": "Cagayake! GIRLS",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_local_sakurakou_keionbu"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10562"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7700",
+      "before": "ROUNDABOUT",
+      "after": "ROUNDABOUT",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5586"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14445",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24619"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24384",
+      "before": "ヒトリゴト",
+      "after": "ヒトリゴト",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5068"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18142",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23239"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_46135",
+      "before": "Red Swan",
+      "after": "Red Swan",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5468",
+        "artist_3710"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19819"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_16868",
+      "before": "ひぐらしのなく頃に",
+      "after": "ひぐらしのなく頃に",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_3869"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6134",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=8766",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23297"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_78151",
+      "before": "シカ色デイズ",
+      "after": "シカ色デイズ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_20011"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=32422"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_56098",
+      "before": "Wild Side",
+      "after": "Wild Side",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7743"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21880"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_40459",
+      "before": "Black Rover",
+      "after": "Black Rover",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7153"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19743"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23414",
+      "before": "Bravely You",
+      "after": "Bravely You",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2916"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16649"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_10234",
+      "before": "魔訶不思議アドベンチャー!",
+      "after": "魔訶不思議アドベンチャー!",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_21831"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=243",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1035",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2138",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2139"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_13599",
+      "before": "ペガサス幻想",
+      "after": "ペガサス幻想",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_845"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=429",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1797",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3329",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3330"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_61916",
+      "before": "Memento",
+      "after": "Memento",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7464"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22005",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23779"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_59632",
+      "before": "TOP -Japanese ver.-",
+      "after": "TOP -Japanese ver.-",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_8125"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23068"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_49239",
+      "before": "五等分の気持ち",
+      "after": "五等分の気持ち",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_7652"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21514",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22925"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_48536",
+      "before": "Rightfully",
+      "after": "Rightfully",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6898"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20672"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_43660",
+      "before": "VORACITY",
+      "after": "VORACITY",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6508"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21105"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24747",
+      "before": "TOMORROW",
+      "after": "TOMORROW",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6453"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18777"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24669",
+      "before": "JINGO JUNGLE",
+      "after": "JINGO JUNGLE",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6508"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18692"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24009",
+      "before": "LAY YOUR HANDS ON ME",
+      "after": "LAY YOUR HANDS ON ME",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2927"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17706"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_20842",
+      "before": "凶夢伝染",
+      "after": "凶夢伝染",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_273"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13258"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_61787",
+      "before": "センチメートル",
+      "after": "センチメートル",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6970"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22933",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24095"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_69892",
+      "before": "GIRI GIRI",
+      "after": "GIRI GIRI",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_242",
+        "artist_8820"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24889"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_57577",
+      "before": "Easy Breezy",
+      "after": "Easy Breezy",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7967"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22561"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_49821",
+      "before": "99.9",
+      "after": "99.9",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6678",
+        "artist_7523"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21204"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_45525",
+      "before": "Nameless Story",
+      "after": "Nameless Story",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4339"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20736",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23357"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_33185",
+      "before": "SHINY DAYS",
+      "after": "SHINY DAYS",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6729"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20010"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23779",
+      "before": "アイデンティティ",
+      "after": "アイデンティティ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_1458"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17062"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23632",
+      "before": "かくしん的☆めたまるふぉ～ぜっ!",
+      "after": "かくしん的☆めたまるふぉ～ぜっ!",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_7240"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16845"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_21712",
+      "before": "自由の翼",
+      "after": "自由の翼",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5687"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14950",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16278"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_20170",
+      "before": "One Reason",
+      "after": "One Reason",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_20536",
+        "artist_5128"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11826"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_20020",
+      "before": "God only knows 第三幕",
+      "after": "God only knows 第三幕",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5071"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11571",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12375",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15334"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_17818",
+      "before": "もってけ!セーラーふく",
+      "after": "もってけ!セーラーふく",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_1559",
+        "artist_3765",
+        "artist_4038",
+        "artist_3801"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7222"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9286",
+      "before": "青い栞",
+      "after": "青い栞",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_4986"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12368"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8707",
+      "before": "ユキトキ",
+      "after": "ユキトキ",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5432"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14888",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16329",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21999"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7904",
+      "before": "Let Me Be With You",
+      "after": "Let Me Be With You",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_local_round_table_featuring_nino"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=357",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2685",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6098"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_39450",
+      "before": "フィクション",
+      "after": "フィクション",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_7339"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20478",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24089"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_49154",
+      "before": "RISE",
+      "after": "RISE",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7195"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19826"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_38359",
+      "before": "ODD FUTURE",
+      "after": "ODD FUTURE",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3412"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20356"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23804",
+      "before": "fantastic dreamer",
+      "after": "fantastic dreamer",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6453"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17123"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23281",
+      "before": "希望の唄",
+      "after": "希望の唄",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6273"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16344",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22395"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23048",
+      "before": "熱情のスペクトラム",
+      "after": "熱情のスペクトラム",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_3423"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16167"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_20475",
+      "before": "oath sign",
+      "after": "oath sign",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4885"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12376"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_18970",
+      "before": "silky heart",
+      "after": "silky heart",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_348"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10050"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_22353",
+      "before": "イマジネーション",
+      "after": "イマジネーション",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_3437"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15683",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16890",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23165"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_62084",
+      "before": "Realize",
+      "after": "Realize",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5440"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22005",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23779"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_58013",
+      "before": "Black Catcher",
+      "after": "Black Catcher",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7153"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19743"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_49459",
+      "before": "火炎",
+      "after": "火炎",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_7285"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20779"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_45724",
+      "before": "Make my story",
+      "after": "Make my story",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6619"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20356"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24906",
+      "before": "かなしいうれしい",
+      "after": "かなしいうれしい",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_6196"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19145"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24839",
+      "before": "Deep in Abyss",
+      "after": "Deep in Abyss",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6603",
+        "artist_4327"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18952"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23455",
+      "before": "心臓を捧げよ!",
+      "after": "心臓を捧げよ!",
+      "decision": "kept-existing-japanese",
+      "artistIds": [
+        "artist_5687"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16681"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_12896",
+      "before": "Gegege no Kitarou",
+      "after": "ゲゲゲの鬼太郎",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1367"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/prod-info/COCX-40763/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_23429",
+      "before": "MY GENERATION",
+      "after": "MY GENERATION",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6325"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16661"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_17838",
+      "before": "Omuko Rumba",
+      "after": "お婿ルンバ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4227"
+      ],
+      "evidenceUrls": [
+        "https://www.billboard-japan.com/goods/detail/28120"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_47913",
+      "before": "Chibi☆Devi! Ai!",
+      "after": "ちび☆デビ! あいっ!",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1328"
+      ],
+      "evidenceUrls": [
+        "https://www.animatetimes.com/tag/details.php?id=10152"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_11939",
+      "before": "Lupin Sansei Sono 1",
+      "after": "ルパン三世 その1",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_475"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/prod-info/COCC-14667-8/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_17833",
+      "before": "Koi no Minoru Densetsu",
+      "after": "恋のミノル伝説",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4227"
+      ],
+      "evidenceUrls": [
+        "https://www.billboard-japan.com/goods/detail/28120"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_8578",
+      "before": "Onegai☆Snyaiper",
+      "after": "おねがい☆すにゃいぱー",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1348"
+      ],
+      "evidenceUrls": [
+        "https://www.uta-net.com/song/179842/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_12863",
+      "before": "Boku Doraemon",
+      "after": "ぼくドラえもん",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_2050",
+        "artist_1094"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/fujikof/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_11114",
+      "before": "Yuruyuru de DE-O!",
+      "after": "ユルユルでDE-O!",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_87"
+      ],
+      "evidenceUrls": [
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I000007625734"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_21498",
+      "before": "Botsuraku Kizoku no Tame no Teekyuu",
+      "after": "没落貴族のためのてーきゅう",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5623"
+      ],
+      "evidenceUrls": [
+        "https://www.te-kyu.com/bluraydvd/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_78939",
+      "before": "Uma Pyoi Densetsu",
+      "after": "うまぴょい伝説",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_7431"
+      ],
+      "evidenceUrls": [
+        "https://umamusume.lantis.jp/news/286/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_11647",
+      "before": "Hamtarou Tottoko Uta",
+      "after": "ハム太郎とっとこうた",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1333"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/prod-info/COCX-33235/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_12862",
+      "before": "Doraemon no Uta",
+      "after": "ドラえもんのうた",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_816",
+        "artist_2050"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/fujikof/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_11108",
+      "before": "Pakappo de GO!",
+      "after": "パカッポでGO!",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_87"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/shinchan/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_70248",
+      "before": "Daten",
+      "after": "堕天",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_6251"
+      ],
+      "evidenceUrls": [
+        "https://yofukashi-no-uta.com/1st/music/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_75558",
+      "before": "CryptoNinja Sakuya",
+      "after": "クリプトニンジャ咲耶",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_2245"
+      ],
+      "evidenceUrls": [
+        "https://tsucrea.com/news/8788/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_11942",
+      "before": "Lupin Sansei Sono 3",
+      "after": "ルパン三世 その3",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1552"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/prod-info/COCX-36893/index.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_81774",
+      "before": "The Story of Us",
+      "after": "The Story of Us",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7471"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=33628"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_53026",
+      "before": "Macho A Name?",
+      "after": "マッチョアネーム？",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_6183"
+      ],
+      "evidenceUrls": [
+        "https://www.youtube.com/watch?v=0bJNdathr-U"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_56083",
+      "before": "Shiba Inuko-san no Uta",
+      "after": "しばいぬ子さんのうた",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5473",
+        "artist_5474"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14051"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_11213",
+      "before": "Devilman no Uta",
+      "after": "デビルマンのうた",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1125"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/prod-info/COCX-36057/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_12957",
+      "before": "Boku wa Mako ni Tsuite Yuku",
+      "after": "ボクはマコについてゆく",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_148",
+        "artist_21149"
+      ],
+      "evidenceUrls": [
+        "https://lineup.toei-anim.co.jp/ja/tv/mako/song/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_24730",
+      "before": "Uchuu kara Yattekita Nyanbo",
+      "after": "宇宙からやってきたにゃんぼー",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_6917"
+      ],
+      "evidenceUrls": [
+        "https://www.ohashi-trio.com/news/detail.php?id=1066091"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_59961",
+      "before": "Hamtarou Tottoko Uta ~Norinori Dechu~",
+      "after": "ハム太郎とっとこうた～ノリノリでちゅ～",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1335",
+        "artist_1333"
+      ],
+      "evidenceUrls": [
+        "https://db.nkac.or.jp/kyakuhons/D02-03700-00"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_76520",
+      "before": "Manmaru Boku ga Doraemon",
+      "after": "まんまる ボクがドラえもん",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5532"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/prod-info/COCH-1005/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_8299",
+      "before": "Gabriel no Kazoe Uta",
+      "after": "ガヴリールの数え歌",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_6135"
+      ],
+      "evidenceUrls": [
+        "https://musicbrainz.org/release/ce6fb91c-16f7-4a00-970b-a12cef5f4a33"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_43501",
+      "before": "Mission! Ken・Kou・Dai・Ichi",
+      "after": "ミッション！健・康・第・イチ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4437",
+        "artist_5749",
+        "artist_4540",
+        "artist_516"
+      ],
+      "evidenceUrls": [
+        "https://hataraku-saibou.com/1st/music/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_45595",
+      "before": "Dark Sun...",
+      "after": "Dark Sun...",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6832"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20469",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21597",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21797",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22984"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_45600",
+      "before": "Sis puella magica!",
+      "after": "Sis puella magica!",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2329"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12120",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14363",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14364",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22009",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24441"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_76860",
+      "before": "Karan Koron no Uta",
+      "after": "カランコロンの歌",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_2064",
+        "artist_6"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/prod-info/COCX-40763/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_81403",
+      "before": "IRIS OUT",
+      "after": "IRIS OUT",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6730"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=31068"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9581",
+      "before": "Gatchaman no Uta",
+      "after": "ガッチャマンの歌",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_7"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=4",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=8783"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_20869",
+      "before": "Kill Me no Baby!",
+      "after": "キルミーのベイベー！",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4851",
+        "artist_5347"
+      ],
+      "evidenceUrls": [
+        "https://news.mynavi.jp/article/20111222-a119/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_23318",
+      "before": "Monster High",
+      "after": "モンスター・ハイ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_6290",
+        "artist_6291"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16416"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_56167",
+      "before": "Yume o Kanaete Doraemon",
+      "after": "夢をかなえてドラえもん",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5533",
+        "artist_5532",
+        "artist_5534",
+        "artist_676",
+        "artist_537"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/prod-info/COCH-1005/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_58175",
+      "before": "Otome no Route wa Hitotsu ja Nai!",
+      "after": "乙女のルートはひとつじゃない！",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_163"
+      ],
+      "evidenceUrls": [
+        "https://hamehura-anime.com/1st/music/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_7764",
+      "before": "Black★Rock Shooter",
+      "after": "ブラック★ロックシューター",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4261",
+        "artist_4753"
+      ],
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/Music/Info/supercell/biography.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_18973",
+      "before": "Holy Night",
+      "after": "ホーリーナイト",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1493",
+        "artist_2834"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10050"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_70063",
+      "before": "Kibun Joujou↑↑",
+      "after": "気分上々↑↑",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5563",
+        "artist_68",
+        "artist_8333",
+        "artist_8792"
+      ],
+      "evidenceUrls": [
+        "https://paripikoumei-anime.com/tv/discography/detail.php?id=1018943"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_10245",
+      "before": "WE GOTTA POWER",
+      "after": "WE GOTTA POWER",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=244",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=988",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=989",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=990"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_22348",
+      "before": "Nyarth no Party",
+      "after": "ニャースのパーティ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_547",
+        "artist_552"
+      ],
+      "evidenceUrls": [
+        "https://mediaarts-db.artmuseums.go.jp/id/C8846"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_24226",
+      "before": "COOLEST",
+      "after": "COOLEST",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6082"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17991"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_57647",
+      "before": "Ikouze☆Paradise",
+      "after": "イこうぜ☆パラダイス",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5987",
+        "artist_7334",
+        "artist_6603"
+      ],
+      "evidenceUrls": [
+        "https://www.youtube.com/watch?v=QLO4tg0ubXc"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_62565",
+      "before": "Koi no Uta (feat. Tsukasa Yuzaki)",
+      "after": "恋のうた (feat. 由崎司)",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_7085"
+      ],
+      "evidenceUrls": [
+        "https://tonikawa.com/news/news-4/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_7821",
+      "before": "Gun's & Roses",
+      "after": "Gun's & Roses",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_8560"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=7492"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_80002",
+      "before": "Mirage",
+      "after": "Mirage",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6251"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=32406"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8325",
+      "before": "Uragiri no Yuuyake",
+      "after": "裏切りの夕焼け",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4906"
+      ],
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/TheatreBrook/discography/ESCL-3377"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_8495",
+      "before": "battlecry",
+      "after": "battlecry",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2966"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2636"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_10310",
+      "before": "Mezase Pokemon Master",
+      "after": "めざせポケモンマスター",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_300"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=270",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1873",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6836",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22559"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_10441",
+      "before": "Hohoemi no Bakudan",
+      "after": "微笑みの爆弾",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_622"
+      ],
+      "evidenceUrls": [
+        "https://www.team-e.co.jp/artist/mawatari/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_25041",
+      "before": "Caste Room",
+      "after": "カーストルーム",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5277"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19544",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25413"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_49928",
+      "before": "Meguru Mono",
+      "after": "メグルモノ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4339"
+      ],
+      "evidenceUrls": [
+        "https://takuma-terashima.lantis.jp/news/935/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_50924",
+      "before": "Isekai Quartet",
+      "after": "異世界かるてっと",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4643",
+        "artist_7332",
+        "artist_7334",
+        "artist_4982"
+      ],
+      "evidenceUrls": [
+        "https://isekai-quartet.com/music-s1.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_10155",
+      "before": "Moonlight Densetsu",
+      "after": "ムーンライト伝説",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_443"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=213",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=363",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=811"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_11747",
+      "before": "We Are!~7-nin no Mugiwara Kaizoku-danpen",
+      "after": "ウィーアー！～7人の麦わら海賊団篇",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1419"
+      ],
+      "evidenceUrls": [
+        "https://www.nintendo.co.jp/wiiu/hardware/features/karaoke/trialdisk/pdf/list_wahj.pdf"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_19610",
+      "before": "Snow fairy",
+      "after": "Snow fairy",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4893"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10942",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20846"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23927",
+      "before": "Tottemo Safari",
+      "after": "とってもサファリ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_6281"
+      ],
+      "evidenceUrls": [
+        "https://www.te-kyu.com/bluraydvd/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_23983",
+      "before": "Bye Bye YESTERDAY",
+      "after": "Bye Bye YESTERDAY",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6136"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17686"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_38931",
+      "before": "Super Driver",
+      "after": "Super Driver",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_1559"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10924"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_47795",
+      "before": "Fly Me to the Star",
+      "after": "Fly Me to the Star",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7516"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20891"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_61630",
+      "before": "Contradiction",
+      "after": "Contradiction",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_8224",
+        "artist_8225"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23279"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_66926",
+      "before": "Ai no Supreme!",
+      "after": "愛のシュプリーム！",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5783"
+      ],
+      "evidenceUrls": [
+        "https://maidragon.jp/2nd/product/cd/op/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_71495",
+      "before": "SOUVENIR",
+      "after": "SOUVENIR",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2878"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25920"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_80145",
+      "before": "Theme of New PANTY & STOCKING",
+      "after": "Theme of New PANTY & STOCKING",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5082",
+        "artist_5192",
+        "artist_23295",
+        "artist_23296"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=32871"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_82799",
+      "before": "Fly-day Chinatown",
+      "after": "フライディ・チャイナタウン",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_25029"
+      ],
+      "evidenceUrls": [
+        "https://www.universal-music.co.jp/yasuha/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_8369",
+      "before": "My Dearest",
+      "after": "My Dearest",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4261"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13001"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8544",
+      "before": "to the beginning",
+      "after": "to the beginning",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4333"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14122"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8920",
+      "before": "Nana-iro Symphony",
+      "after": "七色シンフォニー",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_6112"
+      ],
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/coalamode/discography/BVCL-630"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_9200",
+      "before": "Skyclad no Kansokusha",
+      "after": "スカイクラッドの観測者",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_2977"
+      ],
+      "evidenceUrls": [
+        "https://ototoy.jp/_/default/p/605321"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_19478",
+      "before": "LEVEL5 -judgelight-",
+      "after": "LEVEL5 -judgelight-",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4647"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10706",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14853"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8128",
+      "before": "Kyoukai no Kanata",
+      "after": "境界の彼方",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_3557"
+      ],
+      "evidenceUrls": [
+        "https://www.asahi.co.jp/smp/anime/kyokai/index.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_12950",
+      "before": "Mahoutsukai Sally no Uta",
+      "after": "魔法使いサリーのうた",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_2083"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1385"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_22134",
+      "before": "Menimeni Manimani",
+      "after": "メニメニマニマニ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5367"
+      ],
+      "evidenceUrls": [
+        "https://www.te-kyu.com/bluraydvd/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_23397",
+      "before": "Fattoshite Tougenkyou",
+      "after": "ファッとして桃源郷",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5221"
+      ],
+      "evidenceUrls": [
+        "https://www.te-kyu.com/bluraydvd/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_33329",
+      "before": "MAN HUMAN",
+      "after": "MAN HUMAN",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3087"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19982"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_34140",
+      "before": "GO CRY GO",
+      "after": "GO CRY GO",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6380"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20397"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_47598",
+      "before": "Fighting Gold",
+      "after": "Fighting Gold",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5587"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21131"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_63080",
+      "before": "LOST IN PARADISE",
+      "after": "LOST IN PARADISE",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7743",
+        "artist_6151"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22944"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_64317",
+      "before": "Iro Kousui",
+      "after": "色香水",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_7752"
+      ],
+      "evidenceUrls": [
+        "https://horimiya-anime.com/1st/news/?id=55902"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_64409",
+      "before": "Tabibito no Uta",
+      "after": "旅人の唄",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5024"
+      ],
+      "evidenceUrls": [
+        "https://yuiko-ohara.com/discography/Theme-Song-Collection/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_65443",
+      "before": "PINK BLOOD",
+      "after": "PINK BLOOD",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4077"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23600",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24694"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_67814",
+      "before": "Zankyou Sanka",
+      "after": "残響散歌",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_3441"
+      ],
+      "evidenceUrls": [
+        "https://www.youtube.com/watch?v=hlCJ5puEKfQ"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_68650",
+      "before": "Tabibito no Uta ~Kikyou~",
+      "after": "旅人の唄〜帰郷〜",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5024"
+      ],
+      "evidenceUrls": [
+        "https://yuiko-ohara.com/discography/Theme-Song-Collection/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_73996",
+      "before": "Ao no Sumika",
+      "after": "青のすみか",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_8547"
+      ],
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/kitanitatsuya/discography/SRCL-12546"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_77999",
+      "before": "Fatal",
+      "after": "ファタール",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_19950"
+      ],
+      "evidenceUrls": [
+        "https://tatsuyakitani.com/news/1922/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_79962",
+      "before": "Kakumei Douchuu",
+      "after": "革命道中",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_7121"
+      ],
+      "evidenceUrls": [
+        "https://ainatheend.jp/discography/detail.php?id=1021047"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_8317",
+      "before": "Alumina",
+      "after": "アルミナ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_2931"
+      ],
+      "evidenceUrls": [
+        "https://avexnet.jp/contents/NMARE-XXXX-XXXX"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_19112",
+      "before": "Marukaite Chikyuu",
+      "after": "まるかいて地球",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1244"
+      ],
+      "evidenceUrls": [
+        "https://www.fwinc.co.jp/cd/32962/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_34405",
+      "before": "Hataraku Onii-san",
+      "after": "働くお兄さん",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_6840"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20505",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21104"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_13187",
+      "before": "Sasuke",
+      "after": "サスケ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1766"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1484"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_13949",
+      "before": "Himitsu no Akko-chan",
+      "after": "ひみつのアッコちゃん",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_148"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2004",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3681",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3682"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_21798",
+      "before": "The Other self",
+      "after": "The Other self",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3821"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15002"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_22283",
+      "before": "Nufutto Teekyuu Potlatch",
+      "after": "ぬふっとてーきゅうポトラッチ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5888"
+      ],
+      "evidenceUrls": [
+        "https://www.te-kyu.com/bluraydvd/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_23049",
+      "before": "Seven Deadly Sins",
+      "after": "Seven Deadly Sins",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5764"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16167",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16867"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23142",
+      "before": "JoJo Sono Chi no Kioku ~end of THE WORLD~",
+      "after": "ジョジョ その血の記憶～end of THE WORLD～",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_6208"
+      ],
+      "evidenceUrls": [
+        "https://jojo-portal.com/anime/sc/music/op02/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_23322",
+      "before": "Hey World",
+      "after": "Hey World",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_2934"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16443",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19317"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_37635",
+      "before": "Fatima",
+      "after": "ファティマ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_2977"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20446"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_45219",
+      "before": "Moete Hero",
+      "after": "燃えてヒーロー",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5811"
+      ],
+      "evidenceUrls": [
+        "https://www.tv-tokyo.co.jp/anime/captaintsubasa2018/staff/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_46181",
+      "before": "UNION",
+      "after": "UNION",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6380"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20369",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26726",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25050"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_50449",
+      "before": "Kiss Me",
+      "after": "Kiss Me",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7660",
+        "artist_7661"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21557"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_17837",
+      "before": "Otoko no Ikizama",
+      "after": "男の生き様",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4227"
+      ],
+      "evidenceUrls": [
+        "https://www.billboard-japan.com/goods/detail/28120"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_17831",
+      "before": "Ore no Wasuremono",
+      "after": "俺の忘れ物",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4227"
+      ],
+      "evidenceUrls": [
+        "https://www.billboard-japan.com/goods/detail/28120"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_11109",
+      "before": "Ora wa Ninkimono",
+      "after": "オラはにんきもの",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_87"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/shinchan/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_11136",
+      "before": "Mama to no Oyakusoku Joukou no Uta",
+      "after": "ママとのお約束条項の歌",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_87",
+        "artist_1037"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/shinchan/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_12872",
+      "before": "Maru-gao no Uta",
+      "after": "まる顔のうた",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_2050"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/fujikof/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_59962",
+      "before": "Hamtarou Tottoko Uta 2005",
+      "after": "ハム太郎とっとこうた 2005",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1333"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/prod-info/COCX-33235/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_13786",
+      "before": "Nyarth no Uta",
+      "after": "ニャースのうた",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_547"
+      ],
+      "evidenceUrls": [
+        "https://pocketmonsters.net/songs"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_53144",
+      "before": "Good Morning World!",
+      "after": "Good Morning World!",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6324"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21703"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_55966",
+      "before": "Shizuku-chan Ondo",
+      "after": "しずくちゃん音頭",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4444"
+      ],
+      "evidenceUrls": [
+        "https://www.tv-tokyo.co.jp/contents/shizuku/staff/index.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_70617",
+      "before": "HOLLOW HUNGER",
+      "after": "HOLLOW HUNGER",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6380"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24364"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7709",
+      "before": "Sore wa Chiisana Hikari no You na",
+      "after": "それは小さな光のような",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_2039"
+      ],
+      "evidenceUrls": [
+        "https://www.sayuri-official.com/discography/sore-wa-chiisana-hikari-no-youna-limited-A/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_77105",
+      "before": "Nobody",
+      "after": "Nobody",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_19707"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26176"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7899",
+      "before": "INNOCENCE",
+      "after": "INNOCENCE",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4057"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15743",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13858"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8073",
+      "before": "Kimi ja Nakya Dame Mitai",
+      "after": "君じゃなきゃダメみたい",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5822"
+      ],
+      "evidenceUrls": [
+        "https://www.uta-net.com/song/169220/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_10340",
+      "before": "Maemuki Rocket-dan!",
+      "after": "前向きロケット団！",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_554"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=270",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=1873",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6836",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15668",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26738"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_12406",
+      "before": "Mazinger Z",
+      "after": "マジンガーZ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_41"
+      ],
+      "evidenceUrls": [
+        "https://lineup.toei-anim.co.jp/ja/tv/mazingerz/song/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_12611",
+      "before": "Baby Felix no Theme",
+      "after": "ベイビーフィリックスのテーマ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1925"
+      ],
+      "evidenceUrls": [
+        "https://onukitaeko.jp/project/baby-felix/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_20305",
+      "before": "Hyadain no Joujou Yuujou",
+      "after": "ヒャダインのじょーじょーゆーじょー",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5173"
+      ],
+      "evidenceUrls": [
+        "https://hyadain.net/discography/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_20943",
+      "before": "Can Do",
+      "after": "Can Do",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3821"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13616"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_22380",
+      "before": "Walk Like An Egyptian",
+      "after": "Walk Like An Egyptian",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5911"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15692"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24128",
+      "before": "Crazy Noisy Bizarre Town",
+      "after": "Crazy Noisy Bizarre Town",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6623"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17832"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24534",
+      "before": "Hikari Are",
+      "after": "ヒカリアレ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_6324"
+      ],
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/Music/Info/burnoutsyndromes/10th/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_49382",
+      "before": "Moete Hero (Chuugakusei-hen Arrange)",
+      "after": "燃えてヒーロー（中学生編アレンジ）",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5811",
+        "artist_6372"
+      ],
+      "evidenceUrls": [
+        "https://ball-ha-tomodachi.com/anime/index2.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": "保留原记录的中学生編アレンジ版本后缀；未更改歌手或用途关联。"
+    },
+    {
+      "id": "amq_52033",
+      "before": "MUKANJYO",
+      "after": "MUKANJYO",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7283"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=20778"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_66368",
+      "before": "Pucchimiku Parchy Ni!",
+      "after": "ぷっちみくパーチナィ！",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_8474"
+      ],
+      "evidenceUrls": [
+        "https://anime.d4dj-pj.com/petit-mix/cast-staff/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": "动画官网链接当前无法直读；采用本轮检索引擎收录的官方 cast/staff 主題歌名称，并以 D4DJ 官方原创歌曲目录交叉确认。"
+    },
+    {
+      "id": "amq_68939",
+      "before": "The Rumbling",
+      "after": "The Rumbling",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5979"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24648"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_70921",
+      "before": "1",
+      "after": "1",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6678"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24878"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_76531",
+      "before": "Haru",
+      "after": "晴る",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_8094"
+      ],
+      "evidenceUrls": [
+        "https://frieren-anime.jp/news/1318/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_80986",
+      "before": "Isekai Concerto",
+      "after": "異世界こんちぇると",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4643",
+        "artist_7332",
+        "artist_7334",
+        "artist_4982"
+      ],
+      "evidenceUrls": [
+        "https://isekai-quartet.com/music.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_8297",
+      "before": "Gabriel DropKick",
+      "after": "ガヴリールドロップキック",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4437",
+        "artist_6603",
+        "artist_5678",
+        "artist_6135"
+      ],
+      "evidenceUrls": [
+        "https://gabdro.com/music01.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_8541",
+      "before": "No pain, No game",
+      "after": "No pain, No game",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5499"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14418"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_13414",
+      "before": "Mahoutsukai Sally",
+      "after": "魔法使いサリー",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_567"
+      ],
+      "evidenceUrls": [
+        "https://yokoyama-mitsuteru.com/database/user/Search.php?m_prk=9&main_table_no=4&search_type_m_prk=3&template_name=visual_details.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_15509",
+      "before": "Iyan Nacchau Bushi",
+      "after": "イヤンなっちゃう節",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_2781"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=2214",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=3700"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_19586",
+      "before": "Bouken Desho Desho?",
+      "after": "冒険でしょでしょ？",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1559"
+      ],
+      "evidenceUrls": [
+        "https://www.haruhi.tv/fanclub/goods_cd.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_23225",
+      "before": "Munou",
+      "after": "無能",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_6254"
+      ],
+      "evidenceUrls": [
+        "https://www.marv.jp/special/tokyoghoul/first/music.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_23862",
+      "before": "Raise your flag",
+      "after": "Raise your flag",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5764"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17329",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=37373"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_65363",
+      "before": "Mezame no Uta",
+      "after": "目覚めの唄",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5024"
+      ],
+      "evidenceUrls": [
+        "https://yuiko-ohara.com/discography/Theme-Song-Collection/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_8075",
+      "before": "Sirius",
+      "after": "シリウス",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4057"
+      ],
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/aoieir/discography/SECL-1405"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_9001",
+      "before": "Bokura wa Ima no Naka de",
+      "after": "僕らは今のなかで",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5478"
+      ],
+      "evidenceUrls": [
+        "https://www.lovelive-anime.jp/otonokizaka/index.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_12526",
+      "before": "Anpanman Taisou",
+      "after": "アンパンマンたいそう",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1876"
+      ],
+      "evidenceUrls": [
+        "https://store.vap.co.jp/syousai.asp?item=VPCG-83569"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_20304",
+      "before": "Hyadain no Kakakata☆Kataomoi-C",
+      "after": "ヒャダインのカカカタ☆カタオモイ-C",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5173"
+      ],
+      "evidenceUrls": [
+        "https://catalog.bandainamcomusiclive.co.jp/release/63960/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_21728",
+      "before": "Never Say Never",
+      "after": "Never Say Never",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5692"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14960"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23701",
+      "before": "Qunka!",
+      "after": "Qunka!",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4437"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16926"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_25004",
+      "before": "GAMERS!",
+      "after": "GAMERS!",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5292",
+        "artist_7115",
+        "artist_5425"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19399"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_51170",
+      "before": "FAITH",
+      "after": "FAITH",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7195"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19826"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_73734",
+      "before": "Mephisto",
+      "after": "メフィスト",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_7285"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=25783"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_75655",
+      "before": "Futago no Monchhichi",
+      "after": "ふた子のモンチッチのうた",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_96"
+      ],
+      "evidenceUrls": [
+        "https://www.uta-net.com/song/372675/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_77104",
+      "before": "Abyss",
+      "after": "Abyss",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_19706"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=26176"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_77386",
+      "before": "Zattou, Bokura no Machi",
+      "after": "雑踏、僕らの街",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_19647"
+      ],
+      "evidenceUrls": [
+        "https://store.universal-music.co.jp/products/umck5747"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_7845",
+      "before": "Extra Magic Hour",
+      "after": "エクストラ・マジック・アワー",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_3245",
+        "artist_3625"
+      ],
+      "evidenceUrls": [
+        "https://victor-store.jp/item/6258"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_79065",
+      "before": "ReawakeR",
+      "after": "ReawakeR",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4885",
+        "artist_14166"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=32617"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8619",
+      "before": "KABANERI OF THE IRON FORTRESS",
+      "after": "KABANERI OF THE IRON FORTRESS",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5320"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16595",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=18964",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=21512"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9222",
+      "before": "Golden Time Lover",
+      "after": "ゴールデンタイムラバー",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_3805"
+      ],
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/sukimaswitch/discography/AUCL-10"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_9224",
+      "before": "Rain",
+      "after": "レイン",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_3419"
+      ],
+      "evidenceUrls": [
+        "https://sid-web.info/music/96836"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_71627",
+      "before": "HIGHEST",
+      "after": "HIGHEST",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6380"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=24085",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=27193"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_78741",
+      "before": "NOX LUX",
+      "after": "NOX LUX",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6508"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=27619",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=34168"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_9048",
+      "before": "Orange Mint",
+      "after": "オレンジミント",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4344"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17938",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16342"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_10132",
+      "before": "Ai o Torimodose!!",
+      "after": "愛をとりもどせ！！",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_426"
+      ],
+      "evidenceUrls": [
+        "https://www.team-e.co.jp/artist/king/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_11755",
+      "before": "We Go!",
+      "after": "ウィーゴー!",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_179"
+      ],
+      "evidenceUrls": [
+        "https://kitadani-hiroshi.com/profile"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_11930",
+      "before": "Lupin III no Theme",
+      "after": "ルパン三世のテーマ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_2680"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/prod-info/COCC-14667-8/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_15840",
+      "before": "*~Asterisk~",
+      "after": "＊～アスタリスク～",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_2411"
+      ],
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/orangerange/discography/SRCL-5885"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_17144",
+      "before": "Koi no Mikuru Densetsu",
+      "after": "恋のミクル伝説",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_3703"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6430"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_20296",
+      "before": "Magia",
+      "after": "Magia",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4333"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12120"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_21435",
+      "before": "Sparkling Daydream",
+      "after": "Sparkling Daydream",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5277"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14448",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19920"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_22713",
+      "before": "Trigger",
+      "after": "Trigger",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5937"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15974"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_22985",
+      "before": "Jiriki Hongan Revolution",
+      "after": "自力本願レボリューション",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_6136"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16142"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_23805",
+      "before": "Chiisana Boukensha",
+      "after": "ちいさな冒険者",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5927",
+        "artist_6454",
+        "artist_5151"
+      ],
+      "evidenceUrls": [
+        "https://konosuba.com/1st/staff_cast/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_24087",
+      "before": "HEROES",
+      "after": "HEROES",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6601"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17786"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_25058",
+      "before": "My Hero",
+      "after": "My Hero",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5764"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=19670"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_50893",
+      "before": "Ponoc Tanpen Gekijou no Theme",
+      "after": "ポノック短編劇場のテーマ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1585"
+      ],
+      "evidenceUrls": [
+        "https://www.jvcmusic.co.jp/-/Discography/A024475/VEATP-35715.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_51690",
+      "before": "Shoukei to Shikabane no Michi",
+      "after": "憧憬と屍の道",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5687"
+      ],
+      "evidenceUrls": [
+        "https://www.youtube.com/watch?v=czJHHta2vz8"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_57547",
+      "before": "Kitto Seishun ga Kikoeru",
+      "after": "きっと青春が聞こえる",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5478"
+      ],
+      "evidenceUrls": [
+        "https://www.lovelive-anime.jp/otonokizaka/index.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_60948",
+      "before": "The Great Pretender",
+      "after": "The Great Pretender",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_7849"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=22317"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_63651",
+      "before": "Long shot",
+      "after": "Long shot",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_8369"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23779"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_65794",
+      "before": "Imperfect",
+      "after": "インパーフェクト",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5822"
+      ],
+      "evidenceUrls": [
+        "https://www.014014.jp/discography/3330"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_65890",
+      "before": "Cry Baby",
+      "after": "Cry Baby",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5536"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23847"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_75602",
+      "before": "Hana ni Natte",
+      "after": "花になって",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1071"
+      ],
+      "evidenceUrls": [
+        "https://www.sonymusic.co.jp/artist/ryokusyaka/info/558678"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_76545",
+      "before": "Uuuuus!",
+      "after": "あーーっす！",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_179"
+      ],
+      "evidenceUrls": [
+        "https://www.youtube.com/watch?v=YFbno_aPm0w"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_7691",
+      "before": "Ichiban no Takaramono",
+      "after": "一番の宝物",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4885"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10885"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": "将原记录主标题恢复为日文；未另行增补版本标签。"
+    },
+    {
+      "id": "amq_7730",
+      "before": "HIGHSCHOOL OF THE DEAD",
+      "after": "HIGHSCHOOL OF THE DEAD",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5003"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=11271",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13942"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7923",
+      "before": "Tabi no Tochuu",
+      "after": "旅の途中",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_3284"
+      ],
+      "evidenceUrls": [
+        "https://www.jvcmusic.co.jp/flyingdog/-/SampleStreamMeta/VTCL-35013/-/-/1/A.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_8041",
+      "before": "L.L.L.",
+      "after": "L.L.L.",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6508"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16729"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_8865",
+      "before": "Stay Alive",
+      "after": "Stay Alive",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6454"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17360"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_10736",
+      "before": "Tetsuwan Atom",
+      "after": "鉄腕アトム",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_838"
+      ],
+      "evidenceUrls": [
+        "https://htq-fs.minpaku.ac.jp/trackInfo/P27830A06"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_16774",
+      "before": "Hishoku no Sora",
+      "after": "緋色の空",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_774"
+      ],
+      "evidenceUrls": [
+        "https://nbcuni-music.com/mami_kawada/contents/hp0007/index00060000.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_17328",
+      "before": "First kiss",
+      "after": "First kiss",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3061"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6660",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13615"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_18318",
+      "before": "Shizuku no Mori kara Konnichiwa",
+      "after": "しずくの森からこんにちは",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1249",
+        "artist_4443"
+      ],
+      "evidenceUrls": [
+        "https://www.tv-tokyo.co.jp/contents/shizuku/staff/index.html"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_22113",
+      "before": "CLICK",
+      "after": "CLICK",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5068"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15349",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=16607"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7929",
+      "before": "staple stable",
+      "after": "staple stable",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3451"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17938",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=10196"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_7934",
+      "before": "Kimi no Shiranai Monogatari",
+      "after": "君の知らない物語",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_4261"
+      ],
+      "evidenceUrls": [
+        "https://www.monogatari-series.com/digitalmusic/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_8076",
+      "before": "ambiguous",
+      "after": "ambiguous",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5819"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15336",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=23879"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_12523",
+      "before": "Yuuki Rinrin",
+      "after": "勇気りんりん",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_1876"
+      ],
+      "evidenceUrls": [
+        "https://store.vap.co.jp/syousai.asp?item=VPCG-84885"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_16884",
+      "before": "Red fraction",
+      "after": "Red fraction",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_3877"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6159",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=6832"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_20857",
+      "before": "HUNTING FOR YOUR DREAM",
+      "after": "HUNTING FOR YOUR DREAM",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_4548"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=13262"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_21719",
+      "before": "Date A Live",
+      "after": "デート・ア・ライブ",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5411"
+      ],
+      "evidenceUrls": [
+        "https://columbia.jp/prod-info/COCX-40603/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_22701",
+      "before": "Liar Mask",
+      "after": "Liar Mask",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6045"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15919"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_23982",
+      "before": "QUESTION",
+      "after": "QUESTION",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6136"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17686"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_24148",
+      "before": "Tsuppari-kun vs Sekitori-man",
+      "after": "ツッパリくんvs関取マン",
+      "decision": "localized-to-original-japanese",
+      "artistIds": [
+        "artist_5623",
+        "artist_5221",
+        "artist_5367",
+        "artist_4437"
+      ],
+      "evidenceUrls": [
+        "https://www.te-kyu.com/bluraydvd/"
+      ],
+      "evidenceScope": "Japanese song-title metadata; not audio/search verification",
+      "note": null
+    },
+    {
+      "id": "amq_34284",
+      "before": "YOUTHFUL ~from Studio Yamato~",
+      "after": "YOUTHFUL ~from Studio Yamato~",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_5315"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=12991",
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=14781"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    },
+    {
+      "id": "amq_35684",
+      "before": "theater D",
+      "after": "theater D",
+      "decision": "kept-original-letter-title",
+      "artistIds": [
+        "artist_6508"
+      ],
+      "evidenceUrls": [
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=17360"
+      ],
+      "evidenceScope": "Display-language review against existing metadata and available theme credits",
+      "note": null
+    }
+  ]
+}

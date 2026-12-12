@@ -1,0 +1,1 @@
+{"id":"template_song_set","enabled":false,"title":"【模板】指定歌曲","description":"收齐全部 {target} 首歌曲","icon":"📚","category":"collection","hidden":false,"rule":{"kind":"songSet","songIds":["amq_73733","amq_9310"]},"tiers":[{"id":"complete","target":"all","points":20}]}

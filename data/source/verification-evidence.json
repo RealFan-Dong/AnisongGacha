@@ -1,0 +1,971 @@
+[
+  {
+    "id": "amq_73733",
+    "title": "アイドル",
+    "artist": "YOASOBI",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "アイドル",
+      "matchUrl": "https://www.youtube.com/watch?v=ZRtdQ81jPUQ"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "アイドル YOASOBI",
+      "matchUrl": "https://www.youtube.com/watch?v=ZRtdQ81jPUQ"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 32998,
+          "songDifficulty": 86
+        }
+      ],
+      "median": 86
+    }
+  },
+  {
+    "id": "amq_9310",
+    "title": "unravel",
+    "artist": "TK from 凛として時雨",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "unravel",
+      "matchUrl": "https://www.youtube.com/watch?v=Fve_lHIPa-I"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "unravel TK from 凛として時雨",
+      "matchUrl": "https://www.sonymusic.co.jp/artist/tk_from_sigure/discography/AICL-2704"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 19871,
+          "songDifficulty": 90
+        },
+        {
+          "id": 24594,
+          "songDifficulty": 84
+        }
+      ],
+      "median": 87
+    }
+  },
+  {
+    "id": "amq_9675",
+    "title": "残酷な天使のテーゼ",
+    "artist": "高橋洋子",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "残酷な天使のテーゼ",
+      "matchUrl": "https://www.youtube.com/watch?v=o6wtDPVkKqI"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "残酷な天使のテーゼ 高橋洋子",
+      "matchUrl": "https://www.kingrecords.co.jp/cs/g/gKICM-3340/"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 151,
+          "songDifficulty": 91
+        },
+        {
+          "id": 24757,
+          "songDifficulty": 92
+        },
+        {
+          "id": 27644,
+          "songDifficulty": 91
+        },
+        {
+          "id": 29561,
+          "songDifficulty": 90
+        }
+      ],
+      "median": 91
+    }
+  },
+  {
+    "id": "amq_51101",
+    "title": "紅蓮華",
+    "artist": "LiSA",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "紅蓮華",
+      "matchUrl": "https://www.youtube.com/watch?v=x1FV6IrjZCY"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "紅蓮華 LiSA",
+      "matchUrl": "https://kimetsu.com/anime/mugenjyohen_movie/news/?article_id=50563"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 25711,
+          "songDifficulty": 87
+        }
+      ],
+      "median": 87
+    }
+  },
+  {
+    "id": "amq_19477",
+    "title": "only my railgun",
+    "artist": "fripSide",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "only my railgun",
+      "matchUrl": "https://www.youtube.com/watch?v=ZhIxg6_Femo"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "only my railgun fripSide",
+      "matchUrl": "https://fripside.net/musics/11716"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 14683,
+          "songDifficulty": 66
+        }
+      ],
+      "median": 66
+    }
+  },
+  {
+    "id": "amq_21711",
+    "title": "紅蓮の弓矢",
+    "artist": "Linked Horizon",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "紅蓮の弓矢",
+      "matchUrl": "https://www.youtube.com/watch?v=AW5_k_Cf4wM"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "紅蓮の弓矢 Linked Horizon",
+      "matchUrl": "https://www.youtube.com/watch?v=749DIRUHhNY"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 18267,
+          "songDifficulty": 87
+        },
+        {
+          "id": 29994,
+          "songDifficulty": 87
+        }
+      ],
+      "median": 87
+    }
+  },
+  {
+    "id": "amq_17881",
+    "title": "ブルーバード",
+    "artist": "いきものがかり",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "ブルーバード",
+      "matchUrl": "https://www.youtube.com/watch?v=KpsJWFuVTdI"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "ブルーバード いきものがかり",
+      "matchUrl": "https://tower.jp/item/2412854"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 12241,
+          "songDifficulty": 75
+        }
+      ],
+      "median": 75
+    }
+  },
+  {
+    "id": "amq_71535",
+    "title": "KICK BACK",
+    "artist": "米津玄師",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "KICK BACK",
+      "matchUrl": "https://www.youtube.com/watch?v=M2cckDmNLMI"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "KICK BACK 米津玄師",
+      "matchUrl": "https://reissuerecords.net/discography/kick-back/"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 32153,
+          "songDifficulty": 85
+        }
+      ],
+      "median": 85
+    }
+  },
+  {
+    "id": "amq_62317",
+    "title": "廻廻奇譚",
+    "artist": "Eve",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "廻廻奇譚",
+      "matchUrl": "https://www.youtube.com/watch?v=1tk1pqwrOys"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "廻廻奇譚 Eve",
+      "matchUrl": "https://eveofficial.com/discography/kaikaikitan.html"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 28012,
+          "songDifficulty": 82
+        }
+      ],
+      "median": 82
+    }
+  },
+  {
+    "id": "amq_17894",
+    "title": "シルエット",
+    "artist": "KANA-BOON",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "シルエット",
+      "matchUrl": "https://www.youtube.com/watch?v=ZFoJYI7Q4iA"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "シルエット KANA-BOON",
+      "matchUrl": "https://www.billboard-japan.com/special/detail/5123"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 12254,
+          "songDifficulty": 79
+        }
+      ],
+      "median": 79
+    }
+  },
+  {
+    "id": "amq_9220",
+    "title": "again",
+    "artist": "YUI",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "again",
+      "matchUrl": "https://www.youtube.com/watch?v=S2IOrt-n2fc"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "again YUI",
+      "matchUrl": "https://www.youtube.com/watch?v=Lgv0v_AsN8w"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 14117,
+          "songDifficulty": 82
+        }
+      ],
+      "median": 82
+    }
+  },
+  {
+    "id": "amq_24759",
+    "title": "青空のラプソディ",
+    "artist": "fhána",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "青空のラプソディ",
+      "matchUrl": "https://www.youtube.com/watch?v=maKok2RItxM"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "青空のラプソディ fhána",
+      "matchUrl": "https://www.uta-net.com/song/222877/"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 29100,
+          "songDifficulty": 90
+        },
+        {
+          "id": 29101,
+          "songDifficulty": 89
+        },
+        {
+          "id": 30087,
+          "songDifficulty": 87
+        }
+      ],
+      "median": 89
+    }
+  },
+  {
+    "id": "amq_71657",
+    "title": "祝福",
+    "artist": "YOASOBI",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "祝福",
+      "matchUrl": "https://www.youtube.com/watch?v=3eytpBOkOFA"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "祝福 YOASOBI",
+      "matchUrl": "https://www.yoasobi-music.jp/news/545461"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 32109,
+          "songDifficulty": 65
+        },
+        {
+          "id": 32965,
+          "songDifficulty": 76
+        }
+      ],
+      "median": 70.5
+    }
+  },
+  {
+    "id": "amq_69706",
+    "title": "喜劇",
+    "artist": "星野源",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "喜劇",
+      "matchUrl": "https://www.youtube.com/watch?v=D_Oyplmhhv0"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "喜劇 星野源",
+      "matchUrl": "https://www.hoshinogen.com/works/detail/?id=39"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 31221,
+          "songDifficulty": 72
+        }
+      ],
+      "median": 72
+    }
+  },
+  {
+    "id": "amq_69705",
+    "title": "ミックスナッツ",
+    "artist": "Official髭男dism",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "ミックスナッツ",
+      "matchUrl": "https://www.youtube.com/watch?v=CbH2F0kXgTY"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "ミックスナッツ Official髭男dism",
+      "matchUrl": "https://mixednuts.ponycanyon.co.jp/"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 31220,
+          "songDifficulty": 83
+        }
+      ],
+      "median": 83
+    }
+  },
+  {
+    "id": "amq_75023",
+    "title": "SPECIALZ",
+    "artist": "King Gnu",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "SPECIALZ",
+      "matchUrl": "https://www.youtube.com/watch?v=fhzKLBZJC3w"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "SPECIALZ King Gnu",
+      "matchUrl": "https://kinggnu.jp/music/SPECIALZ/"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 33304,
+          "songDifficulty": 71
+        }
+      ],
+      "median": 71
+    }
+  },
+  {
+    "id": "amq_76420",
+    "title": "Bling-Bang-Bang-Born",
+    "artist": "Creepy Nuts",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "Bling-Bang-Bang-Born",
+      "matchUrl": "https://www.youtube.com/watch?v=mLW35YMzELE"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "Bling-Bang-Bang-Born Creepy Nuts",
+      "matchUrl": "https://creepynuts.com/release/detail/?c=single&id=AIXX02492B00Z"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 34080,
+          "songDifficulty": 70
+        }
+      ],
+      "median": 70
+    }
+  },
+  {
+    "id": "amq_23582",
+    "title": "Brave Shine",
+    "artist": "Aimer",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "Brave Shine",
+      "matchUrl": "https://www.youtube.com/watch?v=VQ2D8rZljwU"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "Brave Shine Aimer",
+      "matchUrl": "https://www.youtube.com/watch?v=_K9ZcLc91yU"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 21113,
+          "songDifficulty": 78
+        }
+      ],
+      "median": 78
+    }
+  },
+  {
+    "id": "amq_7898",
+    "title": "crossing field",
+    "artist": "LiSA",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "crossing field",
+      "matchUrl": "https://www.youtube.com/watch?v=1aPOj0ERTEc"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "crossing field LiSA",
+      "matchUrl": "https://www.aniplex.co.jp/lineup/lisa/products/detail/?id=4919"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 19269,
+          "songDifficulty": 88
+        },
+        {
+          "id": 30026,
+          "songDifficulty": 87
+        },
+        {
+          "id": 36688,
+          "songDifficulty": 83
+        }
+      ],
+      "median": 87
+    }
+  },
+  {
+    "id": "amq_24378",
+    "title": "Catch the Moment",
+    "artist": "LiSA",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "Catch the Moment",
+      "matchUrl": "https://www.youtube.com/watch?v=LJkn2qqtijk"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "Catch the Moment LiSA",
+      "matchUrl": "https://www.aniplex.co.jp/lineup/lisa/products/detail/?id=4926"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 22452,
+          "songDifficulty": 52
+        }
+      ],
+      "median": 52
+    }
+  },
+  {
+    "id": "amq_23267",
+    "title": "シュガーソングとビターステップ",
+    "artist": "UNISON SQUARE GARDEN",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "シュガーソングとビターステップ",
+      "matchUrl": "https://www.youtube.com/watch?v=ERLEeGVWYxg"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "シュガーソングとビターステップ UNISON SQUARE GARDEN",
+      "matchUrl": "https://unison-s-g.com/disco/detail.html?id=2931"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 20508,
+          "songDifficulty": 70
+        }
+      ],
+      "median": 70
+    }
+  },
+  {
+    "id": "amq_8577",
+    "title": "This game",
+    "artist": "鈴木このみ",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "This game",
+      "matchUrl": "https://www.youtube.com/watch?v=kJ04dMmimn8"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "This game 鈴木このみ",
+      "matchUrl": "https://www.youtube.com/watch?v=kJ04dMmimn8"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 19379,
+          "songDifficulty": 86
+        }
+      ],
+      "median": 86
+    }
+  },
+  {
+    "id": "amq_8862",
+    "title": "Redo",
+    "artist": "鈴木このみ",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "Redo",
+      "matchUrl": "https://www.youtube.com/watch?v=0L02Zsr9Quc"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "Redo 鈴木このみ",
+      "matchUrl": "https://www.konomi-suzuki.net/posts/discography/hbqueq"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 21569,
+          "songDifficulty": 81
+        }
+      ],
+      "median": 81
+    }
+  },
+  {
+    "id": "amq_8864",
+    "title": "STYX HELIX",
+    "artist": "MYTH & ROID",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "STYX HELIX",
+      "matchUrl": "https://www.youtube.com/watch?v=tIhL2KHVdgE"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "STYX HELIX MYTH & ROID",
+      "matchUrl": "https://mythandroid.com/musics/15583"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 21568,
+          "songDifficulty": 83
+        }
+      ],
+      "median": 83
+    }
+  },
+  {
+    "id": "amq_8371",
+    "title": "Departures ～あなたにおくるアイの歌～",
+    "artist": "EGOIST",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "Departures ～あなたにおくるアイの歌～",
+      "matchUrl": "https://www.youtube.com/watch?v=LKqgY0VKZX4"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "Departures ～あなたにおくるアイの歌～ EGOIST",
+      "matchUrl": "https://www.sonymusic.co.jp/artist/egoist/discography/buy/SVWC-7798"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 16724,
+          "songDifficulty": 59
+        }
+      ],
+      "median": 59
+    }
+  },
+  {
+    "id": "amq_10962",
+    "title": "奇跡の海",
+    "artist": "坂本真綾",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "奇跡の海",
+      "matchUrl": "https://www.youtube.com/watch?v=T13kjLivE2Q"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "奇跡の海 坂本真綾",
+      "matchUrl": "https://www.jvcmusic.co.jp/maaya/disco/s30202.html"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 1946,
+          "songDifficulty": 20
+        }
+      ],
+      "median": 20
+    }
+  },
+  {
+    "id": "amq_18400",
+    "title": "さいごの果実",
+    "artist": "坂本真綾",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "さいごの果実",
+      "matchUrl": "https://www.youtube.com/watch?v=e1DxN2j-s7s"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "さいごの果実 坂本真綾",
+      "matchUrl": "https://www.jvcmusic.co.jp/maaya/disco/index.html"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 13006,
+          "songDifficulty": 15
+        }
+      ],
+      "median": 15
+    }
+  },
+  {
+    "id": "amq_11567",
+    "title": "Just be conscious",
+    "artist": "林原めぐみ",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "Just be conscious",
+      "matchUrl": "https://www.youtube.com/watch?v=J9eJoTG61xU"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "Just be conscious 林原めぐみ",
+      "matchUrl": "https://www.joysound.com/web/search/song/14301"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 2826,
+          "songDifficulty": 17
+        }
+      ],
+      "median": 17
+    }
+  },
+  {
+    "id": "amq_9775",
+    "title": "Successful Mission",
+    "artist": "林原めぐみ",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "Successful Mission",
+      "matchUrl": "https://www.youtube.com/watch?v=vXnoZmpBX5g"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "Successful Mission 林原めぐみ",
+      "matchUrl": "https://pc.dwango.jp/portals/music/20599"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 239,
+          "songDifficulty": 25
+        }
+      ],
+      "median": 25
+    }
+  },
+  {
+    "id": "amq_16103",
+    "title": "ループ",
+    "artist": "坂本真綾",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "ループ",
+      "matchUrl": "https://www.youtube.com/watch?v=avMUn8Ygyk4"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "ループ 坂本真綾",
+      "matchUrl": "https://www.uta-net.com/song/26005/"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 9900,
+          "songDifficulty": 23
+        }
+      ],
+      "median": 23
+    }
+  },
+  {
+    "id": "amq_17478",
+    "title": "荒野流転",
+    "artist": "FictionJunction YUUKA",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "荒野流転",
+      "matchUrl": "https://www.youtube.com/watch?v=lY0b7LscFyE"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "荒野流転 FictionJunction YUUKA",
+      "matchUrl": "https://fictionjunction.com/discography/3520/"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 11757,
+          "songDifficulty": 21
+        }
+      ],
+      "median": 21
+    }
+  },
+  {
+    "id": "amq_16998",
+    "title": "Silly-Go-Round",
+    "artist": "FictionJunction YUUKA",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "Silly-Go-Round",
+      "matchUrl": "https://www.youtube.com/watch?v=g0HKoH8agWY"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "Silly-Go-Round FictionJunction YUUKA",
+      "matchUrl": "https://www.oricon.co.jp/prof/321944/products/646552/1/"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 11060,
+          "songDifficulty": 23
+        }
+      ],
+      "median": 23
+    }
+  },
+  {
+    "id": "amq_10175",
+    "title": "Give a reason",
+    "artist": "林原めぐみ",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "Give a reason",
+      "matchUrl": "https://www.youtube.com/watch?v=q1l-oY3hMng"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "Give a reason 林原めぐみ",
+      "matchUrl": "https://www.youtube.com/watch?v=1C8eiVvTx0c"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 817,
+          "songDifficulty": 34
+        },
+        {
+          "id": 14266,
+          "songDifficulty": 35
+        }
+      ],
+      "median": 34.5
+    }
+  },
+  {
+    "id": "amq_10227",
+    "title": "約束はいらない",
+    "artist": "坂本真綾",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "約束はいらない",
+      "matchUrl": "https://www.youtube.com/watch?v=CWLnpHe9B-Q"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "約束はいらない 坂本真綾",
+      "matchUrl": "https://www.jvcmusic.co.jp/maaya/disco/s10764.html"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 871,
+          "songDifficulty": 33
+        }
+      ],
+      "median": 33
+    }
+  },
+  {
+    "id": "amq_14961",
+    "title": "翼はPleasure Line",
+    "artist": "栗林みな実",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "翼はPleasure Line",
+      "matchUrl": "https://www.youtube.com/watch?v=xVwMMfr5mn8"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "翼はPleasure Line 栗林みな実",
+      "matchUrl": "https://artist.cdjournal.com/d/-/3203111083"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 8209,
+          "songDifficulty": 27
+        }
+      ],
+      "median": 27
+    }
+  },
+  {
+    "id": "amq_9636",
+    "title": "ゆずれない願い",
+    "artist": "田村直美",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "ゆずれない願い",
+      "matchUrl": "https://www.youtube.com/watch?v=nmXiI8JJGv0"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "ゆずれない願い 田村直美",
+      "matchUrl": "https://www.uta-net.com/song/8096/?Aselect=2"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 87,
+          "songDifficulty": 36
+        }
+      ],
+      "median": 36
+    }
+  },
+  {
+    "id": "amq_9645",
+    "title": "YOU GET TO BURNING",
+    "artist": "松澤由美",
+    "titleCheck": {
+      "method": "YouTube 搜索结果页实测（未登录，日本地区）",
+      "query": "YOU GET TO BURNING",
+      "matchUrl": "https://www.youtube.com/watch?v=M44QWKqf8sM"
+    },
+    "artistCheck": {
+      "method": "网页检索及艺人/唱片公司/发行资料交叉核对",
+      "query": "YOU GET TO BURNING 松澤由美",
+      "matchUrl": "https://www.kingrecords.co.jp/cs/g/gNOPA-5475/"
+    },
+    "checkedAt": "2026-12-12",
+    "rating": {
+      "records": [
+        {
+          "id": 111,
+          "songDifficulty": 28
+        }
+      ],
+      "median": 28
+    }
+  }
+]

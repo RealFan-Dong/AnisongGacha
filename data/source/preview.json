@@ -1,0 +1,2752 @@
+{
+  "version": "preview-20261211",
+  "mode": "preview",
+  "songs": [
+    {
+      "id": "amq_73733",
+      "displayNo": "073733",
+      "title": {
+        "original": "Idol",
+        "zhHans": null,
+        "romaji": "Idol",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_8355"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_25783",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2023
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "32998",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_9310",
+      "displayNo": "009310",
+      "title": {
+        "original": "unravel",
+        "zhHans": null,
+        "romaji": "unravel",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_4055"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_16087",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2014
+        },
+        {
+          "animeId": "anime_20173",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2018
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "19871",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "24594",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_9675",
+      "displayNo": "009675",
+      "title": {
+        "original": "Zankoku na Tenshi no Thesis",
+        "zhHans": null,
+        "romaji": "Zankoku na Tenshi no Thesis",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_98"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_49",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1995
+        },
+        {
+          "animeId": "anime_20288",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2018
+        },
+        {
+          "animeId": "anime_22557",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2019
+        },
+        {
+          "animeId": "anime_23937",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2021
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "151",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "24757",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "27644",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "29561",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_51101",
+      "displayNo": "051101",
+      "title": {
+        "original": "Gurenge",
+        "zhHans": null,
+        "romaji": "Gurenge",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_4885"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_21101",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2019
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "25711",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_19477",
+      "displayNo": "019477",
+      "title": {
+        "original": "only my railgun",
+        "zhHans": null,
+        "romaji": "only my railgun",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_4647"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_10706",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2009
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "14683",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_8169",
+      "displayNo": "008169",
+      "title": {
+        "original": "Connect",
+        "zhHans": null,
+        "romaji": "Connect",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_5068"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_12120",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2011
+        },
+        {
+          "animeId": "anime_14364",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2012
+        },
+        {
+          "animeId": "anime_26787",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "16012",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "17713",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "33707",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_21711",
+      "displayNo": "021711",
+      "title": {
+        "original": "Guren no Yumiya",
+        "zhHans": null,
+        "romaji": "Guren no Yumiya",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_5687"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_14950",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2013
+        },
+        {
+          "animeId": "anime_17609",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2013
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "18267",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "29994",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_17147",
+      "displayNo": "017147",
+      "title": {
+        "original": "God knows...",
+        "zhHans": null,
+        "romaji": "God knows...",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_1559"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_6430",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2006
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "11279",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_17881",
+      "displayNo": "017881",
+      "title": {
+        "original": "Blue Bird",
+        "zhHans": null,
+        "romaji": "Blue Bird",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_3423"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_7293",
+          "type": "OP",
+          "number": 3,
+          "animeYear": 2007
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "12241",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_71535",
+      "displayNo": "071535",
+      "title": {
+        "original": "KICK BACK",
+        "zhHans": null,
+        "romaji": "KICK BACK",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_6730"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_23843",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2022
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "32153",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_62317",
+      "displayNo": "062317",
+      "title": {
+        "original": "Kaikai Kitan",
+        "zhHans": null,
+        "romaji": "Kaikai Kitan",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_10350"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_22944",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2020
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "28012",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_75499",
+      "displayNo": "075499",
+      "title": {
+        "original": "Suzume",
+        "zhHans": null,
+        "romaji": "Suzume",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_19059"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_25057",
+          "type": "ED",
+          "number": 2,
+          "animeYear": 2022
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "33572",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_8820",
+      "displayNo": "008820",
+      "title": {
+        "original": "Butter-Fly",
+        "zhHans": null,
+        "romaji": "Butter-Fly",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_1338"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_794",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 1999
+        },
+        {
+          "animeId": "anime_2170",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2000
+        },
+        {
+          "animeId": "anime_2523",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 1999
+        },
+        {
+          "animeId": "anime_2524",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2000
+        },
+        {
+          "animeId": "anime_22613",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2020
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "2939",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "7213",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "7816",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "7817",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "27756",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_17894",
+      "displayNo": "017894",
+      "title": {
+        "original": "Silhouette",
+        "zhHans": null,
+        "romaji": "Silhouette",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_4253"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_7293",
+          "type": "OP",
+          "number": 16,
+          "animeYear": 2007
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "12254",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_9220",
+      "displayNo": "009220",
+      "title": {
+        "original": "again",
+        "zhHans": null,
+        "romaji": "again",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_3414"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_10216",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2009
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "14117",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_24759",
+      "displayNo": "024759",
+      "title": {
+        "original": "Aozora no Rhapsody",
+        "zhHans": null,
+        "romaji": "Aozora no Rhapsody",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_5783"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_23562",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2021
+        },
+        {
+          "animeId": "anime_23562",
+          "type": "ED",
+          "number": 3,
+          "animeYear": 2021
+        },
+        {
+          "animeId": "anime_18807",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2017
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "29100",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "29101",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "30087",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_11860",
+      "displayNo": "011860",
+      "title": {
+        "original": "Shukufuku",
+        "zhHans": null,
+        "romaji": "Shukufuku",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_348",
+        "artist_350",
+        "artist_349",
+        "artist_354",
+        "artist_351",
+        "artist_352",
+        "artist_1484"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_860",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2000
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "3282",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_69706",
+      "displayNo": "069706",
+      "title": {
+        "original": "Kigeki",
+        "zhHans": null,
+        "romaji": "Kigeki",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_5535"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_24917",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2022
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "31221",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_69705",
+      "displayNo": "069705",
+      "title": {
+        "original": "Mixed Nuts",
+        "zhHans": null,
+        "romaji": "Mixed Nuts",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_5536"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_24917",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2022
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "31220",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_75023",
+      "displayNo": "075023",
+      "title": {
+        "original": "SPECIALZ",
+        "zhHans": null,
+        "romaji": "SPECIALZ",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_7293"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_25346",
+          "type": "OP",
+          "number": 2,
+          "animeYear": 2023
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "33304",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_76420",
+      "displayNo": "076420",
+      "title": {
+        "original": "Bling-Bang-Bang-Born",
+        "zhHans": null,
+        "romaji": "Bling-Bang-Bang-Born",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_6251"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_28834",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2024
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "34080",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_66587",
+      "displayNo": "066587",
+      "title": {
+        "original": "Brave Shine",
+        "zhHans": null,
+        "romaji": "Brave Shine",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_1498"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_863",
+          "type": "IN",
+          "number": null,
+          "animeYear": 1998
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "3297",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_7898",
+      "displayNo": "007898",
+      "title": {
+        "original": "crossing field",
+        "zhHans": null,
+        "romaji": "crossing field",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_4885"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_15743",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2013
+        },
+        {
+          "animeId": "anime_13858",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2012
+        },
+        {
+          "animeId": "anime_34802",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2025
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "19269",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "30026",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "36688",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_24378",
+      "displayNo": "024378",
+      "title": {
+        "original": "Catch the Moment",
+        "zhHans": null,
+        "romaji": "Catch the Moment",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_4885"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_18141",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2017
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "22452",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_23267",
+      "displayNo": "023267",
+      "title": {
+        "original": "Sugar Song to Bitter Step",
+        "zhHans": null,
+        "romaji": "Sugar Song to Bitter Step",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_4589"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_16340",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2015
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "20508",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_8919",
+      "displayNo": "008919",
+      "title": {
+        "original": "Hikaru Nara",
+        "zhHans": null,
+        "romaji": "Hikaru Nara",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_5936"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_16108",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2014
+        },
+        {
+          "animeId": "anime_21943",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2015
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "19961",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "26700",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_60036",
+      "displayNo": "060036",
+      "title": {
+        "original": "DADDY! DADDY! DO!",
+        "zhHans": null,
+        "romaji": "DADDY! DADDY! DO!",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_242",
+        "artist_7975"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_22587",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2020
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "27707",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_7932",
+      "displayNo": "007932",
+      "title": {
+        "original": "Renai Circulation",
+        "zhHans": null,
+        "romaji": "Renai Circulation",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_4437"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_17938",
+          "type": "OP",
+          "number": 5,
+          "animeYear": 2016
+        },
+        {
+          "animeId": "anime_10196",
+          "type": "OP",
+          "number": 4,
+          "animeYear": 2009
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "22034",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "29996",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_9045",
+      "displayNo": "009045",
+      "title": {
+        "original": "Platinum Disco",
+        "zhHans": null,
+        "romaji": "Platinum Disco",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_2934"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_17938",
+          "type": "OP",
+          "number": 7,
+          "animeYear": 2016
+        },
+        {
+          "animeId": "anime_13556",
+          "type": "OP",
+          "number": 3,
+          "animeYear": 2012
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "22037",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "30083",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_19861",
+      "displayNo": "019861",
+      "title": {
+        "original": "Fuwa Fuwa Time",
+        "zhHans": null,
+        "romaji": "Fuwa Fuwa Time",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_4811"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_10562",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2009
+        },
+        {
+          "animeId": "anime_11262",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2010
+        },
+        {
+          "animeId": "anime_11963",
+          "type": "ED",
+          "number": 2,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "14430",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "15309",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "15915",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_8611",
+      "displayNo": "008611",
+      "title": {
+        "original": "Don't say \"lazy\"",
+        "zhHans": null,
+        "romaji": "Don't say \"lazy\"",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_4811"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_10562",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2009
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "14431",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_17146",
+      "displayNo": "017146",
+      "title": {
+        "original": "Hare Hare Yukai",
+        "zhHans": null,
+        "romaji": "Hare Hare Yukai",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_1559",
+        "artist_3557",
+        "artist_3703"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_6430",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2006
+        },
+        {
+          "animeId": "anime_7222",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2007
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "11281",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "12197",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_8577",
+      "displayNo": "008577",
+      "title": {
+        "original": "This game",
+        "zhHans": null,
+        "romaji": "This game",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_5440"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_15784",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2014
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "19379",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_8862",
+      "displayNo": "008862",
+      "title": {
+        "original": "Redo",
+        "zhHans": null,
+        "romaji": "Redo",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_5440"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_17360",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2016
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "21569",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_8864",
+      "displayNo": "008864",
+      "title": {
+        "original": "STYX HELIX",
+        "zhHans": null,
+        "romaji": "STYX HELIX",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_6508"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_17360",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2016
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "21568",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    },
+    {
+      "id": "amq_8371",
+      "displayNo": "008371",
+      "title": {
+        "original": "Departures ~Anata ni Okuru Ai no Uta~",
+        "zhHans": null,
+        "romaji": "Departures ~Anata ni Okuru Ai no Uta~",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_5320"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_13001",
+          "type": "ED",
+          "number": 1,
+          "animeYear": 2011
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "unrated",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "preview-rating-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "AnisongDB",
+          "id": "16724",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": false,
+      "tags": []
+    }
+  ],
+  "artists": [
+    {
+      "id": "artist_98",
+      "name": "Yoko Takahashi",
+      "aliases": []
+    },
+    {
+      "id": "artist_242",
+      "name": "Masayuki Suzuki",
+      "aliases": []
+    },
+    {
+      "id": "artist_348",
+      "name": "Yui Horie",
+      "aliases": []
+    },
+    {
+      "id": "artist_349",
+      "name": "Yuu Asakawa",
+      "aliases": []
+    },
+    {
+      "id": "artist_350",
+      "name": "Masayo Kurata",
+      "aliases": []
+    },
+    {
+      "id": "artist_351",
+      "name": "Junko Noda",
+      "aliases": []
+    },
+    {
+      "id": "artist_352",
+      "name": "Satsuki Yukino",
+      "aliases": []
+    },
+    {
+      "id": "artist_354",
+      "name": "Reiko Takagi",
+      "aliases": []
+    },
+    {
+      "id": "artist_1338",
+      "name": "Kouji Wada",
+      "aliases": []
+    },
+    {
+      "id": "artist_1484",
+      "name": "Yumiko Kobayashi",
+      "aliases": []
+    },
+    {
+      "id": "artist_1498",
+      "name": "Rieko・Slick",
+      "aliases": []
+    },
+    {
+      "id": "artist_1559",
+      "name": "Aya Hirano",
+      "aliases": []
+    },
+    {
+      "id": "artist_2934",
+      "name": "Yuka Iguchi",
+      "aliases": []
+    },
+    {
+      "id": "artist_3414",
+      "name": "YUI",
+      "aliases": []
+    },
+    {
+      "id": "artist_3423",
+      "name": "Ikimono-gakari",
+      "aliases": []
+    },
+    {
+      "id": "artist_3557",
+      "name": "Minori Chihara",
+      "aliases": []
+    },
+    {
+      "id": "artist_3703",
+      "name": "Yuuko Gotou",
+      "aliases": []
+    },
+    {
+      "id": "artist_4055",
+      "name": "TK from Ling tosite sigure",
+      "aliases": []
+    },
+    {
+      "id": "artist_4253",
+      "name": "KANA-BOON",
+      "aliases": []
+    },
+    {
+      "id": "artist_4437",
+      "name": "Kana Hanazawa",
+      "aliases": []
+    },
+    {
+      "id": "artist_4589",
+      "name": "UNISON SQUARE GARDEN",
+      "aliases": []
+    },
+    {
+      "id": "artist_4647",
+      "name": "fripSide",
+      "aliases": []
+    },
+    {
+      "id": "artist_4811",
+      "name": "Ho-Kago Tea Time",
+      "aliases": []
+    },
+    {
+      "id": "artist_4885",
+      "name": "LiSA",
+      "aliases": []
+    },
+    {
+      "id": "artist_5068",
+      "name": "ClariS",
+      "aliases": []
+    },
+    {
+      "id": "artist_5320",
+      "name": "EGOIST",
+      "aliases": []
+    },
+    {
+      "id": "artist_5440",
+      "name": "Konomi Suzuki",
+      "aliases": []
+    },
+    {
+      "id": "artist_5535",
+      "name": "Gen Hoshino",
+      "aliases": []
+    },
+    {
+      "id": "artist_5536",
+      "name": "Official HIGE DANdism",
+      "aliases": []
+    },
+    {
+      "id": "artist_5687",
+      "name": "Linked Horizon",
+      "aliases": []
+    },
+    {
+      "id": "artist_5783",
+      "name": "fhána",
+      "aliases": []
+    },
+    {
+      "id": "artist_5936",
+      "name": "Goose house",
+      "aliases": []
+    },
+    {
+      "id": "artist_6251",
+      "name": "Creepy Nuts",
+      "aliases": []
+    },
+    {
+      "id": "artist_6508",
+      "name": "MYTH & ROID",
+      "aliases": []
+    },
+    {
+      "id": "artist_6730",
+      "name": "Kenshi Yonezu",
+      "aliases": []
+    },
+    {
+      "id": "artist_7293",
+      "name": "King Gnu",
+      "aliases": []
+    },
+    {
+      "id": "artist_7975",
+      "name": "Airi Suzuki",
+      "aliases": []
+    },
+    {
+      "id": "artist_8355",
+      "name": "YOASOBI",
+      "aliases": []
+    },
+    {
+      "id": "artist_10350",
+      "name": "Eve",
+      "aliases": []
+    },
+    {
+      "id": "artist_19059",
+      "name": "Toaka",
+      "aliases": []
+    }
+  ],
+  "anime": [
+    {
+      "id": "anime_49",
+      "name": "Shinseiki Evangelion",
+      "zhHans": null,
+      "year": 1995
+    },
+    {
+      "id": "anime_794",
+      "name": "Digimon Adventure",
+      "zhHans": null,
+      "year": 1999
+    },
+    {
+      "id": "anime_860",
+      "name": "Love Hina Christmas Special: Silent Eve",
+      "zhHans": null,
+      "year": 2000
+    },
+    {
+      "id": "anime_863",
+      "name": "Kaiketsu Jouki Tanteidan",
+      "zhHans": null,
+      "year": 1998
+    },
+    {
+      "id": "anime_2170",
+      "name": "Digimon Adventure 02",
+      "zhHans": null,
+      "year": 2000
+    },
+    {
+      "id": "anime_2523",
+      "name": "Digimon Adventure",
+      "zhHans": null,
+      "year": 1999
+    },
+    {
+      "id": "anime_2524",
+      "name": "Digimon Adventure: Bokura no War Game",
+      "zhHans": null,
+      "year": 2000
+    },
+    {
+      "id": "anime_6430",
+      "name": "Suzumiya Haruhi no Yuuutsu",
+      "zhHans": null,
+      "year": 2006
+    },
+    {
+      "id": "anime_7222",
+      "name": "Lucky Star",
+      "zhHans": null,
+      "year": 2007
+    },
+    {
+      "id": "anime_7293",
+      "name": "Naruto Shippuuden",
+      "zhHans": null,
+      "year": 2007
+    },
+    {
+      "id": "anime_10196",
+      "name": "Bakemonogatari",
+      "zhHans": null,
+      "year": 2009
+    },
+    {
+      "id": "anime_10216",
+      "name": "Hagane no Renkinjutsushi: Brotherhood",
+      "zhHans": null,
+      "year": 2009
+    },
+    {
+      "id": "anime_10562",
+      "name": "K-On!",
+      "zhHans": null,
+      "year": 2009
+    },
+    {
+      "id": "anime_10706",
+      "name": "Toaru Kagaku no Railgun",
+      "zhHans": null,
+      "year": 2009
+    },
+    {
+      "id": "anime_11262",
+      "name": "K-On!!",
+      "zhHans": null,
+      "year": 2010
+    },
+    {
+      "id": "anime_11963",
+      "name": "Eiga K-On!",
+      "zhHans": null,
+      "year": 2011
+    },
+    {
+      "id": "anime_12120",
+      "name": "Mahou Shoujo Madoka★Magica",
+      "zhHans": null,
+      "year": 2011
+    },
+    {
+      "id": "anime_13001",
+      "name": "Guilty Crown",
+      "zhHans": null,
+      "year": 2011
+    },
+    {
+      "id": "anime_13556",
+      "name": "Nisemonogatari",
+      "zhHans": null,
+      "year": 2012
+    },
+    {
+      "id": "anime_13858",
+      "name": "Sword Art Online",
+      "zhHans": null,
+      "year": 2012
+    },
+    {
+      "id": "anime_14364",
+      "name": "Gekijouban Mahou Shoujo Madoka★Magica Kouhen: Eien no Monogatari",
+      "zhHans": null,
+      "year": 2012
+    },
+    {
+      "id": "anime_14950",
+      "name": "Shingeki no Kyojin",
+      "zhHans": null,
+      "year": 2013
+    },
+    {
+      "id": "anime_15743",
+      "name": "Sword Art Online: Extra Edition",
+      "zhHans": null,
+      "year": 2013
+    },
+    {
+      "id": "anime_15784",
+      "name": "No Game No Life",
+      "zhHans": null,
+      "year": 2014
+    },
+    {
+      "id": "anime_16087",
+      "name": "Tokyo Ghoul",
+      "zhHans": null,
+      "year": 2014
+    },
+    {
+      "id": "anime_16108",
+      "name": "Shigatsu wa Kimi no Uso",
+      "zhHans": null,
+      "year": 2014
+    },
+    {
+      "id": "anime_16340",
+      "name": "Kekkai Sensen",
+      "zhHans": null,
+      "year": 2015
+    },
+    {
+      "id": "anime_17360",
+      "name": "Re:Zero kara Hajimeru Isekai Seikatsu",
+      "zhHans": null,
+      "year": 2016
+    },
+    {
+      "id": "anime_17609",
+      "name": "Shingeki no Kyojin: Ilse no Techou - Aru Chousa Heidan-in no Shuki",
+      "zhHans": null,
+      "year": 2013
+    },
+    {
+      "id": "anime_17938",
+      "name": "Koyomimonogatari",
+      "zhHans": null,
+      "year": 2016
+    },
+    {
+      "id": "anime_18141",
+      "name": "Gekijouban Sword Art Online: Ordinal Scale",
+      "zhHans": null,
+      "year": 2017
+    },
+    {
+      "id": "anime_18807",
+      "name": "Kobayashi-san Chi no Maid Dragon",
+      "zhHans": null,
+      "year": 2017
+    },
+    {
+      "id": "anime_20173",
+      "name": "Tokyo Ghoul:re",
+      "zhHans": null,
+      "year": 2018
+    },
+    {
+      "id": "anime_20288",
+      "name": "Shinkansen Henkei Robo Shinkalion The Animation",
+      "zhHans": null,
+      "year": 2018
+    },
+    {
+      "id": "anime_21101",
+      "name": "Kimetsu no Yaiba",
+      "zhHans": null,
+      "year": 2019
+    },
+    {
+      "id": "anime_21943",
+      "name": "Shigatsu wa Kimi no Uso: Moments",
+      "zhHans": null,
+      "year": 2015
+    },
+    {
+      "id": "anime_22557",
+      "name": "Gekijouban Shinkansen Henkei Robo Shinkalion The Animation: Mirai kara Kita Shinsoku no ALFA-X",
+      "zhHans": null,
+      "year": 2019
+    },
+    {
+      "id": "anime_22587",
+      "name": "Kaguya-sama wa Kokurasetai?: Tensai-tachi no Renai Zunousen",
+      "zhHans": null,
+      "year": 2020
+    },
+    {
+      "id": "anime_22613",
+      "name": "Digimon Adventure: Last Evolution Kizuna",
+      "zhHans": null,
+      "year": 2020
+    },
+    {
+      "id": "anime_22944",
+      "name": "Jujutsu Kaisen",
+      "zhHans": null,
+      "year": 2020
+    },
+    {
+      "id": "anime_23562",
+      "name": "Kobayashi-san Chi no Maid Dragon S",
+      "zhHans": null,
+      "year": 2021
+    },
+    {
+      "id": "anime_23843",
+      "name": "Chainsaw Man",
+      "zhHans": null,
+      "year": 2022
+    },
+    {
+      "id": "anime_23937",
+      "name": "Shinkansen Henkei Robo Shinkalion Z The Animation",
+      "zhHans": null,
+      "year": 2021
+    },
+    {
+      "id": "anime_24917",
+      "name": "Spy × Family",
+      "zhHans": null,
+      "year": 2022
+    },
+    {
+      "id": "anime_25057",
+      "name": "Suzume no Tojimari",
+      "zhHans": null,
+      "year": 2022
+    },
+    {
+      "id": "anime_25346",
+      "name": "Jujutsu Kaisen",
+      "zhHans": null,
+      "year": 2023
+    },
+    {
+      "id": "anime_25783",
+      "name": "\"Oshi no Ko\"",
+      "zhHans": null,
+      "year": 2023
+    },
+    {
+      "id": "anime_26787",
+      "name": "16bit Sensation: Another Layer",
+      "zhHans": null,
+      "year": 2023
+    },
+    {
+      "id": "anime_28834",
+      "name": "Mashle: Shinkakusha Kouho Senbatsu Shiken-hen",
+      "zhHans": null,
+      "year": 2024
+    },
+    {
+      "id": "anime_34802",
+      "name": "Shuumatsu Touring",
+      "zhHans": null,
+      "year": 2025
+    }
+  ],
+  "migrations": {}
+}

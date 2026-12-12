@@ -1,0 +1,1544 @@
+{
+  "amq_9675": {
+    "title": {
+      "original": "残酷な天使のテーゼ",
+      "zhHans": null,
+      "romaji": "Zankoku na Tenshi no Thesis",
+      "aliases": []
+    },
+    "artistIds": [
+      "artist_98"
+    ],
+    "versionLabel": null,
+    "rating": {
+      "manualRarity": null,
+      "manualReason": null
+    },
+    "search": {
+      "queryOverride": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "verified"
+  },
+  "amq_8169": {
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_17147": {
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_75499": {
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "artistIds": [
+      "artist_6736",
+      "artist_19059"
+    ],
+    "title": {
+      "original": "すずめ",
+      "aliases": [
+        "Suzume"
+      ]
+    }
+  },
+  "amq_8820": {
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_11860": {
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_66587": {
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_8919": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_60036": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_7932": {
+    "rating": {
+      "manualRarity": "LR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_9045": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_19861": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_8611": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "artistIds": [
+      "artist_local_sakurakou_keionbu"
+    ]
+  },
+  "amq_17146": {
+    "rating": {
+      "manualRarity": "UR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_22799": {
+    "artistIds": [
+      "artist_local_sawanohiroyuki_nzk_mizuki"
+    ]
+  },
+  "amq_76636": {
+    "artistIds": [
+      "artist_local_sawanohiroyuki_nzk_txt"
+    ]
+  },
+  "amq_7904": {
+    "artistIds": [
+      "artist_local_round_table_featuring_nino"
+    ]
+  },
+  "amq_8610": {
+    "availableInPool": true,
+    "artistIds": [
+      "artist_local_sakurakou_keionbu"
+    ]
+  },
+  "amq_12896": {
+    "availableInPool": true,
+    "title": {
+      "original": "ゲゲゲの鬼太郎",
+      "aliases": [
+        "Gegege no Kitarou"
+      ]
+    }
+  },
+  "amq_17838": {
+    "availableInPool": true,
+    "title": {
+      "original": "お婿ルンバ",
+      "aliases": [
+        "Omuko Rumba"
+      ]
+    }
+  },
+  "amq_47913": {
+    "availableInPool": true,
+    "title": {
+      "original": "ちび☆デビ! あいっ!",
+      "aliases": [
+        "Chibi☆Devi! Ai!"
+      ]
+    }
+  },
+  "amq_11939": {
+    "availableInPool": true,
+    "title": {
+      "original": "ルパン三世 その1",
+      "aliases": [
+        "Lupin Sansei Sono 1"
+      ]
+    }
+  },
+  "amq_17833": {
+    "availableInPool": true,
+    "title": {
+      "original": "恋のミノル伝説",
+      "aliases": [
+        "Koi no Minoru Densetsu"
+      ]
+    }
+  },
+  "amq_8578": {
+    "availableInPool": true,
+    "title": {
+      "original": "おねがい☆すにゃいぱー",
+      "aliases": [
+        "Onegai☆Snyaiper"
+      ]
+    }
+  },
+  "amq_12863": {
+    "availableInPool": true,
+    "title": {
+      "original": "ぼくドラえもん",
+      "aliases": [
+        "Boku Doraemon"
+      ]
+    }
+  },
+  "amq_11114": {
+    "availableInPool": true,
+    "title": {
+      "original": "ユルユルでDE-O!",
+      "aliases": [
+        "Yuruyuru de DE-O!"
+      ]
+    }
+  },
+  "amq_21498": {
+    "availableInPool": true,
+    "title": {
+      "original": "没落貴族のためのてーきゅう",
+      "aliases": [
+        "Botsuraku Kizoku no Tame no Teekyuu"
+      ]
+    }
+  },
+  "amq_78939": {
+    "availableInPool": true,
+    "title": {
+      "original": "うまぴょい伝説",
+      "aliases": [
+        "Uma Pyoi Densetsu"
+      ]
+    }
+  },
+  "amq_11647": {
+    "availableInPool": true,
+    "title": {
+      "original": "ハム太郎とっとこうた",
+      "aliases": [
+        "Hamtarou Tottoko Uta"
+      ]
+    }
+  },
+  "amq_12862": {
+    "availableInPool": true,
+    "title": {
+      "original": "ドラえもんのうた",
+      "aliases": [
+        "Doraemon no Uta"
+      ]
+    }
+  },
+  "amq_11108": {
+    "availableInPool": true,
+    "title": {
+      "original": "パカッポでGO!",
+      "aliases": [
+        "Pakappo de GO!"
+      ]
+    }
+  },
+  "amq_75558": {
+    "availableInPool": true,
+    "title": {
+      "original": "クリプトニンジャ咲耶",
+      "aliases": [
+        "CryptoNinja Sakuya"
+      ]
+    }
+  },
+  "amq_11942": {
+    "availableInPool": true,
+    "title": {
+      "original": "ルパン三世 その3",
+      "aliases": [
+        "Lupin Sansei Sono 3"
+      ]
+    }
+  },
+  "amq_56083": {
+    "availableInPool": true,
+    "title": {
+      "original": "しばいぬ子さんのうた",
+      "aliases": [
+        "Shiba Inuko-san no Uta"
+      ]
+    }
+  },
+  "amq_11213": {
+    "availableInPool": true,
+    "title": {
+      "original": "デビルマンのうた",
+      "aliases": [
+        "Devilman no Uta"
+      ]
+    }
+  },
+  "amq_12957": {
+    "availableInPool": true,
+    "title": {
+      "original": "ボクはマコについてゆく",
+      "aliases": [
+        "Boku wa Mako ni Tsuite Yuku"
+      ]
+    }
+  },
+  "amq_24730": {
+    "availableInPool": true,
+    "title": {
+      "original": "宇宙からやってきたにゃんぼー",
+      "aliases": [
+        "Uchuu kara Yattekita Nyanbo"
+      ]
+    }
+  },
+  "amq_59961": {
+    "availableInPool": true,
+    "title": {
+      "original": "ハム太郎とっとこうた～ノリノリでちゅ～",
+      "aliases": [
+        "Hamtarou Tottoko Uta ~Norinori Dechu~"
+      ]
+    }
+  },
+  "amq_76520": {
+    "availableInPool": true,
+    "title": {
+      "original": "まんまる ボクがドラえもん",
+      "aliases": [
+        "Manmaru Boku ga Doraemon"
+      ]
+    }
+  },
+  "amq_8299": {
+    "availableInPool": true,
+    "title": {
+      "original": "ガヴリールの数え歌",
+      "aliases": [
+        "Gabriel no Kazoe Uta"
+      ]
+    }
+  },
+  "amq_43501": {
+    "availableInPool": true,
+    "title": {
+      "original": "ミッション！健・康・第・イチ",
+      "aliases": [
+        "Mission! Ken・Kou・Dai・Ichi"
+      ]
+    }
+  },
+  "amq_45600": {
+    "availableInPool": true
+  },
+  "amq_76860": {
+    "availableInPool": true,
+    "title": {
+      "original": "カランコロンの歌",
+      "aliases": [
+        "Karan Koron no Uta"
+      ]
+    }
+  },
+  "amq_9581": {
+    "availableInPool": true,
+    "title": {
+      "original": "ガッチャマンの歌",
+      "aliases": [
+        "Gatchaman no Uta"
+      ]
+    }
+  },
+  "amq_20869": {
+    "availableInPool": true,
+    "title": {
+      "original": "キルミーのベイベー！",
+      "aliases": [
+        "Kill Me no Baby!"
+      ]
+    }
+  },
+  "amq_56167": {
+    "availableInPool": true,
+    "title": {
+      "original": "夢をかなえてドラえもん",
+      "aliases": [
+        "Yume o Kanaete Doraemon"
+      ]
+    }
+  },
+  "amq_7764": {
+    "availableInPool": true,
+    "title": {
+      "original": "ブラック★ロックシューター",
+      "aliases": [
+        "Black★Rock Shooter"
+      ]
+    }
+  },
+  "amq_70063": {
+    "availableInPool": true,
+    "title": {
+      "original": "気分上々↑↑",
+      "aliases": [
+        "Kibun Joujou↑↑"
+      ]
+    }
+  },
+  "amq_22348": {
+    "availableInPool": true,
+    "title": {
+      "original": "ニャースのパーティ",
+      "aliases": [
+        "Nyarth no Party"
+      ]
+    }
+  },
+  "amq_24226": {
+    "availableInPool": true
+  },
+  "amq_57647": {
+    "availableInPool": true,
+    "title": {
+      "original": "イこうぜ☆パラダイス",
+      "aliases": [
+        "Ikouze☆Paradise"
+      ]
+    }
+  },
+  "amq_62565": {
+    "availableInPool": true,
+    "title": {
+      "original": "恋のうた (feat. 由崎司)",
+      "aliases": [
+        "Koi no Uta (feat. Tsukasa Yuzaki)"
+      ]
+    }
+  },
+  "amq_10310": {
+    "availableInPool": true,
+    "title": {
+      "original": "めざせポケモンマスター",
+      "aliases": [
+        "Mezase Pokemon Master"
+      ]
+    }
+  },
+  "amq_10441": {
+    "availableInPool": true,
+    "title": {
+      "original": "微笑みの爆弾",
+      "aliases": [
+        "Hohoemi no Bakudan"
+      ]
+    }
+  },
+  "amq_50924": {
+    "availableInPool": true,
+    "title": {
+      "original": "異世界かるてっと",
+      "aliases": [
+        "Isekai Quartet"
+      ]
+    }
+  },
+  "amq_11747": {
+    "availableInPool": true,
+    "title": {
+      "original": "ウィーアー！～7人の麦わら海賊団篇",
+      "aliases": [
+        "We Are!~7-nin no Mugiwara Kaizoku-danpen"
+      ]
+    }
+  },
+  "amq_23927": {
+    "availableInPool": true,
+    "title": {
+      "original": "とってもサファリ",
+      "aliases": [
+        "Tottemo Safari"
+      ]
+    }
+  },
+  "amq_47795": {
+    "availableInPool": true
+  },
+  "amq_82799": {
+    "availableInPool": true,
+    "title": {
+      "original": "フライディ・チャイナタウン",
+      "aliases": [
+        "Fly-day Chinatown"
+      ]
+    }
+  },
+  "amq_8920": {
+    "availableInPool": true,
+    "title": {
+      "original": "七色シンフォニー",
+      "aliases": [
+        "Nana-iro Symphony"
+      ]
+    }
+  },
+  "amq_12950": {
+    "availableInPool": true,
+    "title": {
+      "original": "魔法使いサリーのうた",
+      "aliases": [
+        "Mahoutsukai Sally no Uta"
+      ]
+    }
+  },
+  "amq_22134": {
+    "availableInPool": true,
+    "title": {
+      "original": "メニメニマニマニ",
+      "aliases": [
+        "Menimeni Manimani"
+      ]
+    }
+  },
+  "amq_23397": {
+    "availableInPool": true,
+    "title": {
+      "original": "ファッとして桃源郷",
+      "aliases": [
+        "Fattoshite Tougenkyou"
+      ]
+    }
+  },
+  "amq_33329": {
+    "availableInPool": true
+  },
+  "amq_64317": {
+    "availableInPool": true,
+    "title": {
+      "original": "色香水",
+      "aliases": [
+        "Iro Kousui"
+      ]
+    }
+  },
+  "amq_64409": {
+    "availableInPool": true,
+    "title": {
+      "original": "旅人の唄",
+      "aliases": [
+        "Tabibito no Uta"
+      ]
+    }
+  },
+  "amq_65443": {
+    "availableInPool": true
+  },
+  "amq_68650": {
+    "availableInPool": true,
+    "title": {
+      "original": "旅人の唄〜帰郷〜",
+      "aliases": [
+        "Tabibito no Uta ~Kikyou~"
+      ]
+    }
+  },
+  "amq_73996": {
+    "availableInPool": true,
+    "title": {
+      "original": "青のすみか",
+      "aliases": [
+        "Ao no Sumika"
+      ]
+    }
+  },
+  "amq_79962": {
+    "availableInPool": true,
+    "title": {
+      "original": "革命道中",
+      "aliases": [
+        "Kakumei Douchuu"
+      ]
+    }
+  },
+  "amq_19112": {
+    "availableInPool": true,
+    "title": {
+      "original": "まるかいて地球",
+      "aliases": [
+        "Marukaite Chikyuu"
+      ]
+    }
+  },
+  "amq_13187": {
+    "availableInPool": true,
+    "title": {
+      "original": "サスケ",
+      "aliases": [
+        "Sasuke"
+      ]
+    }
+  },
+  "amq_13949": {
+    "availableInPool": true,
+    "title": {
+      "original": "ひみつのアッコちゃん",
+      "aliases": [
+        "Himitsu no Akko-chan"
+      ]
+    }
+  },
+  "amq_45219": {
+    "availableInPool": true,
+    "title": {
+      "original": "燃えてヒーロー",
+      "aliases": [
+        "Moete Hero"
+      ]
+    }
+  },
+  "amq_50449": {
+    "availableInPool": true
+  },
+  "amq_17837": {
+    "availableInPool": true,
+    "title": {
+      "original": "男の生き様",
+      "aliases": [
+        "Otoko no Ikizama"
+      ]
+    }
+  },
+  "amq_17831": {
+    "availableInPool": true,
+    "title": {
+      "original": "俺の忘れ物",
+      "aliases": [
+        "Ore no Wasuremono"
+      ]
+    }
+  },
+  "amq_11109": {
+    "availableInPool": true,
+    "title": {
+      "original": "オラはにんきもの",
+      "aliases": [
+        "Ora wa Ninkimono"
+      ]
+    }
+  },
+  "amq_11136": {
+    "availableInPool": true,
+    "title": {
+      "original": "ママとのお約束条項の歌",
+      "aliases": [
+        "Mama to no Oyakusoku Joukou no Uta"
+      ]
+    }
+  },
+  "amq_12872": {
+    "availableInPool": true,
+    "title": {
+      "original": "まる顔のうた",
+      "aliases": [
+        "Maru-gao no Uta"
+      ]
+    }
+  },
+  "amq_59962": {
+    "availableInPool": true,
+    "title": {
+      "original": "ハム太郎とっとこうた 2005",
+      "aliases": [
+        "Hamtarou Tottoko Uta 2005"
+      ]
+    }
+  },
+  "amq_13786": {
+    "availableInPool": true,
+    "title": {
+      "original": "ニャースのうた",
+      "aliases": [
+        "Nyarth no Uta"
+      ]
+    }
+  },
+  "amq_55966": {
+    "availableInPool": true,
+    "title": {
+      "original": "しずくちゃん音頭",
+      "aliases": [
+        "Shizuku-chan Ondo"
+      ]
+    }
+  },
+  "amq_7709": {
+    "availableInPool": true,
+    "title": {
+      "original": "それは小さな光のような",
+      "aliases": [
+        "Sore wa Chiisana Hikari no You na"
+      ]
+    }
+  },
+  "amq_8073": {
+    "availableInPool": true,
+    "title": {
+      "original": "君じゃなきゃダメみたい",
+      "aliases": [
+        "Kimi ja Nakya Dame Mitai"
+      ]
+    }
+  },
+  "amq_10340": {
+    "availableInPool": true,
+    "title": {
+      "original": "前向きロケット団！",
+      "aliases": [
+        "Maemuki Rocket-dan!"
+      ]
+    }
+  },
+  "amq_12406": {
+    "availableInPool": true,
+    "title": {
+      "original": "マジンガーZ",
+      "aliases": [
+        "Mazinger Z"
+      ]
+    }
+  },
+  "amq_12611": {
+    "availableInPool": true,
+    "title": {
+      "original": "ベイビーフィリックスのテーマ",
+      "aliases": [
+        "Baby Felix no Theme"
+      ]
+    }
+  },
+  "amq_20305": {
+    "availableInPool": true,
+    "title": {
+      "original": "ヒャダインのじょーじょーゆーじょー",
+      "aliases": [
+        "Hyadain no Joujou Yuujou"
+      ]
+    }
+  },
+  "amq_49382": {
+    "availableInPool": true,
+    "title": {
+      "original": "燃えてヒーロー（中学生編アレンジ）",
+      "aliases": [
+        "Moete Hero (Chuugakusei-hen Arrange)"
+      ]
+    }
+  },
+  "amq_76531": {
+    "availableInPool": true,
+    "title": {
+      "original": "晴る",
+      "aliases": [
+        "Haru"
+      ]
+    }
+  },
+  "amq_80986": {
+    "availableInPool": true,
+    "title": {
+      "original": "異世界こんちぇると",
+      "aliases": [
+        "Isekai Concerto"
+      ]
+    }
+  },
+  "amq_8297": {
+    "availableInPool": true,
+    "title": {
+      "original": "ガヴリールドロップキック",
+      "aliases": [
+        "Gabriel DropKick"
+      ]
+    }
+  },
+  "amq_8541": {
+    "availableInPool": true
+  },
+  "amq_13414": {
+    "availableInPool": true,
+    "title": {
+      "original": "魔法使いサリー",
+      "aliases": [
+        "Mahoutsukai Sally"
+      ]
+    }
+  },
+  "amq_15509": {
+    "availableInPool": true,
+    "title": {
+      "original": "イヤンなっちゃう節",
+      "aliases": [
+        "Iyan Nacchau Bushi"
+      ]
+    }
+  },
+  "amq_65363": {
+    "availableInPool": true,
+    "title": {
+      "original": "目覚めの唄",
+      "aliases": [
+        "Mezame no Uta"
+      ]
+    }
+  },
+  "amq_12526": {
+    "availableInPool": true,
+    "title": {
+      "original": "アンパンマンたいそう",
+      "aliases": [
+        "Anpanman Taisou"
+      ]
+    }
+  },
+  "amq_20304": {
+    "availableInPool": true,
+    "title": {
+      "original": "ヒャダインのカカカタ☆カタオモイ-C",
+      "aliases": [
+        "Hyadain no Kakakata☆Kataomoi-C"
+      ]
+    }
+  },
+  "amq_25004": {
+    "availableInPool": true
+  },
+  "amq_75655": {
+    "availableInPool": true,
+    "title": {
+      "original": "ふた子のモンチッチのうた",
+      "aliases": [
+        "Futago no Monchhichi"
+      ]
+    }
+  },
+  "amq_77386": {
+    "availableInPool": true,
+    "title": {
+      "original": "雑踏、僕らの街",
+      "aliases": [
+        "Zattou, Bokura no Machi"
+      ]
+    }
+  },
+  "amq_9222": {
+    "availableInPool": true,
+    "title": {
+      "original": "ゴールデンタイムラバー",
+      "aliases": [
+        "Golden Time Lover"
+      ]
+    }
+  },
+  "amq_9048": {
+    "availableInPool": true,
+    "title": {
+      "original": "オレンジミント",
+      "aliases": [
+        "Orange Mint"
+      ]
+    }
+  },
+  "amq_10132": {
+    "availableInPool": true,
+    "title": {
+      "original": "愛をとりもどせ！！",
+      "aliases": [
+        "Ai o Torimodose!!"
+      ]
+    }
+  },
+  "amq_11930": {
+    "availableInPool": true,
+    "title": {
+      "original": "ルパン三世のテーマ",
+      "aliases": [
+        "Lupin III no Theme"
+      ]
+    }
+  },
+  "amq_22713": {
+    "availableInPool": true
+  },
+  "amq_23805": {
+    "availableInPool": true,
+    "title": {
+      "original": "ちいさな冒険者",
+      "aliases": [
+        "Chiisana Boukensha"
+      ]
+    }
+  },
+  "amq_50893": {
+    "availableInPool": true,
+    "title": {
+      "original": "ポノック短編劇場のテーマ",
+      "aliases": [
+        "Ponoc Tanpen Gekijou no Theme"
+      ]
+    }
+  },
+  "amq_63651": {
+    "availableInPool": true
+  },
+  "amq_65794": {
+    "availableInPool": true,
+    "title": {
+      "original": "インパーフェクト",
+      "aliases": [
+        "Imperfect"
+      ]
+    }
+  },
+  "amq_75602": {
+    "availableInPool": true,
+    "title": {
+      "original": "花になって",
+      "aliases": [
+        "Hana ni Natte"
+      ]
+    }
+  },
+  "amq_7730": {
+    "availableInPool": true
+  },
+  "amq_7923": {
+    "availableInPool": true,
+    "title": {
+      "original": "旅の途中",
+      "aliases": [
+        "Tabi no Tochuu"
+      ]
+    }
+  },
+  "amq_8865": {
+    "availableInPool": true
+  },
+  "amq_10736": {
+    "availableInPool": true,
+    "title": {
+      "original": "鉄腕アトム",
+      "aliases": [
+        "Tetsuwan Atom"
+      ]
+    }
+  },
+  "amq_16774": {
+    "availableInPool": true,
+    "title": {
+      "original": "緋色の空",
+      "aliases": [
+        "Hishoku no Sora"
+      ]
+    }
+  },
+  "amq_7929": {
+    "availableInPool": true
+  },
+  "amq_12523": {
+    "availableInPool": true,
+    "title": {
+      "original": "勇気りんりん",
+      "aliases": [
+        "Yuuki Rinrin"
+      ]
+    }
+  },
+  "amq_22701": {
+    "availableInPool": true
+  },
+  "amq_24148": {
+    "availableInPool": true,
+    "title": {
+      "original": "ツッパリくんvs関取マン",
+      "aliases": [
+        "Tsuppari-kun vs Sekitori-man"
+      ]
+    }
+  },
+  "amq_9198": {
+    "availableInPool": true
+  },
+  "amq_10013": {
+    "availableInPool": true
+  },
+  "amq_9225": {
+    "availableInPool": true
+  },
+  "amq_8983": {
+    "availableInPool": true
+  },
+  "amq_40108": {
+    "availableInPool": true
+  },
+  "amq_8300": {
+    "availableInPool": true
+  },
+  "amq_71645": {
+    "availableInPool": true
+  },
+  "amq_50131": {
+    "availableInPool": true
+  },
+  "amq_8316": {
+    "availableInPool": true
+  },
+  "amq_20854": {
+    "availableInPool": true
+  },
+  "amq_48966": {
+    "availableInPool": true
+  },
+  "amq_53025": {
+    "availableInPool": true
+  },
+  "amq_24086": {
+    "availableInPool": true
+  },
+  "amq_8315": {
+    "availableInPool": true
+  },
+  "amq_23600": {
+    "availableInPool": true
+  },
+  "amq_49179": {
+    "availableInPool": true
+  },
+  "amq_20728": {
+    "availableInPool": true
+  },
+  "amq_9839": {
+    "availableInPool": true
+  },
+  "amq_44116": {
+    "availableInPool": true
+  },
+  "amq_18224": {
+    "availableInPool": true
+  },
+  "amq_7698": {
+    "availableInPool": true
+  },
+  "amq_22984": {
+    "availableInPool": true
+  },
+  "amq_8395": {
+    "availableInPool": true
+  },
+  "amq_11741": {
+    "availableInPool": true
+  },
+  "amq_33296": {
+    "availableInPool": true
+  },
+  "amq_24670": {
+    "availableInPool": true
+  },
+  "amq_18969": {
+    "availableInPool": true
+  },
+  "amq_9344": {
+    "availableInPool": true
+  },
+  "amq_63843": {
+    "availableInPool": true
+  },
+  "amq_49094": {
+    "availableInPool": true
+  },
+  "amq_22379": {
+    "availableInPool": true
+  },
+  "amq_17361": {
+    "availableInPool": true
+  },
+  "amq_16868": {
+    "availableInPool": true
+  },
+  "amq_78151": {
+    "availableInPool": true
+  },
+  "amq_40459": {
+    "availableInPool": true
+  },
+  "amq_10234": {
+    "availableInPool": true
+  },
+  "amq_49239": {
+    "availableInPool": true
+  },
+  "amq_69892": {
+    "availableInPool": true
+  },
+  "amq_45525": {
+    "availableInPool": true
+  },
+  "amq_33185": {
+    "availableInPool": true
+  },
+  "amq_23779": {
+    "availableInPool": true
+  },
+  "amq_23632": {
+    "availableInPool": true
+  },
+  "amq_17818": {
+    "availableInPool": true
+  },
+  "amq_8707": {
+    "availableInPool": true
+  },
+  "amq_23281": {
+    "availableInPool": true
+  },
+  "amq_18970": {
+    "availableInPool": true
+  },
+  "amq_58013": {
+    "availableInPool": true
+  },
+  "amq_49459": {
+    "availableInPool": true
+  },
+  "amq_24906": {
+    "availableInPool": true
+  },
+  "amq_24839": {
+    "availableInPool": true
+  },
+  "amq_53026": {
+    "availableInPool": true,
+    "title": {
+      "original": "マッチョアネーム？",
+      "aliases": [
+        "Macho A Name?"
+      ]
+    }
+  },
+  "amq_18973": {
+    "availableInPool": true,
+    "title": {
+      "original": "ホーリーナイト",
+      "aliases": [
+        "Holy Night"
+      ]
+    }
+  },
+  "amq_10245": {
+    "availableInPool": true
+  },
+  "amq_49928": {
+    "availableInPool": true,
+    "title": {
+      "original": "メグルモノ",
+      "aliases": [
+        "Meguru Mono"
+      ]
+    }
+  },
+  "amq_23983": {
+    "availableInPool": true
+  },
+  "amq_38931": {
+    "availableInPool": true
+  },
+  "amq_9200": {
+    "availableInPool": true,
+    "title": {
+      "original": "スカイクラッドの観測者",
+      "aliases": [
+        "Skyclad no Kansokusha"
+      ]
+    }
+  },
+  "amq_8128": {
+    "availableInPool": true,
+    "title": {
+      "original": "境界の彼方",
+      "aliases": [
+        "Kyoukai no Kanata"
+      ]
+    }
+  },
+  "amq_8317": {
+    "availableInPool": true,
+    "title": {
+      "original": "アルミナ",
+      "aliases": [
+        "Alumina"
+      ]
+    }
+  },
+  "amq_23322": {
+    "availableInPool": true
+  },
+  "amq_37635": {
+    "availableInPool": true,
+    "title": {
+      "original": "ファティマ",
+      "aliases": [
+        "Fatima"
+      ]
+    }
+  },
+  "amq_7899": {
+    "availableInPool": true
+  },
+  "amq_19586": {
+    "availableInPool": true,
+    "title": {
+      "original": "冒険でしょでしょ？",
+      "aliases": [
+        "Bouken Desho Desho?"
+      ]
+    }
+  },
+  "amq_8075": {
+    "availableInPool": true,
+    "title": {
+      "original": "シリウス",
+      "aliases": [
+        "Sirius"
+      ]
+    }
+  },
+  "amq_23701": {
+    "availableInPool": true
+  },
+  "amq_73734": {
+    "availableInPool": true,
+    "title": {
+      "original": "メフィスト",
+      "aliases": [
+        "Mephisto"
+      ]
+    }
+  },
+  "amq_9224": {
+    "availableInPool": true,
+    "title": {
+      "original": "レイン",
+      "aliases": [
+        "Rain"
+      ]
+    }
+  },
+  "amq_11755": {
+    "availableInPool": true,
+    "title": {
+      "original": "ウィーゴー!",
+      "aliases": [
+        "We Go!"
+      ]
+    }
+  },
+  "amq_17144": {
+    "availableInPool": true,
+    "title": {
+      "original": "恋のミクル伝説",
+      "aliases": [
+        "Koi no Mikuru Densetsu"
+      ]
+    }
+  },
+  "amq_22985": {
+    "availableInPool": true,
+    "title": {
+      "original": "自力本願レボリューション",
+      "aliases": [
+        "Jiriki Hongan Revolution"
+      ]
+    }
+  },
+  "amq_76545": {
+    "availableInPool": true,
+    "title": {
+      "original": "あーーっす！",
+      "aliases": [
+        "Uuuuus!"
+      ]
+    }
+  },
+  "amq_23982": {
+    "availableInPool": true
+  },
+  "amq_70248": {
+    "title": {
+      "original": "堕天",
+      "aliases": [
+        "Daten"
+      ]
+    }
+  },
+  "amq_23318": {
+    "title": {
+      "original": "モンスター・ハイ",
+      "aliases": [
+        "Monster High"
+      ]
+    }
+  },
+  "amq_58175": {
+    "title": {
+      "original": "乙女のルートはひとつじゃない！",
+      "aliases": [
+        "Otome no Route wa Hitotsu ja Nai!"
+      ]
+    }
+  },
+  "amq_8325": {
+    "title": {
+      "original": "裏切りの夕焼け",
+      "aliases": [
+        "Uragiri no Yuuyake"
+      ]
+    }
+  },
+  "amq_25041": {
+    "title": {
+      "original": "カーストルーム",
+      "aliases": [
+        "Caste Room"
+      ]
+    }
+  },
+  "amq_10155": {
+    "title": {
+      "original": "ムーンライト伝説",
+      "aliases": [
+        "Moonlight Densetsu"
+      ]
+    }
+  },
+  "amq_66926": {
+    "title": {
+      "original": "愛のシュプリーム！",
+      "aliases": [
+        "Ai no Supreme!"
+      ]
+    }
+  },
+  "amq_67814": {
+    "title": {
+      "original": "残響散歌",
+      "aliases": [
+        "Zankyou Sanka"
+      ]
+    }
+  },
+  "amq_77999": {
+    "title": {
+      "original": "ファタール",
+      "aliases": [
+        "Fatal"
+      ]
+    }
+  },
+  "amq_34405": {
+    "title": {
+      "original": "働くお兄さん",
+      "aliases": [
+        "Hataraku Onii-san"
+      ]
+    }
+  },
+  "amq_22283": {
+    "title": {
+      "original": "ぬふっとてーきゅうポトラッチ",
+      "aliases": [
+        "Nufutto Teekyuu Potlatch"
+      ]
+    }
+  },
+  "amq_23142": {
+    "title": {
+      "original": "ジョジョ その血の記憶～end of THE WORLD～",
+      "aliases": [
+        "JoJo Sono Chi no Kioku ~end of THE WORLD~"
+      ]
+    }
+  },
+  "amq_24534": {
+    "title": {
+      "original": "ヒカリアレ",
+      "aliases": [
+        "Hikari Are"
+      ]
+    }
+  },
+  "amq_66368": {
+    "title": {
+      "original": "ぷっちみくパーチナィ！",
+      "aliases": [
+        "Pucchimiku Parchy Ni!"
+      ]
+    }
+  },
+  "amq_23225": {
+    "title": {
+      "original": "無能",
+      "aliases": [
+        "Munou"
+      ]
+    }
+  },
+  "amq_9001": {
+    "title": {
+      "original": "僕らは今のなかで",
+      "aliases": [
+        "Bokura wa Ima no Naka de"
+      ]
+    }
+  },
+  "amq_7845": {
+    "title": {
+      "original": "エクストラ・マジック・アワー",
+      "aliases": [
+        "Extra Magic Hour"
+      ]
+    }
+  },
+  "amq_15840": {
+    "title": {
+      "original": "＊～アスタリスク～",
+      "aliases": [
+        "*~Asterisk~"
+      ]
+    }
+  },
+  "amq_51690": {
+    "title": {
+      "original": "憧憬と屍の道",
+      "aliases": [
+        "Shoukei to Shikabane no Michi"
+      ]
+    }
+  },
+  "amq_57547": {
+    "title": {
+      "original": "きっと青春が聞こえる",
+      "aliases": [
+        "Kitto Seishun ga Kikoeru"
+      ]
+    }
+  },
+  "amq_7691": {
+    "title": {
+      "original": "一番の宝物",
+      "aliases": [
+        "Ichiban no Takaramono"
+      ]
+    }
+  },
+  "amq_18318": {
+    "title": {
+      "original": "しずくの森からこんにちは",
+      "aliases": [
+        "Shizuku no Mori kara Konnichiwa"
+      ]
+    }
+  },
+  "amq_7934": {
+    "title": {
+      "original": "君の知らない物語",
+      "aliases": [
+        "Kimi no Shiranai Monogatari"
+      ]
+    }
+  },
+  "amq_21719": {
+    "title": {
+      "original": "デート・ア・ライブ",
+      "aliases": [
+        "Date A Live"
+      ]
+    }
+  },
+  "amq_7930": {
+    "availableInPool": true
+  },
+  "amq_70660": {
+    "availableInPool": true
+  },
+  "amq_19856": {
+    "availableInPool": true
+  },
+  "amq_8318": {
+    "availableInPool": true
+  },
+  "amq_12521": {
+    "availableInPool": true
+  },
+  "amq_22255": {
+    "availableInPool": true
+  },
+  "amq_23452": {
+    "availableInPool": true
+  },
+  "amq_25056": {
+    "availableInPool": true
+  },
+  "amq_9043": {
+    "availableInPool": true
+  },
+  "amq_58273": {
+    "availableInPool": true
+  },
+  "amq_73508": {
+    "availableInPool": true
+  },
+  "amq_10316": {
+    "availableInPool": true
+  },
+  "amq_15731": {
+    "availableInPool": true
+  },
+  "amq_19857": {
+    "availableInPool": true
+  },
+  "amq_22700": {
+    "availableInPool": true
+  },
+  "amq_24748": {
+    "availableInPool": true
+  },
+  "amq_39785": {
+    "availableInPool": true
+  },
+  "amq_62626": {
+    "availableInPool": true
+  },
+  "amq_67950": {
+    "availableInPool": true
+  },
+  "amq_8579": {
+    "availableInPool": true
+  },
+  "aqours_a1490ca235e7": {
+    "availableInPool": true
+  },
+  "aqours_6c382da56984": {
+    "availableInPool": true
+  }
+}

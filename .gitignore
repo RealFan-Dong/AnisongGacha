@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.sites-runtime/
+.pnpm-store/
+data/raw/
+.DS_Store

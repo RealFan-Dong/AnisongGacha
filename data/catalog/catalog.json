@@ -2395,8 +2395,8 @@
       },
       "rating": {
         "autoRarity": "R",
-        "manualRarity": "LR",
-        "effectiveRarity": "LR",
+        "manualRarity": "UR",
+        "effectiveRarity": "UR",
         "autoBasis": "unrated",
         "recognitionPercent": null,
         "provisional": true,
@@ -2806,8 +2806,8 @@
       },
       "rating": {
         "autoRarity": "R",
-        "manualRarity": "SSR",
-        "effectiveRarity": "SSR",
+        "manualRarity": "LR",
+        "effectiveRarity": "LR",
         "autoBasis": "unrated",
         "recognitionPercent": null,
         "provisional": true,

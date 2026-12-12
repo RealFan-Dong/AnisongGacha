@@ -4,7 +4,9 @@ import{freezeWeights,weightTickets,randomBigInt}from'../src/domain/weights';
 import{drawBatch,newProgress,makePools,validateRules,chooseRarity}from'../src/domain/gacha';
 import{exportSave,parseSave}from'../src/storage/save';
 const source=JSON.parse(readFileSync('data/catalog/catalog.json','utf8')) as Catalog;
-const rules=JSON.parse(readFileSync('data/rules/gacha.json','utf8')) as GachaRules;const w=rules.ownershipWeights!;
+// Historical no-pity 0.25 configuration still round-trips unchanged.
+const current=JSON.parse(readFileSync('data/rules/gacha.json','utf8')) as GachaRules;
+const rules:GachaRules={version:'gacha-owned-weight-v1',rates:current.rates,ownershipWeights:{...current.ownershipWeights!,version:'ownership-fixed-v1',ownedWeight:0.25}};const w=rules.ownershipWeights!;
 function fixture(n=2):Catalog {return {...source,migrations:{},songs:RARITIES.flatMap(r=>Array.from({length:r==='N'?n:1},(_,i)=>{const s=structuredClone(source.songs[0]);s.id=r+'-'+i;s.rating.effectiveRarity=r;s.availableInPool=true;return s;}))};}
 const low=(n:number)=>n===10000?9999:0;
 const restore=(p:ReturnType<typeof newProgress>,c:Catalog)=>parseSave(JSON.stringify(exportSave(p,c)),c).payload;
@@ -27,7 +29,7 @@ test('all owned, all unowned and equal coefficients select uniformly; copies do 
  for(let i=0;i<30;i++)p=drawBatch(p,1,c,{version:'legacy',rates:rules.rates},low).progress;
  assert.deepEqual(drawBatch(p,1,c,rules,low).batch.weightSnapshot,before);
 });
-test('grades remain fixed and no cumulative or ten-pull guarantees survive the upgrade',()=>{
+test('legacy no-pity snapshots preserve their grade distribution without guarantees',()=>{
  const counts=Object.fromEntries(RARITIES.map(r=>[r,0]));for(let i=0;i<10000;i++)counts[chooseRarity(i,rules)]++;assert.deepEqual(counts,{LR:100,UR:250,SSR:600,SR:1200,R:3000,N:4850});
  const c=fixture();let p=newProgress();for(let i=0;i<16;i++)p=drawBatch(p,10,c,rules,low).progress;assert.equal(p.draws.length,160);assert.ok(p.draws.every(d=>d.rarityAtDraw==='N'&&!d.guarantee));
 });

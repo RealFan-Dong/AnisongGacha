@@ -1,5 +1,5 @@
 {
-  "version": "gacha-owned-weight-v1",
+  "version": "gacha-owned-weight-pity-v2",
   "rates": {
     "LR": 1,
     "UR": 2.5,
@@ -9,9 +9,15 @@
     "N": 48.5
   },
   "ownershipWeights": {
-    "version": "ownership-fixed-v1",
+    "version": "ownership-fixed-v2",
     "unownedWeight": 1,
-    "ownedWeight": 0.25,
+    "ownedWeight": 0.15,
     "strategy": "batch-start"
-  }
+  },
+  "pity": {
+    "LR": 150,
+    "UR": 100,
+    "SSR": 50
+  },
+  "tenPullSR": true
 }

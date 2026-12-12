@@ -1,12 +1,12 @@
 | ID | 歌名 | 按配置应生效的稀有度 |
 |---|---|---|
-| amq_8169 | コネクト | LR |
+| amq_8169 | コネクト | UR |
 | amq_17147 | God knows... | UR |
 | amq_75499 | すずめ | UR |
 | amq_8820 | Butter-Fly | SSR |
 | amq_11860 | 祝福 | SSR |
 | amq_66587 | Brave Shine | SR |
-| amq_8919 | 光るなら | SSR |
+| amq_8919 | 光るなら | LR |
 | amq_60036 | DADDY! DADDY! DO! | SR |
 | amq_7932 | 恋愛サーキュレーション | LR |
 | amq_9045 | 白金ディスコ | SSR |

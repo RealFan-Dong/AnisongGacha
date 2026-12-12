@@ -22,7 +22,10 @@
   },
   "amq_8169": {
     "availableInPool": true,
-    "poolAdmission": "manual"
+    "poolAdmission": "manual",
+    "rating": {
+      "manualRarity": "UR"
+    }
   },
   "amq_17147": {
     "availableInPool": true,
@@ -56,7 +59,7 @@
   },
   "amq_8919": {
     "rating": {
-      "manualRarity": "SSR",
+      "manualRarity": "LR",
       "manualReason": null
     },
     "availableInPool": true,

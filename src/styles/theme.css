@@ -14,4 +14,4 @@
 
 .guarantee-label{display:block;text-align:center;color:#8a69b1;font-size:.65rem;margin-top:6px}.history-song .guarantee-label{margin:0}.history-song{flex-wrap:wrap}
 
-.draw-preferences{display:flex;flex-direction:column;align-items:flex-start;gap:12px}.draw-rule-summary{font-size:.7rem;color:var(--muted);max-width:440px}.draw-rule-summary summary{cursor:pointer}.draw-rule-summary p{margin:12px 0 0;font-size:.7rem;line-height:1.9}@media(max-width:700px){.draw-preferences{align-items:center}.draw-rule-summary{text-align:center}}
+.draw-preferences{display:flex;flex-direction:column;align-items:flex-start;gap:12px}@media(max-width:700px){.draw-preferences{align-items:center}}

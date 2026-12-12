@@ -1,3 +1,4 @@
+import { planRarities } from './pity';
 import { freezeWeights,validateWeights } from './weights';
 import { RARITIES } from './types';
 import type { Catalog, GachaRules, Rarity, Progress, Draw, Batch, Song, Counters } from './types';
@@ -56,7 +57,6 @@ export function drawBatch(progress: Progress, size: 1 | 10, catalog: Catalog, ru
   if (size !== 1 && size !== 10) throw new Error('仅支持单抽和十连');
   const pools = makePools(catalog); validateRules(rules, pools);
   const frozenRules=structuredClone(rules);
-  if(rules.pity||rules.tenPullSR)throw new Error('旧保底规则仅用于历史归档，不能用于新抽取');
   const existingRule=progress.ruleSnapshots.find(r=>r.version===rules.version);
   if(existingRule&&JSON.stringify(existingRule)!==JSON.stringify(rules))throw new Error('修改出率或权重后必须更新规则版本');
   if(rules.ownershipWeights){
@@ -70,11 +70,12 @@ export function drawBatch(progress: Progress, size: 1 | 10, catalog: Catalog, ru
   if(frozen){batch.startTotalDraws=progress.draws.length;batch.ownershipWeightVersion=weights!.version;batch.weightSnapshot=frozen.snapshot;}
   const draws: Draw[] = [];
   const snapshots = new Map(progress.songSnapshots.map(s => [s.song.id, s]));
+  const planned=planRarities(progress.draws.length,size,frozenRules,()=>chooseRarity(integer(10000),frozenRules),integer);
   for (let position = 0; position < size; position++) {
-    const rarity=chooseRarity(integer(10000),frozenRules); const pool=pools[rarity];
+    const {rarity,guarantee}=planned[position]; const pool=pools[rarity];
     const pick=frozen?.pick(rarity,integer);const song=pick?.song??pool[integer(pool.length)];
     const id = canonicalId(song.id, catalog.migrations);
-    draws.push({ id: crypto.randomUUID(), batchId: batch.id, sequence: progress.draws.length + position + 1, position, songId: song.id, rarityAtDraw: rarity, isNew: !seen.has(id), ...(pick?{ownedAtBatchStart:pick.ownedAtBatchStart}:{}) });
+    draws.push({ id: crypto.randomUUID(), batchId: batch.id, sequence: progress.draws.length + position + 1, position, songId: song.id, rarityAtDraw: rarity, isNew: !seen.has(id), ...(pick?{ownedAtBatchStart:pick.ownedAtBatchStart}:{}), ...(guarantee?{guarantee}:{}) });
     seen.add(id);
     if (!snapshots.has(song.id)) snapshots.set(song.id, { song, artists: catalog.artists.filter(a => song.artistIds.includes(a.id)), anime: catalog.anime.filter(a => song.usages.some(u => u.animeId === a.id)) });
   }

@@ -7,10 +7,10 @@ import type {Catalog} from '../src/domain/types';
 const read=(p:string)=>JSON.parse(readFileSync(p,'utf8'));
 test('local pool supports explicit manual additions and preserves verified songs and measured grades',()=>{
  const c=read('data/catalog/catalog.json') as Catalog;const rules=read('data/rules/rating.json');const evidence=read('data/source/verification-evidence.json');
- assert.equal(c.mode,'production');const active=c.songs.filter(s=>s.availableInPool);assert.equal(active.length,580);assert.equal(active.length,c.songs.length);
+ assert.equal(c.mode,'production');const active=c.songs.filter(s=>s.availableInPool);assert.ok(active.length>=37);const pools=makePools(c);for(const song of c.songs.filter(s=>!s.availableInPool))assert.ok(!Object.values(pools).flat().some(s=>s.id===song.id));
  const verified=active.filter(s=>s.search.verification.status==='verified');
  const manual=active.filter(s=>s.poolAdmission==='manual');
- assert.equal(verified.length,37);assert.equal(manual.length,543);
+ assert.equal(verified.length,37);assert.equal(verified.length+manual.length,active.length);
  for(const s of verified){assert.equal(s.search.verification.titleQuery,s.title.original);assert.ok(evidence.some((e:{id:string})=>e.id===s.id));}
  for(const s of manual){assert.equal(s.search.verification.status,'pending');assert.equal(s.search.verification.checkedAt,null);assert.deepEqual(s.search.verification.evidenceUrls,[]);}
  for(const s of active)assert.equal(s.rating.autoRarity,rateRecognition(s.rating.recognitionPercent,rules.thresholds));

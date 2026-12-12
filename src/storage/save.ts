@@ -68,7 +68,7 @@ export function parseSave(text: string, catalog: Catalog): SaveFile {
     ensure(isObject(draw) && isText(draw.id) && !drawIds.has(draw.id) && draw.sequence === i + 1 && typeof draw.isNew === 'boolean' && RARITIES.includes(draw.rarityAtDraw) && snapshots.has(draw.songId), '抽取序号、歌曲快照或等级无效');
     const snapshot=progress.ruleSnapshots.find(r=>r.version===progress.drawBatches[order.get(draw.batchId)!]?.rulesVersion);
     if(snapshot?.ownershipWeights){
-      ensure(typeof draw.ownedAtBatchStart==='boolean'&&draw.guarantee===undefined,'权重抽取缺少批次拥有状态或包含保底');
+      ensure(typeof draw.ownedAtBatchStart==='boolean','权重抽取缺少批次拥有状态');
       const b=progress.drawBatches[order.get(draw.batchId)!];
       const count=b.weightSnapshot!.counts[draw.rarityAtDraw][draw.ownedAtBatchStart?'owned':'unowned'];
       let seen=batchOwnership.get(b.id);if(!seen){seen=new Map();batchOwnership.set(b.id,seen);}

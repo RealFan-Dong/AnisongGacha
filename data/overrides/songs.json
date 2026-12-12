@@ -1475,70 +1475,426 @@
       ]
     }
   },
-  "amq_7930": {
-    "availableInPool": true
+  "aqours_9e105fa88994": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_70660": {
-    "availableInPool": true
+  "aqours_1378e2c6ad49": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_19856": {
-    "availableInPool": true
+  "aqours_0e5e2b87a811": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_8318": {
-    "availableInPool": true
+  "aqours_af4daefe0e0d": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_12521": {
-    "availableInPool": true
+  "amq_34003": {
+    "rating": {
+      "manualRarity": "UR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_22255": {
-    "availableInPool": true
+  "aqours_c8b800d6565a": {
+    "rating": {
+      "manualRarity": "R",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_23452": {
-    "availableInPool": true
+  "aqours_6d8e9ff2ae7c": {
+    "rating": {
+      "manualRarity": "R",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_25056": {
-    "availableInPool": true
+  "aqours_db73e0d6cf89": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_9043": {
-    "availableInPool": true
+  "aqours_f0b4e5c246cb": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_58273": {
-    "availableInPool": true
+  "aqours_365bb2825924": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_73508": {
-    "availableInPool": true
+  "aqours_0230e600a46e": {
+    "rating": {
+      "manualRarity": "R",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_10316": {
-    "availableInPool": true
+  "aqours_4c4b922ade69": {
+    "rating": {
+      "manualRarity": "R",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_15731": {
-    "availableInPool": true
+  "aqours_5f239344b9c0": {
+    "rating": {
+      "manualRarity": "R",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_19857": {
-    "availableInPool": true
+  "aqours_ce62e5db37c1": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_22700": {
-    "availableInPool": true
+  "aqours_a67d5b9c0343": {
+    "rating": {
+      "manualRarity": "R",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_24748": {
-    "availableInPool": true
+  "aqours_6bfa23691a06": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_39785": {
-    "availableInPool": true
+  "aqours_fa0bc5baaf55": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_62626": {
-    "availableInPool": true
+  "aqours_ee082b478edd": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_67950": {
-    "availableInPool": true
+  "aqours_2e95458b458e": {
+    "rating": {
+      "manualRarity": "R",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
   },
-  "amq_8579": {
-    "availableInPool": true
+  "aqours_33a5ac63c97c": {
+    "rating": {
+      "manualRarity": "R",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "aqours_e856a0f66ec3": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "aqours_a9adb4e83efc": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "aqours_ff48d677535d": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "aqours_44cc7a08e080": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "aqours_5afceb364e0a": {
+    "rating": {
+      "manualRarity": "R",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "aqours_b83a024ae647": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "aqours_575cc8613c3b": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "aqours_7cd93c27f1ca": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "aqours_60f7088a3b4d": {
+    "rating": {
+      "manualRarity": "R",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "aqours_610e98562123": {
+    "rating": {
+      "manualRarity": "R",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "aqours_0f8ce74e7c3e": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_51986": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_51985": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_51983": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": null
+    },
+    "availableInPool": true,
+    "poolAdmission": "manual"
+  },
+  "amq_51774": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_1095ad6f8f7c": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_1b7c5e7e1537": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_a023fb1b8da6": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_de39e909fc47": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_259796c1e634": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_c83e9c5db1e4": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_331960d17924": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_581631837ff5": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_916c548bdb82": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_1d0f3d442dda": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_b51737162daa": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_192b6a3f8003": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_a98cd695c99e": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_ee78e4780edd": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
   },
   "aqours_a1490ca235e7": {
-    "availableInPool": true
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
   },
   "aqours_6c382da56984": {
-    "availableInPool": true
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_32dd6226d2ae": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_b3edf7ec91b2": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_ff7b93126292": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_88decdc7b3df": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_53cb03ddb5e4": {
+    "rating": {
+      "manualRarity": "SSR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_aa7ccaa34f08": {
+    "rating": {
+      "manualRarity": "UR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_444b32dbabaa": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
+  },
+  "aqours_8f12fe901758": {
+    "rating": {
+      "manualRarity": "SR",
+      "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+    }
   }
 }

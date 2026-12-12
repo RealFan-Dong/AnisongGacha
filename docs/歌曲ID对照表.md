@@ -1,6 +1,6 @@
 # 歌曲 ID 对照表
 
-由 `pnpm catalog:build` 自动生成，包含全部 480 首歌曲，其中 480 首可抽取。
+由 `pnpm catalog:build` 自动生成，包含全部 580 首歌曲，其中 558 首可抽取。
 
 用 ID 在 `data/overrides/songs.json` 中填写覆盖；新增条目在 `data/overrides/additions.json`。本次新增清单见 [本次新增歌曲](本次新增歌曲.md)。
 
@@ -43,19 +43,19 @@
 | amq_14961 | 翼はPleasure Line | 栗林みな実 | SR | 已入池 · 已核验 |
 | amq_9636 | ゆずれない願い | 田村直美 | SR | 已入池 · 已核验 |
 | amq_9645 | YOU GET TO BURNING | 松澤由美 | SR | 已入池 · 已核验 |
-| amq_8169 | コネクト | ClariS | LR | 已入池 · 手动添加，待核对 |
-| amq_17147 | God knows... | 平野綾 | UR | 已入池 · 手动添加，待核对 |
-| amq_75499 | すずめ | RADWIMPS、十明 | UR | 已入池 · 手动添加，待核对 |
-| amq_8820 | Butter-Fly | 和田光司 | SSR | 已入池 · 手动添加，待核对 |
-| amq_11860 | 祝福 | 堀江由衣、倉田雅世、浅川悠、高木礼子、野田順子、雪乃五月、小林由美子 | SSR | 已入池 · 手动添加，待核对 |
-| amq_66587 | Brave Shine | Rieko・Slick | SR | 已入池 · 手动添加，待核对 |
-| amq_8919 | 光るなら | Goose house | SSR | 已入池 · 手动添加，待核对 |
-| amq_60036 | DADDY! DADDY! DO! | 鈴木雅之、鈴木愛理 | SR | 已入池 · 手动添加，待核对 |
-| amq_7932 | 恋愛サーキュレーション | 花澤香菜 | LR | 已入池 · 手动添加，待核对 |
-| amq_9045 | 白金ディスコ | 井口裕香 | SSR | 已入池 · 手动添加，待核对 |
-| amq_19861 | ふわふわ時間 | 放課後ティータイム | SSR | 已入池 · 手动添加，待核对 |
-| amq_8611 | Don't say "lazy" | 桜高軽音部 | SSR | 已入池 · 手动添加，待核对 |
-| amq_17146 | ハレ晴レユカイ | 平野綾、茅原実里、後藤邑子 | UR | 已入池 · 手动添加，待核对 |
+| amq_8169 | コネクト | ClariS | LR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_17147 | God knows... | 平野綾 | UR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_75499 | すずめ | RADWIMPS、十明 | UR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_8820 | Butter-Fly | 和田光司 | SSR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_11860 | 祝福 | 堀江由衣、倉田雅世、浅川悠、高木礼子、野田順子、雪乃五月、小林由美子 | SSR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_66587 | Brave Shine | Rieko・Slick | SR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_8919 | 光るなら | Goose house | SSR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_60036 | DADDY! DADDY! DO! | 鈴木雅之、鈴木愛理 | SR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_7932 | 恋愛サーキュレーション | 花澤香菜 | LR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_9045 | 白金ディスコ | 井口裕香 | SSR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_19861 | ふわふわ時間 | 放課後ティータイム | SSR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_8611 | Don't say "lazy" | 桜高軽音部 | SSR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_17146 | ハレ晴レユカイ | 平野綾、茅原実里、後藤邑子 | UR（暂定） | 已入池 · 手动添加，待核对 |
 | amq_7688 | My Soul,Your Beats! | Lia | LR | 已入池 · 手动添加，待核对 |
 | amq_9198 | Hacking to the Gate | いとうかなこ | LR | 已入池 · 手动添加，待核对 |
 | amq_8370 | The Everlasting Guilty Crown | EGOIST | UR | 已入池 · 手动添加，待核对 |
@@ -386,9 +386,9 @@
 | amq_24148 | ツッパリくんvs関取マン | 渡部優衣、三森すずこ、鳴海杏子、花澤香菜 | UR | 已入池 · 手动添加，待核对 |
 | amq_34284 | YOUTHFUL ~from Studio Yamato~ | 99RadioService | UR | 已入池 · 手动添加，待核对 |
 | amq_35684 | theater D | MYTH & ROID | UR | 已入池 · 手动添加，待核对 |
-| amq_7930 | 帰り道 | 加藤英美里 | UR | 已入池 · 手动添加，待核对 |
+| amq_7930 | 帰り道 | 加藤英美里 | UR | 未入池 · 待检查 |
 | amq_65911 | Avid | SawanoHiroyuki[nZk]:mizuki | UR | 已入池 · 手动添加，待核对 |
-| amq_70660 | 花の塔 | さユり | UR | 已入池 · 手动添加，待核对 |
+| amq_70660 | 花の塔 | さユり | UR | 未入池 · 待检查 |
 | amq_71637 | メイド大回転 | とんとことんスタッフ一同 | UR | 已入池 · 手动添加，待核对 |
 | amq_74125 | ソングオブザデッド | KANA-BOON | UR | 已入池 · 手动添加，待核对 |
 | amq_78740 | Reweave | 鈴木このみ | UR | 已入池 · 手动添加，待核对 |
@@ -396,7 +396,7 @@
 | amq_11742 | Believe | Folder5 | UR | 已入池 · 手动添加，待核对 |
 | amq_16975 | 曇天 | DOES | UR | 已入池 · 手动添加，待核对 |
 | amq_19190 | 立ち上がリーヨ | T-Pistonz | UR | 已入池 · 手动添加，待核对 |
-| amq_19856 | GO! GO! MANIAC | 放課後ティータイム | UR | 已入池 · 手动添加，待核对 |
+| amq_19856 | GO! GO! MANIAC | 放課後ティータイム | UR | 未入池 · 待检查 |
 | amq_22190 | シドニア | angela | UR | 已入池 · 手动添加，待核对 |
 | amq_22279 | 地獄の沙汰も君次第 | 地獄の沙汰オールスターズ | UR | 已入池 · 手动添加，待核对 |
 | amq_24131 | Great Days | 青木カレン、ハセガワダイスケ | UR | 已入池 · 手动添加，待核对 |
@@ -404,12 +404,12 @@
 | amq_55676 | Magical Babyrinth | DA PUMP | UR | 已入池 · 手动添加，待核对 |
 | amq_59379 | Ready to | 諸星すみれ | UR | 已入池 · 手动添加，待核对 |
 | amq_75193 | Anytime Anywhere | milet | UR | 已入池 · 手动添加，待核对 |
-| amq_8318 | 絶望ビリー | マキシマム ザ ホルモン | UR | 已入池 · 手动添加，待核对 |
+| amq_8318 | 絶望ビリー | マキシマム ザ ホルモン | UR | 未入池 · 待检查 |
 | amq_21430 | 神様はじめました | ハナエ | UR | 已入池 · 手动添加，待核对 |
 | amq_56273 | 三原色 | PELICAN FANCLUB | UR | 已入池 · 手动添加，待核对 |
 | amq_11090 | さんぽ | 井上あずみ、杉並児童合唱団 | UR | 已入池 · 手动添加，待核对 |
 | amq_11092 | となりのトトロ | 井上あずみ | UR | 已入池 · 手动添加，待核对 |
-| amq_12521 | アンパンマンのマーチ | ドリーミング | UR | 已入池 · 手动添加，待核对 |
+| amq_12521 | アンパンマンのマーチ | ドリーミング | UR | 未入池 · 待检查 |
 | amq_14680 | 鳥の詩 | Lia | UR | 已入池 · 手动添加，待核对 |
 | amq_18232 | 崖の上のポニョ | 藤岡藤巻、大橋のぞみ | UR | 已入池 · 手动添加，待核对 |
 | amq_18464 | 未来は僕等の手の中 | カイジwithレッどぼんチリーず | UR | 已入池 · 手动添加，待核对 |
@@ -417,11 +417,11 @@
 | amq_20933 | Trip -innocent of D- | Larval Stage Planning | UR | 已入池 · 手动添加，待核对 |
 | amq_20944 | RIMFIRE | GRANRODEO | UR | 已入池 · 手动添加，待核对 |
 | amq_21799 | 変幻自在のマジカルスター | GRANRODEO | UR | 已入池 · 手动添加，待核对 |
-| amq_22255 | The♡World's♡End | 堀江由衣 | UR | 已入池 · 手动添加，待核对 |
-| amq_23452 | GATE～それは暁のように～ | 岸田教団＆THE明星ロケッツ | UR | 已入池 · 手动添加，待核对 |
+| amq_22255 | The♡World's♡End | 堀江由衣 | UR | 未入池 · 待检查 |
+| amq_23452 | GATE～それは暁のように～ | 岸田教団＆THE明星ロケッツ | UR | 未入池 · 待检查 |
 | amq_23487 | B地区戦隊SOX | SOX | UR | 已入池 · 手动添加，待核对 |
 | amq_24285 | 風ノ唄 | FLOW | UR | 已入池 · 手动添加，待核对 |
-| amq_25056 | みちしるべ | 茅原実里 | UR | 已入池 · 手动添加，待核对 |
+| amq_25056 | みちしるべ | 茅原実里 | UR | 未入池 · 待检查 |
 | amq_35683 | STRAIGHT BET | MYTH & ROID | UR | 已入池 · 手动添加，待核对 |
 | amq_55706 | TIT FOR TAT | MYTH & ROID | UR | 已入池 · 手动添加，待核对 |
 | amq_64449 | VIVID VICE | Who-ya Extended | UR | 已入池 · 手动添加，待核对 |
@@ -429,7 +429,7 @@
 | amq_75581 | クラクラ | Ado | UR | 已入池 · 手动添加，待核对 |
 | amq_7654 | Out of Control | Nothing's Carved In Stone | UR | 已入池 · 手动添加，待核对 |
 | amq_8321 | CORE PRIDE | UVERworld | UR | 已入池 · 手动添加，待核对 |
-| amq_9043 | perfect slumbers | 堀江由衣 | UR | 已入池 · 手动添加，待核对 |
+| amq_9043 | perfect slumbers | 堀江由衣 | UR | 未入池 · 待检查 |
 | amq_9661 | 翔べ！ガンダム | 池田鴻 | UR | 已入池 · 手动添加，待核对 |
 | amq_10519 | 宇宙戦艦ヤマト | ささきいさお | UR | 已入池 · 手动添加，待核对 |
 | amq_10026 | サクラサク | 林原めぐみ | UR | 已入池 · 手动添加，待核对 |
@@ -441,11 +441,11 @@
 | amq_24510 | DREAM×SCRAMBLE! | AiRI | UR | 已入池 · 手动添加，待核对 |
 | amq_25069 | Here | JUNNA | UR | 已入池 · 手动添加，待核对 |
 | amq_48535 | スパッと！スパイ＆スパイス | ツキカゲ | UR | 已入池 · 手动添加，待核对 |
-| amq_58273 | 異世界ショータイム | 日野聡、福島潤、小林裕介、悠木碧 | UR | 已入池 · 手动添加，待核对 |
+| amq_58273 | 異世界ショータイム | 日野聡、福島潤、小林裕介、悠木碧 | UR | 未入池 · 待检查 |
 | amq_64381 | Storyteller | TRUE | UR | 已入池 · 手动添加，待核对 |
 | amq_67708 | BOY | King Gnu | UR | 已入池 · 手动添加，待核对 |
 | amq_71536 | CHAINSAW BLOOD | Vaundy | UR | 已入池 · 手动添加，待核对 |
-| amq_73508 | Love is Show | 鈴木雅之、高城れに | UR | 已入池 · 手动添加，待核对 |
+| amq_73508 | Love is Show | 鈴木雅之、高城れに | UR | 未入池 · 待检查 |
 | amq_77593 | Growing Up | Machico | UR | 已入池 · 手动添加，待核对 |
 | amq_7824 | ニッポン笑顔百景 | 桃黒亭一門 | UR | 已入池 · 手动添加，待核对 |
 | amq_7858 | gravityWall | SawanoHiroyuki[nZk]:Tielle & Gemie | UR | 已入池 · 手动添加，待核对 |
@@ -453,27 +453,27 @@
 | amq_8892 | ノーボーイ・ノークライ | STANCE PUNKS | UR | 已入池 · 手动添加，待核对 |
 | amq_8948 | X.U. | SawanoHiroyuki[nZk]:Gemie | UR | 已入池 · 手动添加，待核对 |
 | amq_58339 | スターマーカー | KANA-BOON | UR | 已入池 · 手动添加，待核对 |
-| amq_10316 | ライバル！ | 松本梨香 | UR | 已入池 · 手动添加，待核对 |
-| amq_15731 | スクランブル | 堀江由衣、UNSCANDAL | UR | 已入池 · 手动添加，待核对 |
+| amq_10316 | ライバル！ | 松本梨香 | UR | 未入池 · 待检查 |
+| amq_15731 | スクランブル | 堀江由衣、UNSCANDAL | UR | 未入池 · 待检查 |
 | amq_15851 | chAngE | miwa | UR | 已入池 · 手动添加，待核对 |
 | amq_16582 | disillusion | タイナカサチ | UR | 已入池 · 手动添加，待核对 |
-| amq_19857 | Utauyo!!MIRACLE | 放課後ティータイム | UR | 已入池 · 手动添加，待核对 |
+| amq_19857 | Utauyo!!MIRACLE | 放課後ティータイム | UR | 未入池 · 待检查 |
 | amq_20860 | 表裏一体 | ゆず | UR | 已入池 · 手动添加，待核对 |
 | amq_22540 | MASAYUME CHASING | BoA | UR | 已入池 · 手动添加，待核对 |
-| amq_22700 | Skyreach | 雨宮天 | UR | 已入池 · 手动添加，待核对 |
+| amq_22700 | Skyreach | 雨宮天 | UR | 未入池 · 待检查 |
 | amq_23686 | ボタン | PENGUIN RESEARCH | UR | 已入池 · 手动添加，待核对 |
-| amq_24748 | おうちに帰りたい | 茅野愛衣、高橋李依、雨宮天 | UR | 已入池 · 手动添加，待核对 |
-| amq_39785 | 旅の左手、最果ての右手 | 富田美憂、伊瀬茉莉也 | UR | 已入池 · 手动添加，待核对 |
+| amq_24748 | おうちに帰りたい | 茅野愛衣、高橋李依、雨宮天 | UR | 未入池 · 待检查 |
+| amq_39785 | 旅の左手、最果ての右手 | 富田美憂、伊瀬茉莉也 | UR | 未入池 · 待检查 |
 | amq_50808 | 裏切り者のレクイエム | ハセガワダイスケ | UR | 已入池 · 手动添加，待核对 |
-| amq_62626 | 快眠！安眠！スヤリスト生活 | 水瀬いのり | UR | 已入池 · 手动添加，待核对 |
+| amq_62626 | 快眠！安眠！スヤリスト生活 | 水瀬いのり | UR | 未入池 · 待检查 |
 | amq_65450 | ないない | ReoNa | UR | 已入池 · 手动添加，待核对 |
 | amq_66851 | アンダンテに恋をして！ | angela | UR | 已入池 · 手动添加，待核对 |
-| amq_67950 | 見えないからね!? | 雨宮天 | UR | 已入池 · 手动添加，待核对 |
+| amq_67950 | 見えないからね!? | 雨宮天 | UR | 未入池 · 待检查 |
 | amq_70217 | シャル・ウィ・ダンス？ | ReoNa | UR | 已入池 · 手动添加，待核对 |
 | amq_71381 | This Fffire | Franz Ferdinand | UR | 已入池 · 手动添加，待核对 |
 | amq_73512 | W●RK | millennium parade、椎名林檎 | UR | 已入池 · 手动添加，待核对 |
 | amq_8301 | courage | 戸松遥 | UR | 已入池 · 手动添加，待核对 |
-| amq_8579 | オラシオン | 茅野愛衣 | UR | 已入池 · 手动添加，待核对 |
+| amq_8579 | オラシオン | 茅野愛衣 | UR | 未入池 · 待检查 |
 | amq_8994 | どんなときもずっと | μ's | UR | 已入池 · 手动添加，待核对 |
 | amq_9221 | ホログラム | NICO Touches the Walls | UR | 已入池 · 手动添加，待核对 |
 | amq_16746 | The Sore Feet Song | Ally Kerr | UR | 已入池 · 手动添加，待核对 |
@@ -486,3 +486,103 @@
 | amq_33632 | 鏡面の波 | YURiKA | UR | 已入池 · 手动添加，待核对 |
 | amq_55496 | ポラリス | BLUE ENCOUNT | UR | 已入池 · 手动添加，待核对 |
 | amq_64419 | 優しい彗星 | YOASOBI | UR | 已入池 · 手动添加，待核对 |
+| amq_34003 | 君のこころは輝いてるかい？ | Aqours | UR | 已入池 · 手动添加，待核对 |
+| aqours_9e105fa88994 | Step! ZERO to ONE | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_1378e2c6ad49 | Aqours☆HEROES | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_51774 | 恋になりたいAQUARIUM | Aqours | SSR | 已入池 · 手动添加，待核对 |
+| aqours_0e5e2b87a811 | 待ってて愛のうた | Aqours | SSR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_af4daefe0e0d | 届かない星だとしても | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_51773 | HAPPY PARTY TRAIN | Aqours | SSR | 已入池 · 手动添加，待核对 |
+| aqours_c8b800d6565a | SKY JOURNEY | Aqours | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_6d8e9ff2ae7c | 少女以上の恋がしたい | Aqours | R（暂定） | 已入池 · 手动添加，待核对 |
+| amq_24200 | 青空Jumping Heart | Aqours | UR | 已入池 · 手动添加，待核对 |
+| amq_24203 | 決めたよHand in Hand | 高海千歌（CV.伊波杏樹）、桜内梨子（CV.逢田梨香子）、渡辺 曜（CV.斉藤朱夏） | SSR | 已入池 · 手动添加，待核对 |
+| amq_24202 | ダイスキだったらダイジョウブ！ | 高海千歌（CV.伊波杏樹）、桜内梨子（CV.逢田梨香子）、渡辺 曜（CV.斉藤朱夏） | SSR | 已入池 · 手动添加，待核对 |
+| amq_24209 | 夢で夜空を照らしたい | 高海千歌（CV.伊波杏樹）、桜内梨子（CV.逢田梨香子）、渡辺 曜（CV.斉藤朱夏）、津島善子（CV.小林愛香）、国木田花丸（CV.高槻かなこ）、黒澤ルビィ（CV.降幡愛） | SSR | 已入池 · 手动添加，待核对 |
+| amq_24204 | 未熟DREAMER | Aqours | SSR | 已入池 · 手动添加，待核对 |
+| amq_24206 | 想いよひとつになれ | 高海千歌（CV.伊波杏樹）、松浦果南（CV.諏訪ななか）、黒澤ダイヤ（CV.小宮有紗）、渡辺 曜（CV.斉藤朱夏）、津島善子（CV.小林愛香）、国木田花丸（CV.高槻かなこ）、小原鞠莉（CV.鈴木愛奈）、黒澤ルビィ（CV.降幡愛） | SSR | 已入池 · 手动添加，待核对 |
+| amq_24205 | MIRAI TICKET | Aqours | SSR | 已入池 · 手动添加，待核对 |
+| amq_24201 | ユメ語るよりユメ歌おう | Aqours | UR | 已入池 · 手动添加，待核对 |
+| aqours_db73e0d6cf89 | Pops heartで踊るんだもん！ | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_f0b4e5c246cb | Waku-Waku-Week! | 津島善子（CV.小林愛香）、国木田花丸（CV.高槻かなこ）、黒澤ルビィ（CV.降幡愛） | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_365bb2825924 | Daydream Warrior | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_0230e600a46e | G線上のシンデレラ | 松浦果南（CV.諏訪ななか）、黒澤ダイヤ（CV.小宮有紗）、小原鞠莉（CV.鈴木愛奈） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_4c4b922ade69 | スリリング・ワンウェイ | Aqours | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_5f239344b9c0 | 太陽を追いかけろ！ | Aqours | R（暂定） | 已入池 · 手动添加，待核对 |
+| amq_7651 | 未来の僕らは知ってるよ | Aqours | SSR | 已入池 · 手动添加，待核对 |
+| amq_34009 | MY舞☆TONIGHT | Aqours | SSR | 已入池 · 手动添加，待核对 |
+| amq_34008 | MIRACLE WAVE | Aqours | SSR | 已入池 · 手动添加，待核对 |
+| amq_34010 | 空も心も晴れるから | Aqours | SR | 已入池 · 手动添加，待核对 |
+| amq_36504 | WATER BLUE NEW WORLD | Aqours | SSR | 已入池 · 手动添加，待核对 |
+| amq_36505 | WONDERFUL STORIES | Aqours | SSR | 已入池 · 手动添加，待核对 |
+| amq_34002 | 勇気はどこに？君の胸に！ | Aqours | UR | 已入池 · 手动添加，待核对 |
+| amq_51987 | キセキヒカル | Aqours | SR | 已入池 · 手动添加，待核对 |
+| aqours_ce62e5db37c1 | Landing action Yeah!! | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_a67d5b9c0343 | ハミングフレンド | Aqours | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_6bfa23691a06 | サンシャインぴっかぴか音頭 | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_fa0bc5baaf55 | 君の瞳を巡る冒険 | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_ee082b478edd | “MY LIST” to you! | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_2e95458b458e | 夏への扉 Never end ver. | 桜内梨子（CV.逢田梨香子）、国木田花丸（CV.高槻かなこ）、小原鞠莉（CV.鈴木愛奈） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_33a5ac63c97c | 真夏は誰のモノ？ | 黒澤ダイヤ（CV.小宮有紗）、黒澤ルビィ（CV.降幡愛） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_e856a0f66ec3 | 地元愛♡満タン☆サマーライフ | 渡辺 曜（CV.斉藤朱夏）、津島善子（CV.小林愛香） | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_a9adb4e83efc | 夏の終わりの雨音が | 高海千歌（CV.伊波杏樹）、松浦果南（CV.諏訪ななか） | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_ff48d677535d | ジングルベルがとまらない | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_44cc7a08e080 | 聖なる日の祈り | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_5afceb364e0a | Future flight | Aqours | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_b83a024ae647 | ホップ・ステップ・ワーイ！ | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_575cc8613c3b | Thank you, FRIENDS!! | Aqours | SSR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_7cd93c27f1ca | No.10 | Aqours | SSR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_60f7088a3b4d | ハジマリロード | 津島善子（CV.小林愛香）、国木田花丸（CV.高槻かなこ）、黒澤ルビィ（CV.降幡愛） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_610e98562123 | Marine Border Parasol | 高海千歌（CV.伊波杏樹）、桜内梨子（CV.逢田梨香子）、渡辺 曜（CV.斉藤朱夏） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_0f8ce74e7c3e | 予測不可能Driving! | 松浦果南（CV.諏訪ななか）、黒澤ダイヤ（CV.小宮有紗）、小原鞠莉（CV.鈴木愛奈） | SR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_51982 | 僕らの走ってきた道は… | Aqours | SR | 已入池 · 手动添加，待核对 |
+| amq_51988 | 逃走迷走メビウスループ | 松浦果南（CV.諏訪ななか）、黒澤ダイヤ（CV.小宮有紗）、小原鞠莉（CV.鈴木愛奈） | SR | 已入池 · 手动添加，待核对 |
+| amq_51986 | Hop? Stop? Nonstop! | Aqours | SSR | 已入池 · 手动添加，待核对 |
+| amq_51985 | Brightest Melody | Aqours | SSR | 已入池 · 手动添加，待核对 |
+| amq_51983 | Next SPARKLING!! | Aqours | SSR | 已入池 · 手动添加，待核对 |
+| aqours_477c4e7ac061 | i-n-g, I TRY!! | Aqours | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_1095ad6f8f7c | Jump up HIGH!! | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_1b7c5e7e1537 | 冒険Type A, B, C!! | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_64839 | 未体験HORIZON | Aqours | SR | 已入池 · 手动添加，待核对 |
+| aqours_a023fb1b8da6 | Deep Resonance | Aqours | SSR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_de39e909fc47 | Dance with Minotaurus | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_259796c1e634 | KOKORO Magic "A to Z" | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_c83e9c5db1e4 | Wake up, Challenger!! | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_a0feb2be2173 | Fantastic Departure! | Aqours | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_331960d17924 | Aqours Pirates Desire | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_581631837ff5 | JIMO-AI Dash! | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_6398b5a6fad3 | キモチもユメも一緒だね！ | 国木田花丸（CV.高槻かなこ）、黒澤ルビィ（CV.降幡愛） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_664679f60d4b | 涙が雪になる前に | 松浦果南（CV.諏訪ななか）、小原鞠莉（CV.鈴木愛奈） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_3e78587a549a | Misty Frosty Love | 桜内梨子（CV.逢田梨香子）、渡辺 曜（CV.斉藤朱夏） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_0b7ac616369a | Party! Party! PaPaPaParty! | 高海千歌（CV.伊波杏樹）、黒澤ダイヤ（CV.小宮有紗）、津島善子（CV.小林愛香） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_916c548bdb82 | 涙× | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_92e28aacee02 | smile smile ship Start! | Aqours | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_1d0f3d442dda | 心の羽よ君へ飛んでけ！ | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_b51737162daa | DREAMY COLOR | Aqours | SSR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_67726 | KU-RU-KU-RU Cruller! | Aqours | SR | 已入池 · 手动添加，待核对 |
+| aqours_108d13a4d53a | SUKI for you, DREAM for you! | Aqours | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_314112e1167a | not ALONE not HITORI | Aqours | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_192b6a3f8003 | GEMSTONE "DE‐A‐I" | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_a98cd695c99e | なんどだって約束！ | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_ee78e4780edd | ユメ+ミライ＝無限大 | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_a1490ca235e7 | BANZAI! digital trippers | Aqours、初音ミク | SR（暂定） | 未入池 · 待检查 |
+| aqours_6c382da56984 | KA-GA-YA-KI-RA-RI-RA | Aqours、初音ミク | SR（暂定） | 未入池 · 待检查 |
+| aqours_32dd6226d2ae | SORA, FUJI, SUNSHINE! | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_74513 | 幻日ミステリウム | Aqours | SSR | 已入池 · 手动添加，待核对 |
+| aqours_b3edf7ec91b2 | GAME ON！ | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| amq_74512 | キミノタメボクノタメ | Aqours | SR | 已入池 · 手动添加，待核对 |
+| aqours_fc41478c4e92 | SILENT PAIN | Aqours | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_ff7b93126292 | Deep Blue | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_88decdc7b3df | SAKURA-saku KOKORO-saku | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_53cb03ddb5e4 | 僕らの海でまた会おう | Aqours | SSR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_aa7ccaa34f08 | 永久hours | Aqours | UR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_444b32dbabaa | 僕らの旅は終わらない | Aqours | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_8f12fe901758 | One More Sunshine Story | 高海千歌（CV.伊波杏樹） | SR（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_fca8752aad55 | Pianoforte Monologue | 桜内梨子（CV.逢田梨香子） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_fea7acf81649 | さかなかなんだか？ | 松浦果南（CV.諏訪ななか） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_8ac1fbfbf261 | WHITE FIRST LOVE | 黒澤ダイヤ（CV.小宮有紗） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_63b39fcf9846 | Beginner's Sailing | 渡辺 曜（CV.斉藤朱夏） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_3567225dc3ca | in this unstable world | 津島善子（CV.小林愛香） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_5a53f7b81f4b | おやすみなさん！ | 国木田花丸（CV.高槻かなこ） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_bc9737320263 | New winding road | 小原鞠莉（CV.鈴木愛奈） | R（暂定） | 已入池 · 手动添加，待核对 |
+| aqours_c266c9306269 | RED GEM WINK | 黒澤ルビィ（CV.降幡愛） | R（暂定） | 已入池 · 手动添加，待核对 |

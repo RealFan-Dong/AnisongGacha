@@ -41,17 +41,17 @@ if (!process.argv.includes('--preview')) {
   writeFileSync('data/catalog/id-migrations.json',JSON.stringify(output.catalog.migrations,null,2)+'\n');
   const cell=(value:string)=>value.replace(/\|/g,'\\|').replace(/[\r\n]/g,' ');
   const artistNames=new Map(output.catalog.artists.map(a=>[a.id,a.name]));
-  const rows=output.catalog.songs.map(s=>`| ${s.id} | ${cell(s.title.original)} | ${cell(s.artistIds.map(id=>artistNames.get(id)??id).join('、'))} | ${s.rating.effectiveRarity} | ${s.availableInPool?(s.search.verification.status==='verified'?'已入池 · 已核验':'已入池 · 手动添加，待核对'):'未入池 · 待检查'} |`);
+  const rows=output.catalog.songs.map(s=>`| ${s.id} | ${cell(s.title.original)} | ${cell(s.artistIds.map(id=>artistNames.get(id)??id).join('、'))} | ${s.rating.effectiveRarity}${s.rating.provisional?'（暂定）':''} | ${s.availableInPool?(s.search.verification.status==='verified'?'已入池 · 已核验':'已入池 · 手动添加，待核对'):'未入池 · 待检查'} |`);
   mkdirSync('docs',{recursive:true});
   writeFileSync('docs/歌曲ID对照表.json',JSON.stringify(Object.fromEntries(output.catalog.songs.map(s=>[s.id,s.title.original])),null,2)+'\n');
-  writeFileSync('docs/歌曲ID与稀有度对照表.json',JSON.stringify(output.catalog.songs.map(s=>({id:s.id,title:s.title.original,rarity:s.rating.effectiveRarity})),null,2)+'\n');
+  writeFileSync('docs/歌曲ID与稀有度对照表.json',JSON.stringify(output.catalog.songs.map(s=>({id:s.id,title:s.title.original,rarity:s.rating.effectiveRarity,provisional:s.rating.provisional,recognitionPercent:s.rating.recognitionPercent})),null,2)+'\n');
   const rarities=['LR','UR','SSR','SR','R','N'] as const;
   const counts=rarities.map(r=>`| ${r} | ${output.catalog.songs.filter(s=>s.rating.effectiveRarity===r).length} |`);
   const groups=rarities.map(r=>{
     const songs=output.catalog.songs.filter(s=>s.rating.effectiveRarity===r);
-    return `## ${r}（${songs.length} 首）\n\n| 歌曲 ID | 歌名 | 歌手 |\n|---|---|---|\n`+songs.map(s=>`| ${s.id} | ${cell(s.title.original)} | ${cell(s.artistIds.map(id=>artistNames.get(id)??id).join('、'))} |`).join('\n');
+    return `## ${r}（${songs.length} 首）\n\n| 歌曲 ID | 歌名 | 歌手 | 评级状态 |\n|---|---|---|---|\n`+songs.map(s=>`| ${s.id} | ${cell(s.title.original)} | ${cell(s.artistIds.map(id=>artistNames.get(id)??id).join('、'))} | ${s.rating.manualRarity?'手工':s.rating.provisional?'暂定':'指标评级'} |`).join('\n');
   });
-  writeFileSync('docs/歌曲稀有度统计.md',`# 当前曲库稀有度与歌曲清单\n\n由曲库构建自动生成，共 ${output.catalog.songs.length} 首。每首沿用当前生效评级；[ID、歌名与稀有度 JSON](歌曲ID与稀有度对照表.json)。\n\n| 稀有度 | 歌曲数 |\n|---|---|\n${counts.join('\n')}\n\n${groups.join('\n\n')}\n`);
+  writeFileSync('docs/歌曲稀有度统计.md',`# 当前曲库稀有度与歌曲清单\n\n由曲库构建自动生成，共 ${output.catalog.songs.length} 首，其中 ${output.catalog.songs.filter(s=>s.rating.provisional).length} 首标为暂定评级。每首沿用当前生效评级；[ID、歌名与稀有度 JSON](歌曲ID与稀有度对照表.json)。\n\n| 稀有度 | 歌曲数 |\n|---|---|\n${counts.join('\n')}\n\n${groups.join('\n\n')}\n`);
   writeFileSync('docs/歌曲ID对照表.md',`# 歌曲 ID 对照表\n\n由 \`pnpm catalog:build\` 自动生成，包含全部 ${rows.length} 首歌曲，其中 ${output.catalog.songs.filter(s=>s.availableInPool).length} 首可抽取。\n\n用 ID 在 \`data/overrides/songs.json\` 中填写覆盖；新增条目在 \`data/overrides/additions.json\`。本次新增清单见 [本次新增歌曲](本次新增歌曲.md)。\n\n| 歌曲 ID | 歌名 | 艺人 | 等级 | 状态 |\n|---|---|---|---|---|\n${rows.join('\n')}\n`);
 }
 console.log(`${process.argv.includes('--preview')?'变更预览':'曲库构建'}：${output.catalog.songs.length} 首${source.mode==='preview'?'预览':'正式'}歌曲，${diff.length} 项变更，${output.conflicts.length} 项合并冲突；通过入池标记 ${output.catalog.songs.filter(s=>s.availableInPool).length} 首。`);

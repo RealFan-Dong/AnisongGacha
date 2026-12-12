@@ -5108,5 +5108,705 @@
     "rarity": "R",
     "provisional": false,
     "recognitionPercent": 24
+  },
+  {
+    "id": "amq_77186",
+    "title": "ライラック",
+    "rarity": "LR",
+    "provisional": false,
+    "recognitionPercent": 40
+  },
+  {
+    "id": "amq_11703",
+    "title": "シングルベッド",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 20.5
+  },
+  {
+    "id": "amq_22413",
+    "title": "ひまわりの約束",
+    "rarity": "LR",
+    "provisional": false,
+    "recognitionPercent": 38
+  },
+  {
+    "id": "amq_11411",
+    "title": "世界が終るまでは…",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 36.5
+  },
+  {
+    "id": "amq_78690",
+    "title": "怪獣",
+    "rarity": "LR",
+    "provisional": false,
+    "recognitionPercent": 60
+  },
+  {
+    "id": "amq_11302",
+    "title": "タッチ",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 44
+  },
+  {
+    "id": "amq_79486",
+    "title": "クスシキ",
+    "rarity": "LR",
+    "provisional": false,
+    "recognitionPercent": 53
+  },
+  {
+    "id": "amq_62051",
+    "title": "炎",
+    "rarity": "LR",
+    "provisional": false,
+    "recognitionPercent": 57
+  },
+  {
+    "id": "amq_73166",
+    "title": "私は最強",
+    "rarity": "LR",
+    "provisional": false,
+    "recognitionPercent": 62
+  },
+  {
+    "id": "amq_57838",
+    "title": "RPG",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 28.5
+  },
+  {
+    "id": "amq_15744",
+    "title": "心絵",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 37.5
+  },
+  {
+    "id": "amq_12599",
+    "title": "おジャ魔女カーニバル!!",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 54.5
+  },
+  {
+    "id": "amq_9759",
+    "title": "そばかす",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 46
+  },
+  {
+    "id": "amq_73669",
+    "title": "美しい鰭",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 35
+  },
+  {
+    "id": "amq_79605",
+    "title": "Plazma",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 54
+  },
+  {
+    "id": "amq_15957",
+    "title": "月光花",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 29
+  },
+  {
+    "id": "amq_10671",
+    "title": "Get Wild",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 40.5
+  },
+  {
+    "id": "amq_61297",
+    "title": "花に亡霊",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 44
+  },
+  {
+    "id": "amq_78198",
+    "title": "カーテンコール",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 51
+  },
+  {
+    "id": "amq_77810",
+    "title": "夢幻",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 44
+  },
+  {
+    "id": "amq_11873",
+    "title": "風になる",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 36
+  },
+  {
+    "id": "amq_11244",
+    "title": "ルージュの伝言",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 59.5
+  },
+  {
+    "id": "amq_77041",
+    "title": "相思相愛",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 31
+  },
+  {
+    "id": "amq_75109",
+    "title": "最高到達点",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 43
+  },
+  {
+    "id": "amq_20693",
+    "title": "サムライハート(Some Like It Hot!!)",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 42
+  },
+  {
+    "id": "amq_9534",
+    "title": "創聖のアクエリオン",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 58
+  },
+  {
+    "id": "amq_68894",
+    "title": "裸の勇者",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 59
+  },
+  {
+    "id": "amq_23745",
+    "title": "限界突破×サバイバー",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 53
+  },
+  {
+    "id": "amq_73167",
+    "title": "逆光",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 58
+  },
+  {
+    "id": "amq_10913",
+    "title": "キミがいれば",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 61
+  },
+  {
+    "id": "amq_11294",
+    "title": "ひとりじゃない",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 35
+  },
+  {
+    "id": "amq_76544",
+    "title": "タイムパラドックス",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 30
+  },
+  {
+    "id": "amq_13985",
+    "title": "葛飾ラプソディー",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 22
+  },
+  {
+    "id": "amq_78670",
+    "title": "Same Blue",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 56
+  },
+  {
+    "id": "amq_11247",
+    "title": "やさしさに包まれたなら",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 40
+  },
+  {
+    "id": "amq_68940",
+    "title": "悪魔の子",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 54
+  },
+  {
+    "id": "amq_24075",
+    "title": "ライオン",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 54
+  },
+  {
+    "id": "amq_9767",
+    "title": "1/3の純情な感情",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 22
+  },
+  {
+    "id": "amq_72890",
+    "title": "絆ノ奇跡",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 59
+  },
+  {
+    "id": "amq_14975",
+    "title": "ココロオドル",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 32
+  },
+  {
+    "id": "amq_22582",
+    "title": "世界は恋に落ちている",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 54
+  },
+  {
+    "id": "amq_9965",
+    "title": "Driver's High",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 55
+  },
+  {
+    "id": "amq_10986",
+    "title": "君をのせて",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 45
+  },
+  {
+    "id": "amq_10842",
+    "title": "Don't Wanna Lie",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 42.5
+  },
+  {
+    "id": "amq_20328",
+    "title": "GOOD LUCK MY WAY",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_11754",
+    "title": "Fight Together",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 48
+  },
+  {
+    "id": "amq_20416",
+    "title": "サブリナ",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_19942",
+    "title": "猛烈宇宙交響曲・第七楽章「無限の愛」",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 34.5
+  },
+  {
+    "id": "amq_20348",
+    "title": "BRIGHT STREAM",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_21089",
+    "title": "ユリーカ",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 29
+  },
+  {
+    "id": "amq_21035",
+    "title": "ハルウタ",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 24
+  },
+  {
+    "id": "amq_20968",
+    "title": "Synchrogazer",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 56
+  },
+  {
+    "id": "amq_21776",
+    "title": "Preserved Roses",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 58
+  },
+  {
+    "id": "amq_20858",
+    "title": "REASON",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 56
+  },
+  {
+    "id": "amq_18428",
+    "title": "桜流し",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 28
+  },
+  {
+    "id": "amq_20421",
+    "title": "赤い靴",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 14
+  },
+  {
+    "id": "amq_21450",
+    "title": "未来のミュージアム",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 26
+  },
+  {
+    "id": "amq_22284",
+    "title": "革命デュアリズム",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 58
+  },
+  {
+    "id": "amq_8404",
+    "title": "Angelic Angel",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 35
+  },
+  {
+    "id": "amq_23457",
+    "title": "僕の言葉ではない これは僕達の言葉",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 33
+  },
+  {
+    "id": "amq_24401",
+    "title": "orion",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 43
+  },
+  {
+    "id": "amq_50494",
+    "title": "ロングホープ・フィリア",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 33
+  },
+  {
+    "id": "amq_52037",
+    "title": "愛にできることはまだあるかい",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 58
+  },
+  {
+    "id": "amq_52217",
+    "title": "Blizzard",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 42
+  },
+  {
+    "id": "amq_59950",
+    "title": "NAVIGATOR",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 50
+  },
+  {
+    "id": "amq_62880",
+    "title": "NEW ERA",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 25
+  },
+  {
+    "id": "amq_64228",
+    "title": "Grandeur",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 42
+  },
+  {
+    "id": "amq_67353",
+    "title": "One Last Kiss",
+    "rarity": "LR",
+    "provisional": false,
+    "recognitionPercent": 39
+  },
+  {
+    "id": "amq_64462",
+    "title": "Universe",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 29
+  },
+  {
+    "id": "amq_71464",
+    "title": "一途",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 42
+  },
+  {
+    "id": "amq_72003",
+    "title": "第ゼロ感",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 29
+  },
+  {
+    "id": "amq_81660",
+    "title": "AIZO",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 63
+  },
+  {
+    "id": "amq_21583",
+    "title": "sister's noise",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 61
+  },
+  {
+    "id": "amq_8859",
+    "title": "瞬く星の下で",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 41
+  },
+  {
+    "id": "amq_22579",
+    "title": "海色",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 61
+  },
+  {
+    "id": "amq_22580",
+    "title": "吹雪",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 47
+  },
+  {
+    "id": "amq_24058",
+    "title": "いけないボーダーライン",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 61
+  },
+  {
+    "id": "amq_24466",
+    "title": "翼",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 37
+  },
+  {
+    "id": "amq_24398",
+    "title": "アンサー",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 56
+  },
+  {
+    "id": "amq_8547",
+    "title": "英雄 運命の詩",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 56
+  },
+  {
+    "id": "amq_38648",
+    "title": "流星",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 52.5
+  },
+  {
+    "id": "amq_34113",
+    "title": "POP TEAM EPIC",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 51
+  },
+  {
+    "id": "amq_55425",
+    "title": "I beg you",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 47
+  },
+  {
+    "id": "amq_67806",
+    "title": "明け星",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 55
+  },
+  {
+    "id": "amq_66600",
+    "title": "閃光",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 31
+  },
+  {
+    "id": "amq_67815",
+    "title": "朝が来る",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 47
+  },
+  {
+    "id": "amq_73208",
+    "title": "slash",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 50
+  },
+  {
+    "id": "amq_73704",
+    "title": "コイコガレ",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 51
+  },
+  {
+    "id": "amq_78157",
+    "title": "FREEDOM",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 41
+  },
+  {
+    "id": "amq_76537",
+    "title": "アンビバレント",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 55
+  },
+  {
+    "id": "amq_79119",
+    "title": "百花繚乱",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 60
+  },
+  {
+    "id": "amq_79543",
+    "title": "もうどうなってもいいや",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 47
+  },
+  {
+    "id": "amq_68919",
+    "title": "燦燦デイズ",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 61
+  },
+  {
+    "id": "amq_75794",
+    "title": "uni-verse",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 53
+  },
+  {
+    "id": "amq_74457",
+    "title": "壱雫空",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 57
+  },
+  {
+    "id": "amq_77571",
+    "title": "ReCoda",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 54
+  },
+  {
+    "id": "amq_79102",
+    "title": "KiLLKiSS",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 60
+  },
+  {
+    "id": "amq_80086",
+    "title": "アオとキラメキ",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 59
+  },
+  {
+    "id": "amq_72216",
+    "title": "アイデン貞貞メルトダウン",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 51
+  },
+  {
+    "id": "amq_78851",
+    "title": "オレンジ",
+    "rarity": "UR",
+    "provisional": false,
+    "recognitionPercent": 32
   }
 ]

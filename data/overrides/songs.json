@@ -7571,5 +7571,29 @@
     "rating": {
       "manualRarity": "LR"
     }
+  },
+  "amq_61297": {
+    "availableInPool": true
+  },
+  "amq_21089": {
+    "availableInPool": true
+  },
+  "amq_18428": {
+    "availableInPool": true
+  },
+  "amq_67353": {
+    "availableInPool": true
+  },
+  "amq_8859": {
+    "availableInPool": true
+  },
+  "amq_24466": {
+    "availableInPool": true
+  },
+  "amq_38648": {
+    "availableInPool": true
+  },
+  "amq_75794": {
+    "availableInPool": true
   }
 }

@@ -1,0 +1,17 @@
+{
+  "version": "amq-recognition-20261212-v1",
+  "directionConfirmed": true,
+  "thresholds": {
+    "LR": 72,
+    "UR": 52.5,
+    "SSR": 38,
+    "SR": 27,
+    "R": 21
+  },
+  "missingRarity": "R",
+  "calibrationSongs": 33111,
+  "calibrationCandidates": 33141,
+  "sourceDate": "2026-12-11",
+  "directionEvidence": "https://stats.anisongdb.com/",
+  "note": "统计页 Easiest OP 前五值 92,91,91,90,89；Hardest OP 为 1,2,3,4,4。直接使用原值。基线为去重候选的有效记录中位数。采样人群、窗口及逐条更新时间未披露，不代表实时热度。"
+}

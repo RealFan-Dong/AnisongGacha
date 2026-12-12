@@ -16,7 +16,9 @@ export interface Song {
   versionLabel: string | null; artistIds: string[];
   usages: SongUsage[];
   artwork: { kind: 'placeholder' | 'album' | 'anime'; url: string | null; sourceUrl: string | null };
-  rating: { autoRarity: Rarity; manualRarity: Rarity | null; effectiveRarity: Rarity; autoBasis: string; recognitionPercent: number | null; provisional: boolean; rulesetVersion: string; manualReason: string | null };
+  rating: { autoRarity: Rarity; manualRarity: Rarity | null; effectiveRarity: Rarity; autoBasis: string; recognitionPercent: number | null; provisional: boolean; rulesetVersion: string; manualReason: string | null;
+    assessment?: { ratedAt:string; calibrationId:string; amqBase:Rarity|null; amqPercentile:number|null; metricOrigin:'snapshot'|'manual'|'missing'; japaneseRarity:Rarity|null; strengths:Record<import('./rating').EvidenceCategory,import('./rating').EvidenceStrength>; evidenceIds:string[]; singingYears:number[]; downloadWeeks:string[]; animationWeeks:string[]; coverage:'matched-within-declared-scope'|'ambiguous-within-declared-scope'|'not-matched-within-declared-scope'; coverageRef:string };
+  };
   search: { queryOverride: string | null; verification: { status: 'pending' | 'verified'; checkedAt: string | null; evidenceUrls: string[]; titleQuery?: string; artistQuery?: string } };
   sourceRefs: { source: string; id: string; url: string; fetchedAt: string }[];
   availableInPool: boolean; poolAdmission?: 'verified' | 'manual'; tags: string[];

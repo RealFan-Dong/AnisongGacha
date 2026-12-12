@@ -3,6 +3,7 @@ import type { Catalog } from '../src/domain/types';
 import { applyOverride, buildCatalog } from '../src/domain/catalog';
 import { validateSong } from '../src/storage/save';
 import { validateRules, makePools } from '../src/domain/gacha';
+import { createRatingPipeline } from './rating-pipeline';
 const read = (p:string) => JSON.parse(readFileSync(p,'utf8'));
 const sourceArg=process.argv.indexOf('--source');
 const sourcePath=sourceArg>=0?process.argv[sourceArg+1]:(existsSync('data/source/catalog-config.json')?read('data/source/catalog-config.json').source:'data/source/preview.json');
@@ -17,6 +18,11 @@ const changedArtists=new Set<string>();
 source.artists = source.artists.map(a=>{const next=applyOverride(a,artistOverrides[a.id]??{});if(next.id!==a.id)throw new Error('艺人 ID 不能通过字段覆盖修改');if(next.name!==a.name)changedArtists.add(a.id);return next;});
 source.anime = source.anime.map(a=>{const next=applyOverride(a,animeOverrides[a.id]??{});if(next.id!==a.id)throw new Error('动画 ID 不能通过字段覆盖修改');return next;});
 for(const song of source.songs)if(song.artistIds.some(id=>changedArtists.has(id))){song.search.verification={status:'pending',checkedAt:null,evidenceUrls:[]};song.availableInPool=false;}
+const ratingRules=read('data/rules/rating.json');
+if(source.mode!=='preview'&&ratingRules.version==='jp-evidence-amq-v1'){
+  const rate=createRatingPipeline(ratingRules,read(ratingRules.evidenceFile),read(ratingRules.calibrationFile));
+  for(const song of source.songs){const patch=overrides[song.id];const configured=applyOverride(song,patch??{});song.rating=rate(song,configured,Boolean(patch?.rating&&Object.hasOwn(patch.rating,'recognitionPercent')));}
+}
 const output = buildCatalog(source,overrides,merge.forceMerge,merge.keepSeparate);
 for (const song of output.catalog.songs) validateSong(song);
 if(source.mode==='production'){

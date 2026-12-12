@@ -99,19 +99,31 @@
   },
   "amq_8820": {
     "availableInPool": true,
-    "poolAdmission": "manual"
+    "poolAdmission": "manual",
+    "rating": {
+      "manualRarity": null,
+      "manualReason": null
+    }
   },
   "amq_11860": {
     "availableInPool": true,
-    "poolAdmission": "manual"
+    "poolAdmission": "manual",
+    "rating": {
+      "manualRarity": null,
+      "manualReason": null
+    }
   },
   "amq_66587": {
     "availableInPool": true,
-    "poolAdmission": "manual"
+    "poolAdmission": "manual",
+    "rating": {
+      "manualRarity": null,
+      "manualReason": null
+    }
   },
   "amq_8919": {
     "rating": {
-      "manualRarity": "LR",
+      "manualRarity": null,
       "manualReason": null
     },
     "availableInPool": true,
@@ -203,7 +215,10 @@
   "amq_22799": {
     "artistIds": [
       "artist_local_sawanohiroyuki_nzk_mizuki"
-    ]
+    ],
+    "rating": {
+      "manualRarity": "UR"
+    }
   },
   "amq_76636": {
     "artistIds": [
@@ -318,6 +333,9 @@
       "aliases": [
         "Hamtarou Tottoko Uta"
       ]
+    },
+    "rating": {
+      "manualRarity": "LR"
     }
   },
   "amq_12862": {
@@ -1549,7 +1567,10 @@
           "https://cal.syoboi.jp/tid/667"
         ]
       }
-    ]
+    ],
+    "rating": {
+      "manualRarity": "UR"
+    }
   },
   "amq_7929": {
     "availableInPool": true
@@ -4004,7 +4025,10 @@
           "https://cal.syoboi.jp/tid/1730"
         ]
       }
-    ]
+    ],
+    "rating": {
+      "manualRarity": "LR"
+    }
   },
   "amq_71657": {
     "usages": [
@@ -5503,7 +5527,10 @@
           "https://cal.syoboi.jp/tid/493"
         ]
       }
-    ]
+    ],
+    "rating": {
+      "manualRarity": "LR"
+    }
   },
   "amq_20933": {
     "usages": [
@@ -6859,7 +6886,10 @@
       "manual-batch-20261212-5-100",
       "names-reviewed-20261212",
       "anime-usage-reviewed-20261212"
-    ]
+    ],
+    "rating": {
+      "manualRarity": "UR"
+    }
   },
   "amq_19856": {
     "usages": [
@@ -7536,5 +7566,10 @@
       "names-reviewed-20261212",
       "anime-usage-reviewed-20261212"
     ]
+  },
+  "amq_7688": {
+    "rating": {
+      "manualRarity": "LR"
+    }
   }
 }

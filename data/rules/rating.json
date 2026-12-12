@@ -1,9 +1,8 @@
 {
-  "version": "amq-recognition-20261212-v1",
+  "version": "jp-evidence-amq-v1",
+  "ratedAt": "2026-12-12",
   "directionConfirmed": true,
   "thresholds": {
-    "LR": 72,
-    "UR": 52.5,
     "SSR": 38,
     "SR": 27,
     "R": 21
@@ -12,6 +11,31 @@
   "calibrationSongs": 33111,
   "calibrationCandidates": 33141,
   "sourceDate": "2026-12-11",
+  "calibrationFile": "data/ratings/jp-evidence-amq-v1/calibration.json",
+  "evidenceFile": "data/ratings/jp-evidence-amq-v1/evidence.json",
+  "japaneseEvidenceRules": {
+    "singing": {
+      "strongAnnualRank": 20,
+      "strongDistinctTop100Years": 3,
+      "mediumAnnualRank": 100
+    },
+    "consumption": {
+      "strongAnnualRank": 10,
+      "strongDownloadDistinctTop10Weeks": 4,
+      "mediumDownloadWeeklyRank": 10,
+      "mediumHotAnimationDistinctTop20Weeks": 4
+    },
+    "recognition": {
+      "strong": [
+        "grand-prize"
+      ],
+      "medium": [
+        "department-award",
+        "user-award"
+      ]
+    }
+  },
+  "precedence": "manualRarity ?? max(japaneseEvidenceRarity, amqBaseRarity)；仅两层均不足时暂定R",
   "directionEvidence": "https://stats.anisongdb.com/",
-  "note": "统计页 Easiest OP 前五值 92,91,91,90,89；Hardest OP 为 1,2,3,4,4。直接使用原值。基线为去重候选的有效记录中位数。采样人群、窗口及逐条更新时间未披露，不代表实时热度。"
+  "note": "AMQ单独最高SSR。固定校准快照按有效用途统计记录去重并取中位数，使用P85/P65/P35=38/27/21；日常加歌不重算边界。日本证据范围见evidenceFile，未采集不等于无热度。"
 }

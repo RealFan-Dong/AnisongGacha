@@ -1,16 +1,18 @@
-import { RARITIES } from './types';
+import { RARITIES, THEME_TYPES } from './types';
+import { isDirectAnimeUsage } from './usages';
 import type { Achievement, Catalog, Progress, Song, SongFilter, Rarity } from './types';
 import { canonicalId } from './gacha';
 
 export function matches(song: Song | undefined, filter: SongFilter, rarity?: Rarity): boolean {
   if (!song) return false;
   const actual = rarity ?? song.rating.effectiveRarity;
+  const usages = song.usages.filter(u => !u.recordingMatch);
   return (!filter.artistIds?.length || song.artistIds.some(id => filter.artistIds!.includes(id)))
-    && (!filter.animeIds?.length || song.usages.some(u => filter.animeIds!.includes(u.animeId)))
-    && (!filter.themeTypes?.length || song.usages.some(u => filter.themeTypes!.includes(u.type)))
+    && (!filter.animeIds?.length || usages.some(u => filter.animeIds!.includes(u.animeId)))
+    && (!filter.themeTypes?.length || usages.some(u => filter.themeTypes!.includes(u.type)))
     && (!filter.rarities?.length || filter.rarities.includes(actual))
     && (!filter.minRarity || RARITIES.indexOf(actual) <= RARITIES.indexOf(filter.minRarity))
-    && (!filter.years?.length || song.usages.some(u => u.animeYear !== null && filter.years!.includes(u.animeYear)))
+    && (!filter.years?.length || usages.some(u => u.animeYear !== null && filter.years!.includes(u.animeYear)))
     && (!filter.tags?.length || filter.tags.some(t => song.tags.includes(t)));
 }
 export function achievementValue(config: Achievement, progress: Progress, catalog: Catalog): number {
@@ -18,7 +20,7 @@ export function achievementValue(config: Achievement, progress: Progress, catalo
   const rule = config.rule;
   if (rule.kind === 'metric') {
     if (rule.metric === 'uniqueArtists' || rule.metric === 'uniqueAnime') {
-      return new Set(progress.collection.flatMap(c => { const song = songs.get(c.songId); return rule.metric === 'uniqueArtists' ? song?.artistIds ?? [] : song?.usages.filter(u => u.type !== 'IM').map(u => u.animeId) ?? []; })).size;
+      return new Set(progress.collection.flatMap(c => { const song = songs.get(c.songId); return rule.metric === 'uniqueArtists' ? song?.artistIds ?? [] : song?.usages.filter(isDirectAnimeUsage).map(u => u.animeId) ?? []; })).size;
     }
     return progress.counters[rule.metric];
   }
@@ -56,7 +58,7 @@ export function validateAchievements(configs: Achievement[], catalog: Catalog) {
     if (c.rule.kind === 'collection' && !['unique','copies'].includes(c.rule.measure)) throw new Error('成就计数方式无效');
     if (c.rule.kind === 'collection' || c.rule.kind === 'batch') {
       const f = c.rule.filter;
-      if (f.artistIds?.some(id => !artists.has(id)) || f.animeIds?.some(id => !anime.has(id)) || f.rarities?.some(r => !RARITIES.includes(r)) || (f.minRarity && !RARITIES.includes(f.minRarity)) || f.themeTypes?.some(t => !['OP','ED','IN','IM'].includes(t)) || f.years?.some(y => !Number.isInteger(y))) throw new Error('成就筛选引用无效');
+      if (f.artistIds?.some(id => !artists.has(id)) || f.animeIds?.some(id => !anime.has(id)) || f.rarities?.some(r => !RARITIES.includes(r)) || (f.minRarity && !RARITIES.includes(f.minRarity)) || f.themeTypes?.some(t => !THEME_TYPES.includes(t)) || f.years?.some(y => !Number.isInteger(y))) throw new Error('成就筛选引用无效');
       if (c.rule.kind === 'batch' && c.rule.batchSize !== undefined && ![1,10].includes(c.rule.batchSize)) throw new Error('成就批次类型无效');
     }
     let previous = 0; const tiers = new Set<string>();

@@ -1,0 +1,2345 @@
+{
+  "checkedAt": "2026-12-12",
+  "batch": 8,
+  "beforeSongs": 680,
+  "addedSongs": 50,
+  "afterSongs": 730,
+  "afterDrawableSongs": 708,
+  "counts": {
+    "LR": 0,
+    "UR": 0,
+    "SSR": 0,
+    "SR": 5,
+    "R": 43,
+    "N": 2
+  },
+  "measured": 8,
+  "provisional": 42,
+  "method": [
+    "读取11张LTP官方专辑的逐曲标题及歌手，排除AS成员独唱、广播剧及同曲不同阵容的额外版本，44首各不重复；另取6首动画官方音乐页的正式曲目。",
+    "原文中的英文标题和正式组合名保持原文；日本语转写作为标题，罗马字作别名。",
+    "寺川愛美现名愛美、高橋未奈美现名髙橋ミナミ，采用当前姓名并保留历史署名别名；复用原有AS成员角色实体。",
+    "Sentimental Venus采用LTP05四人版，未借用动画三人版本评分；只有对应同歌同阵容的8首使用AMQ指标，其余42首暂定R。",
+    "42首仅确认游戏／唱片企划关联，标为IM；8首具有动画用途。名称核对不等于音源检索核验，后者仍pending。"
+  ],
+  "sourceFiles": [
+    {
+      "url": "https://www.lantis.jp/imas/release_LACA-15300.html",
+      "sha256": "e30e3b46dc507e7aa9daa5d6f8424d2abe9bc992c35a072810d76be2a26f7a55"
+    },
+    {
+      "url": "https://www.lantis.jp/imas/release_LACA-15314.html",
+      "sha256": "3d9d34dd5a8893f218e82e658f384d87c791c6664dbf03dda27d34f7c834a72b"
+    },
+    {
+      "url": "https://www.lantis.jp/imas/release_LACA-15315.html",
+      "sha256": "fb280f6b725fec2e37136dd2abfb7855d6f273efc0be91ad683d3fa5291246b3"
+    },
+    {
+      "url": "https://www.lantis.jp/imas/release_LACA-15316.html",
+      "sha256": "2504b80adf422bf255e1e03a919c9b6c6fdfd6bc0616428c8feb1f941c8ca469"
+    },
+    {
+      "url": "https://www.lantis.jp/imas/release_LACA-15317.html",
+      "sha256": "cd88aa8fc1ec8e5da965c39726bf9d0b8519303c03115411cd5ba1ebe12aeabc"
+    },
+    {
+      "url": "https://www.lantis.jp/imas/release_LACA-15318.html",
+      "sha256": "10abc5a3c06147b1ed252dd1c2261b32242fd85adcc16f4fdcb11c473030bf04"
+    },
+    {
+      "url": "https://www.lantis.jp/imas/release_LACA-15319.html",
+      "sha256": "d48078c2f49fce5fcb9bbb24f4be5c250190c39dbd7502b843e99004f2d9c859"
+    },
+    {
+      "url": "https://www.lantis.jp/imas/release_LACA-15320.html",
+      "sha256": "6bd9a1902a9c44af5e5d63c779d8fa2d85654be7792496b6f15534835094f539"
+    },
+    {
+      "url": "https://www.lantis.jp/imas/release_LACA-15321.html",
+      "sha256": "14e4674b4720d10ef0ccc1d82c32963eaa46e1f86921d0d0803396bea71e7413"
+    },
+    {
+      "url": "https://www.lantis.jp/imas/release_LACA-15322.html",
+      "sha256": "b5bbde178af8144b6d842e7bb8b94af977610844248cb820f6d7ece377f1c445"
+    },
+    {
+      "url": "https://www.lantis.jp/imas/release_LACA-15323.html",
+      "sha256": "04cd48522fc9b49634de7836968495b3e00ac2c63b8b554bf45e4c06c2d4c548"
+    }
+  ],
+  "newArtists": [
+    {
+      "id": "artist_local_million_c3d3d3e8fdd5",
+      "name": "七尾百合子（CV.伊藤美来）",
+      "aliases": [
+        "七尾百合子"
+      ]
+    },
+    {
+      "id": "artist_local_million_57481be48a7c",
+      "name": "箱崎星梨花（CV.麻倉もも）",
+      "aliases": [
+        "箱崎星梨花"
+      ]
+    },
+    {
+      "id": "artist_local_million_e3cfe585ec54",
+      "name": "天空橋朋花（CV.小岩井ことり）",
+      "aliases": [
+        "天空橋朋花"
+      ]
+    },
+    {
+      "id": "artist_local_million_a39f185659c7",
+      "name": "最上静香（CV.田所あずさ）",
+      "aliases": [
+        "最上静香"
+      ]
+    },
+    {
+      "id": "artist_local_million_2697f2d90a85",
+      "name": "所恵美（CV.藤井ゆきよ）",
+      "aliases": [
+        "所恵美"
+      ]
+    },
+    {
+      "id": "artist_local_million_6e997c1ce7d5",
+      "name": "田中琴葉（CV.種田梨沙）",
+      "aliases": [
+        "田中琴葉"
+      ]
+    },
+    {
+      "id": "artist_local_million_cea452f194ee",
+      "name": "北沢志保（CV.雨宮天）",
+      "aliases": [
+        "北沢志保"
+      ]
+    },
+    {
+      "id": "artist_local_million_1418d8893eaa",
+      "name": "エミリー・スチュアート（CV.郁原ゆう）",
+      "aliases": [
+        "エミリー・スチュアート"
+      ]
+    },
+    {
+      "id": "artist_local_million_c292f5af6ab0",
+      "name": "真壁瑞希（CV.阿部里果）",
+      "aliases": [
+        "真壁瑞希"
+      ]
+    },
+    {
+      "id": "artist_local_million_92d8bcac6f5a",
+      "name": "百瀬莉緒（CV.山口立花子）",
+      "aliases": [
+        "百瀬莉緒"
+      ]
+    },
+    {
+      "id": "artist_local_million_8f7a6c665535",
+      "name": "伊吹翼（CV.Machico）",
+      "aliases": [
+        "伊吹翼"
+      ]
+    },
+    {
+      "id": "artist_local_million_72e8edd03e6d",
+      "name": "北上麗花（CV.平山笑美）",
+      "aliases": [
+        "北上麗花"
+      ]
+    },
+    {
+      "id": "artist_local_million_6e93255b14ca",
+      "name": "ジュリア（CV.愛美）",
+      "aliases": [
+        "ジュリア",
+        "ジュリア（CV.寺川愛美）"
+      ]
+    },
+    {
+      "id": "artist_local_million_177d47cb9c64",
+      "name": "福田のり子（CV.浜崎奈々）",
+      "aliases": [
+        "福田のり子"
+      ]
+    },
+    {
+      "id": "artist_local_million_401de2c40e3a",
+      "name": "高山紗代子（CV.駒形友梨）",
+      "aliases": [
+        "高山紗代子"
+      ]
+    },
+    {
+      "id": "artist_local_million_b3033ee60c7d",
+      "name": "篠宮可憐（CV.近藤唯）",
+      "aliases": [
+        "篠宮可憐"
+      ]
+    },
+    {
+      "id": "artist_local_million_eb3d95df81e2",
+      "name": "大神環（CV.稲川英里）",
+      "aliases": [
+        "大神環"
+      ]
+    },
+    {
+      "id": "artist_local_million_3470711e9f00",
+      "name": "中谷育（CV.原嶋あかり）",
+      "aliases": [
+        "中谷育"
+      ]
+    },
+    {
+      "id": "artist_local_million_22b37ba01691",
+      "name": "矢吹可奈（CV.木戸衣吹）",
+      "aliases": [
+        "矢吹可奈"
+      ]
+    },
+    {
+      "id": "artist_local_million_2cc643cae9c7",
+      "name": "木下ひなた（CV.田村奈央）",
+      "aliases": [
+        "木下ひなた"
+      ]
+    },
+    {
+      "id": "artist_local_million_09eb42a001fd",
+      "name": "佐竹美奈子（CV.大関英里）",
+      "aliases": [
+        "佐竹美奈子"
+      ]
+    },
+    {
+      "id": "artist_local_million_826f7e643e8a",
+      "name": "松田亜利沙（CV.村川梨衣）",
+      "aliases": [
+        "松田亜利沙"
+      ]
+    },
+    {
+      "id": "artist_local_million_46c80e0f6407",
+      "name": "徳川まつり（CV.諏訪彩花）",
+      "aliases": [
+        "徳川まつり"
+      ]
+    },
+    {
+      "id": "artist_local_million_75bd19eb5994",
+      "name": "高坂海美（CV.上田麗奈）",
+      "aliases": [
+        "高坂海美"
+      ]
+    },
+    {
+      "id": "artist_local_million_d816e716eb7f",
+      "name": "宮尾美也（CV.桐谷蝶々）",
+      "aliases": [
+        "宮尾美也"
+      ]
+    },
+    {
+      "id": "artist_local_million_3a6de3a1e1fb",
+      "name": "島原エレナ（CV.角元明日香）",
+      "aliases": [
+        "島原エレナ"
+      ]
+    },
+    {
+      "id": "artist_local_million_9b1316d57724",
+      "name": "舞浜歩（CV.戸田めぐみ）",
+      "aliases": [
+        "舞浜歩"
+      ]
+    },
+    {
+      "id": "artist_local_million_82cc0a93b613",
+      "name": "ロコ（CV.中村温姫）",
+      "aliases": [
+        "ロコ"
+      ]
+    },
+    {
+      "id": "artist_local_million_08b8f4deb148",
+      "name": "二階堂千鶴（CV.野村香菜子）",
+      "aliases": [
+        "二階堂千鶴"
+      ]
+    },
+    {
+      "id": "artist_local_million_927403f44392",
+      "name": "周防桃子（CV.渡部恵子）",
+      "aliases": [
+        "周防桃子"
+      ]
+    },
+    {
+      "id": "artist_local_million_39a85bb5809f",
+      "name": "野々原茜（CV.小笠原早紀）",
+      "aliases": [
+        "野々原茜"
+      ]
+    },
+    {
+      "id": "artist_local_million_5c72478e37d7",
+      "name": "馬場このみ（CV.髙橋ミナミ）",
+      "aliases": [
+        "馬場このみ",
+        "馬場このみ（CV.高橋未奈美）",
+        "馬場このみ（CV.高橋ミナミ）"
+      ]
+    },
+    {
+      "id": "artist_local_million_6ac80d9fb59d",
+      "name": "永吉昴（CV.斉藤佑圭）",
+      "aliases": [
+        "永吉昴"
+      ]
+    },
+    {
+      "id": "artist_local_million_190fc620548f",
+      "name": "MILLIONSTARS",
+      "aliases": []
+    },
+    {
+      "id": "artist_local_million_3c417205f170",
+      "name": "MILLIONSTARS Team1st",
+      "aliases": []
+    },
+    {
+      "id": "artist_local_million_74ce4302d3db",
+      "name": "MILLIONSTARS Team2nd",
+      "aliases": []
+    },
+    {
+      "id": "artist_local_million_fbc70efe63b3",
+      "name": "MILLIONSTARS Team3rd",
+      "aliases": []
+    },
+    {
+      "id": "artist_local_million_4a94955f8254",
+      "name": "MILLIONSTARS Team4th",
+      "aliases": []
+    },
+    {
+      "id": "artist_local_million_b832f62926ad",
+      "name": "MILLIONSTARS Team5th",
+      "aliases": []
+    }
+  ],
+  "songs": [
+    {
+      "id": "million_a4665f00eaea",
+      "title": "透明なプロローグ",
+      "artists": [
+        {
+          "id": "artist_local_million_c3d3d3e8fdd5",
+          "name": "七尾百合子（CV.伊藤美来）",
+          "aliases": [
+            "七尾百合子"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "七尾百合子（CV伊藤美来）",
+      "release": "LACA-15300",
+      "track": 4,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15300.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_b413a72ba8b6",
+      "title": "トキメキの音符になって",
+      "artists": [
+        {
+          "id": "artist_local_million_57481be48a7c",
+          "name": "箱崎星梨花（CV.麻倉もも）",
+          "aliases": [
+            "箱崎星梨花"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "箱崎星梨花（CV麻倉もも）",
+      "release": "LACA-15300",
+      "track": 6,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15300.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_054af3fa1d7a",
+      "title": "Maria Trap",
+      "artists": [
+        {
+          "id": "artist_local_million_e3cfe585ec54",
+          "name": "天空橋朋花（CV.小岩井ことり）",
+          "aliases": [
+            "天空橋朋花"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "天空橋朋花（CV小岩井ことり）",
+      "release": "LACA-15300",
+      "track": 8,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15300.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_8ede83ac499f",
+      "title": "Precious Grain",
+      "artists": [
+        {
+          "id": "artist_local_million_a39f185659c7",
+          "name": "最上静香（CV.田所あずさ）",
+          "aliases": [
+            "最上静香"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "最上静香（CV田所あずさ）",
+      "release": "LACA-15300",
+      "track": 10,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15300.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_62d442c88a02",
+      "title": "Legend Girls!!",
+      "artists": [
+        {
+          "id": "artist_local_765pro_haruka",
+          "name": "天海春香（CV.中村繪里子）",
+          "aliases": [
+            "天海春香",
+            "Eriko Nakamura"
+          ]
+        },
+        {
+          "id": "artist_local_million_e3cfe585ec54",
+          "name": "天空橋朋花（CV.小岩井ことり）",
+          "aliases": [
+            "天空橋朋花"
+          ]
+        },
+        {
+          "id": "artist_local_million_c3d3d3e8fdd5",
+          "name": "七尾百合子（CV.伊藤美来）",
+          "aliases": [
+            "七尾百合子"
+          ]
+        },
+        {
+          "id": "artist_local_million_57481be48a7c",
+          "name": "箱崎星梨花（CV.麻倉もも）",
+          "aliases": [
+            "箱崎星梨花"
+          ]
+        },
+        {
+          "id": "artist_local_million_a39f185659c7",
+          "name": "最上静香（CV.田所あずさ）",
+          "aliases": [
+            "最上静香"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "天海春香（CV中村繪里子）, 天空橋朋花（CV小岩井ことり）, 七尾百合子（CV伊藤美来）, 箱崎星梨花（CV麻倉もも）, 最上静香（CV田所あずさ）",
+      "release": "LACA-15300",
+      "track": 12,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15300.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_d7fe5ccea9d8",
+      "title": "アフタースクールパーリータイム",
+      "artists": [
+        {
+          "id": "artist_local_million_2697f2d90a85",
+          "name": "所恵美（CV.藤井ゆきよ）",
+          "aliases": [
+            "所恵美"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "所恵美 (CV藤井ゆきよ)",
+      "release": "LACA-15314",
+      "track": 3,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15314.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_29e9bb99909e",
+      "title": "朝焼けのクレッシェンド",
+      "artists": [
+        {
+          "id": "artist_local_million_6e997c1ce7d5",
+          "name": "田中琴葉（CV.種田梨沙）",
+          "aliases": [
+            "田中琴葉"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "田中琴葉 (CV種田梨沙)",
+      "release": "LACA-15314",
+      "track": 5,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15314.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_f32574872826",
+      "title": "ライアー・ルージュ",
+      "artists": [
+        {
+          "id": "artist_local_million_cea452f194ee",
+          "name": "北沢志保（CV.雨宮天）",
+          "aliases": [
+            "北沢志保"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "北沢志保 (CV雨宮天)",
+      "release": "LACA-15314",
+      "track": 7,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15314.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_561fc375aca7",
+      "title": "Blue Symphony",
+      "artists": [
+        {
+          "id": "artist_local_765pro_chihaya",
+          "name": "如月千早（CV.今井麻美）",
+          "aliases": [
+            "如月千早",
+            "Asami Imai"
+          ]
+        },
+        {
+          "id": "artist_local_million_cea452f194ee",
+          "name": "北沢志保（CV.雨宮天）",
+          "aliases": [
+            "北沢志保"
+          ]
+        },
+        {
+          "id": "artist_local_million_6e997c1ce7d5",
+          "name": "田中琴葉（CV.種田梨沙）",
+          "aliases": [
+            "田中琴葉"
+          ]
+        },
+        {
+          "id": "artist_local_million_2697f2d90a85",
+          "name": "所恵美（CV.藤井ゆきよ）",
+          "aliases": [
+            "所恵美"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "如月千早 (CV今井麻美)、北沢志保 (CV雨宮天)、田中琴葉 (CV種田梨沙)、所恵美 (CV藤井ゆきよ)",
+      "release": "LACA-15314",
+      "track": 11,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15314.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_d486d573ecb4",
+      "title": "微笑み日和",
+      "artists": [
+        {
+          "id": "artist_local_million_1418d8893eaa",
+          "name": "エミリー・スチュアート（CV.郁原ゆう）",
+          "aliases": [
+            "エミリー・スチュアート"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "エミリー＝スチュアート (CV郁原ゆう)",
+      "release": "LACA-15315",
+      "track": 3,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15315.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_5d7bac69fc5e",
+      "title": "POKER POKER",
+      "artists": [
+        {
+          "id": "artist_local_million_c292f5af6ab0",
+          "name": "真壁瑞希（CV.阿部里果）",
+          "aliases": [
+            "真壁瑞希"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "真壁瑞希 (CV阿部里果)",
+      "release": "LACA-15315",
+      "track": 5,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15315.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_1d9619fbf91b",
+      "title": "Be My Boy",
+      "artists": [
+        {
+          "id": "artist_local_million_92d8bcac6f5a",
+          "name": "百瀬莉緒（CV.山口立花子）",
+          "aliases": [
+            "百瀬莉緒"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "百瀬莉緒 (CV山口立花子)",
+      "release": "LACA-15315",
+      "track": 7,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15315.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_2a515fd8f11d",
+      "title": "Sentimental Venus",
+      "artists": [
+        {
+          "id": "artist_local_765pro_iori",
+          "name": "水瀬伊織（CV.釘宮理恵）",
+          "aliases": [
+            "水瀬伊織",
+            "Rie Kugimiya"
+          ]
+        },
+        {
+          "id": "artist_local_million_1418d8893eaa",
+          "name": "エミリー・スチュアート（CV.郁原ゆう）",
+          "aliases": [
+            "エミリー・スチュアート"
+          ]
+        },
+        {
+          "id": "artist_local_million_c292f5af6ab0",
+          "name": "真壁瑞希（CV.阿部里果）",
+          "aliases": [
+            "真壁瑞希"
+          ]
+        },
+        {
+          "id": "artist_local_million_92d8bcac6f5a",
+          "name": "百瀬莉緒（CV.山口立花子）",
+          "aliases": [
+            "百瀬莉緒"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "水瀬伊織 (CV釘宮理恵)、エミリー=スチュアート (CV郁原ゆう)、真壁瑞希 (CV阿部里果)、百瀬莉緒 (CV山口立花子)",
+      "release": "LACA-15315",
+      "track": 11,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15315.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_a5c012c7e2f3",
+      "title": "恋のLesson初級編",
+      "artists": [
+        {
+          "id": "artist_local_million_8f7a6c665535",
+          "name": "伊吹翼（CV.Machico）",
+          "aliases": [
+            "伊吹翼"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "伊吹 翼 (CV Machico)",
+      "release": "LACA-15316",
+      "track": 3,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15316.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_0315d36a86c6",
+      "title": "FIND YOUR WIND！",
+      "artists": [
+        {
+          "id": "artist_local_million_72e8edd03e6d",
+          "name": "北上麗花（CV.平山笑美）",
+          "aliases": [
+            "北上麗花"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "北上麗花 (CV平山笑美)",
+      "release": "LACA-15316",
+      "track": 5,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15316.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_026760d5b3dd",
+      "title": "流星群",
+      "artists": [
+        {
+          "id": "artist_local_million_6e93255b14ca",
+          "name": "ジュリア（CV.愛美）",
+          "aliases": [
+            "ジュリア",
+            "ジュリア（CV.寺川愛美）"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "ジュリア (CV寺川愛美)",
+      "release": "LACA-15316",
+      "track": 9,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15316.html",
+        "https://millionlive-anime.idolmaster-official.jp/character/julia/"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_6316f159ed54",
+      "title": "Marionetteは眠らない",
+      "artists": [
+        {
+          "id": "artist_local_765pro_miki",
+          "name": "星井美希（CV.長谷川明子）",
+          "aliases": [
+            "星井美希",
+            "Akiko Hasegawa"
+          ]
+        },
+        {
+          "id": "artist_local_million_8f7a6c665535",
+          "name": "伊吹翼（CV.Machico）",
+          "aliases": [
+            "伊吹翼"
+          ]
+        },
+        {
+          "id": "artist_local_million_72e8edd03e6d",
+          "name": "北上麗花（CV.平山笑美）",
+          "aliases": [
+            "北上麗花"
+          ]
+        },
+        {
+          "id": "artist_local_million_6e93255b14ca",
+          "name": "ジュリア（CV.愛美）",
+          "aliases": [
+            "ジュリア",
+            "ジュリア（CV.寺川愛美）"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "星井美希 (CV長谷川明子)、伊吹 翼 (CV Machico)、北上麗花 (CV平山笑美)、ジュリア (CV寺川愛美)",
+      "release": "LACA-15316",
+      "track": 11,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15316.html",
+        "https://millionlive-anime.idolmaster-official.jp/character/julia/"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_396e77428c85",
+      "title": "マイペース☆マイウェイ",
+      "artists": [
+        {
+          "id": "artist_local_million_177d47cb9c64",
+          "name": "福田のり子（CV.浜崎奈々）",
+          "aliases": [
+            "福田のり子"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "福田のり子 (CV 浜崎奈々)",
+      "release": "LACA-15317",
+      "track": 3,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15317.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_f7ee418ce188",
+      "title": "君想いBirthday",
+      "artists": [
+        {
+          "id": "artist_local_million_401de2c40e3a",
+          "name": "高山紗代子（CV.駒形友梨）",
+          "aliases": [
+            "高山紗代子"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "高山紗代子 (CV 駒形友梨)",
+      "release": "LACA-15317",
+      "track": 5,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15317.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_b518cbe7a800",
+      "title": "ちいさな恋の足音",
+      "artists": [
+        {
+          "id": "artist_local_million_b3033ee60c7d",
+          "name": "篠宮可憐（CV.近藤唯）",
+          "aliases": [
+            "篠宮可憐"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "篠宮可憐 (CV 近藤 唯)",
+      "release": "LACA-15317",
+      "track": 7,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15317.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_7c95a3033753",
+      "title": "カワラナイモノ",
+      "artists": [
+        {
+          "id": "artist_local_765pro_azusa",
+          "name": "三浦あずさ（CV.たかはし智秋）",
+          "aliases": [
+            "三浦あずさ",
+            "Chiaki Takahashi"
+          ]
+        },
+        {
+          "id": "artist_local_million_b3033ee60c7d",
+          "name": "篠宮可憐（CV.近藤唯）",
+          "aliases": [
+            "篠宮可憐"
+          ]
+        },
+        {
+          "id": "artist_local_million_401de2c40e3a",
+          "name": "高山紗代子（CV.駒形友梨）",
+          "aliases": [
+            "高山紗代子"
+          ]
+        },
+        {
+          "id": "artist_local_million_177d47cb9c64",
+          "name": "福田のり子（CV.浜崎奈々）",
+          "aliases": [
+            "福田のり子"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "三浦あずさ (CVたかはし智秋)、篠宮可憐 (CV 近藤 唯)、高山紗代子 (CV駒形友梨)、福田のり子 (CV浜崎奈々)",
+      "release": "LACA-15317",
+      "track": 11,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15317.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_52767a42761e",
+      "title": "ホップ♪ステップ♪レインボウ♪",
+      "artists": [
+        {
+          "id": "artist_local_million_eb3d95df81e2",
+          "name": "大神環（CV.稲川英里）",
+          "aliases": [
+            "大神環"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "大神 環 (CV稲川英里)",
+      "release": "LACA-15318",
+      "track": 3,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15318.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_7bbc4d8bd4c8",
+      "title": "グッデイ・サンシャイン！",
+      "artists": [
+        {
+          "id": "artist_local_million_3470711e9f00",
+          "name": "中谷育（CV.原嶋あかり）",
+          "aliases": [
+            "中谷育"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "中谷 育 (CV原嶋あかり)",
+      "release": "LACA-15318",
+      "track": 5,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15318.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_ca2a0a60d0a8",
+      "title": "オリジナル声になって",
+      "artists": [
+        {
+          "id": "artist_local_million_22b37ba01691",
+          "name": "矢吹可奈（CV.木戸衣吹）",
+          "aliases": [
+            "矢吹可奈"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "矢吹可奈 (CV木戸衣吹)",
+      "release": "LACA-15318",
+      "track": 7,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15318.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_a1c2979671c0",
+      "title": "Good-Sleep, Baby♡",
+      "artists": [
+        {
+          "id": "artist_local_765pro_yayoi",
+          "name": "高槻やよい（CV.仁後真耶子）",
+          "aliases": [
+            "高槻やよい",
+            "Mayako Nigo"
+          ]
+        },
+        {
+          "id": "artist_local_million_eb3d95df81e2",
+          "name": "大神環（CV.稲川英里）",
+          "aliases": [
+            "大神環"
+          ]
+        },
+        {
+          "id": "artist_local_million_3470711e9f00",
+          "name": "中谷育（CV.原嶋あかり）",
+          "aliases": [
+            "中谷育"
+          ]
+        },
+        {
+          "id": "artist_local_million_22b37ba01691",
+          "name": "矢吹可奈（CV.木戸衣吹）",
+          "aliases": [
+            "矢吹可奈"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "高槻やよい (CV仁後真耶子)、大神 環 (CV稲川英里)、中谷 育 (CV原嶋あかり)、矢吹可奈 (CV木戸衣吹)",
+      "release": "LACA-15318",
+      "track": 11,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15318.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_428078c85dd1",
+      "title": "Helloコンチェルト",
+      "artists": [
+        {
+          "id": "artist_local_765pro_ritsuko",
+          "name": "秋月律子（CV.若林直美）",
+          "aliases": [
+            "秋月律子",
+            "Naomi Wakabayashi"
+          ]
+        },
+        {
+          "id": "artist_local_million_2cc643cae9c7",
+          "name": "木下ひなた（CV.田村奈央）",
+          "aliases": [
+            "木下ひなた"
+          ]
+        },
+        {
+          "id": "artist_local_million_09eb42a001fd",
+          "name": "佐竹美奈子（CV.大関英里）",
+          "aliases": [
+            "佐竹美奈子"
+          ]
+        },
+        {
+          "id": "artist_local_million_826f7e643e8a",
+          "name": "松田亜利沙（CV.村川梨衣）",
+          "aliases": [
+            "松田亜利沙"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "秋月律子(CV 若林直美)木下ひなた(CV 田村奈央)佐竹美奈子(CV 大関英里)松田亜利沙(CV 村川梨衣)",
+      "release": "LACA-15319",
+      "track": 3,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15319.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_3b9bed5619e5",
+      "title": "スマイルいちばん",
+      "artists": [
+        {
+          "id": "artist_local_million_09eb42a001fd",
+          "name": "佐竹美奈子（CV.大関英里）",
+          "aliases": [
+            "佐竹美奈子"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "佐竹美奈子(CV 大関英里)",
+      "release": "LACA-15319",
+      "track": 5,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15319.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_976cfbe2f019",
+      "title": "あのね、聞いてほしいことがあるんだ",
+      "artists": [
+        {
+          "id": "artist_local_million_2cc643cae9c7",
+          "name": "木下ひなた（CV.田村奈央）",
+          "aliases": [
+            "木下ひなた"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "木下ひなた(CV 田村奈央)",
+      "release": "LACA-15319",
+      "track": 7,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15319.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "amq_76425",
+      "title": "チョー↑元気Show☆アイドルch@ng!",
+      "artists": [
+        {
+          "id": "artist_local_million_826f7e643e8a",
+          "name": "松田亜利沙（CV.村川梨衣）",
+          "aliases": [
+            "松田亜利沙"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "松田亜利沙(CV 村川梨衣)",
+      "release": "LACA-15319",
+      "track": 9,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15319.html",
+        "https://millionlive-anime.idolmaster-official.jp/music/"
+      ],
+      "origins": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023,
+          "name": "アイドルマスター ミリオンライブ！"
+        }
+      ],
+      "rarity": "SR",
+      "provisional": false,
+      "recognitionPercent": 33,
+      "metricIdentity": {
+        "amqSongId": 76425,
+        "credit": {
+          "romajiSongName": "Cho↑Genki Show☆Idol ch@ng!",
+          "romajiSongArtist": "Rie Murakawa"
+        }
+      },
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "amq_76426",
+      "title": "フェスタ・イルミネーション",
+      "artists": [
+        {
+          "id": "artist_local_million_46c80e0f6407",
+          "name": "徳川まつり（CV.諏訪彩花）",
+          "aliases": [
+            "徳川まつり"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "徳川まつり (CV諏訪彩花)",
+      "release": "LACA-15320",
+      "track": 3,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15320.html",
+        "https://millionlive-anime.idolmaster-official.jp/music/"
+      ],
+      "origins": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023,
+          "name": "アイドルマスター ミリオンライブ！"
+        }
+      ],
+      "rarity": "SR",
+      "provisional": false,
+      "recognitionPercent": 29,
+      "metricIdentity": {
+        "amqSongId": 76426,
+        "credit": {
+          "romajiSongName": "Festa Illumination",
+          "romajiSongArtist": "Ayaka Suwa"
+        }
+      },
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_275f3c5af595",
+      "title": "ココロ☆エクササイズ",
+      "artists": [
+        {
+          "id": "artist_local_million_75bd19eb5994",
+          "name": "高坂海美（CV.上田麗奈）",
+          "aliases": [
+            "高坂海美"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "高坂海美 (CV上田麗奈)",
+      "release": "LACA-15320",
+      "track": 5,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15320.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_2f96a132cb51",
+      "title": "ハッピ～ エフェクト！",
+      "artists": [
+        {
+          "id": "artist_local_million_d816e716eb7f",
+          "name": "宮尾美也（CV.桐谷蝶々）",
+          "aliases": [
+            "宮尾美也"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "宮尾美也 (CV桐谷蝶々)",
+      "release": "LACA-15320",
+      "track": 7,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15320.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_4b192f8252d2",
+      "title": "瞳の中のシリウス",
+      "artists": [
+        {
+          "id": "artist_local_765pro_takane",
+          "name": "四条貴音（CV.原由実）",
+          "aliases": [
+            "四条貴音",
+            "Yumi Hara"
+          ]
+        },
+        {
+          "id": "artist_local_million_75bd19eb5994",
+          "name": "高坂海美（CV.上田麗奈）",
+          "aliases": [
+            "高坂海美"
+          ]
+        },
+        {
+          "id": "artist_local_million_46c80e0f6407",
+          "name": "徳川まつり（CV.諏訪彩花）",
+          "aliases": [
+            "徳川まつり"
+          ]
+        },
+        {
+          "id": "artist_local_million_d816e716eb7f",
+          "name": "宮尾美也（CV.桐谷蝶々）",
+          "aliases": [
+            "宮尾美也"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "四条貴音 (CV原 由実)、高坂海美 (CV上田麗奈)、徳川まつり (CV諏訪彩花)、宮尾美也 (CV桐谷蝶々)",
+      "release": "LACA-15320",
+      "track": 11,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15320.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_3ef73a60a5e6",
+      "title": "想いはCarnaval",
+      "artists": [
+        {
+          "id": "artist_local_million_3a6de3a1e1fb",
+          "name": "島原エレナ（CV.角元明日香）",
+          "aliases": [
+            "島原エレナ"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "島原エレナ (CV角元明日香)",
+      "release": "LACA-15321",
+      "track": 3,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15321.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_824fa4466815",
+      "title": "Get My Shinin’",
+      "artists": [
+        {
+          "id": "artist_local_million_9b1316d57724",
+          "name": "舞浜歩（CV.戸田めぐみ）",
+          "aliases": [
+            "舞浜歩"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "舞浜 歩 (CV戸田めぐみ)",
+      "release": "LACA-15321",
+      "track": 5,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15321.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_258385f1e457",
+      "title": "Fu-Wa-Du-Wa",
+      "artists": [
+        {
+          "id": "artist_local_765pro_makoto",
+          "name": "菊地真（CV.平田宏美）",
+          "aliases": [
+            "菊地真",
+            "Hiromi Hirata"
+          ]
+        },
+        {
+          "id": "artist_local_765pro_mami",
+          "name": "双海真美（CV.下田麻美）",
+          "aliases": [
+            "双海真美",
+            "Asami Shimoda"
+          ]
+        },
+        {
+          "id": "artist_local_million_3a6de3a1e1fb",
+          "name": "島原エレナ（CV.角元明日香）",
+          "aliases": [
+            "島原エレナ"
+          ]
+        },
+        {
+          "id": "artist_local_million_9b1316d57724",
+          "name": "舞浜歩（CV.戸田めぐみ）",
+          "aliases": [
+            "舞浜歩"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "菊地 真 (CV平田宏美)、双海真美 (CV下田麻美)、島原エレナ (CV角元明日香)、舞浜 歩 (CV戸田めぐみ) 12．ボーナスドラマ ｢765ライブシアター閉幕｣",
+      "release": "LACA-15321",
+      "track": 11,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15321.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_c8b97dbe2036",
+      "title": "IMPRESSION→LOCOMOTION！",
+      "artists": [
+        {
+          "id": "artist_local_million_82cc0a93b613",
+          "name": "ロコ（CV.中村温姫）",
+          "aliases": [
+            "ロコ"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "ロコ (CV中村温姫)",
+      "release": "LACA-15322",
+      "track": 3,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15322.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_cba20a485b19",
+      "title": "恋心マスカレード",
+      "artists": [
+        {
+          "id": "artist_local_million_08b8f4deb148",
+          "name": "二階堂千鶴（CV.野村香菜子）",
+          "aliases": [
+            "二階堂千鶴"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "二階堂千鶴 (CV野村香菜子)",
+      "release": "LACA-15322",
+      "track": 5,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15322.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_a2d13c29409f",
+      "title": "デコレーション・ドリ～ミンッ♪",
+      "artists": [
+        {
+          "id": "artist_local_million_927403f44392",
+          "name": "周防桃子（CV.渡部恵子）",
+          "aliases": [
+            "周防桃子"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "周防桃子 (CV渡部恵子)",
+      "release": "LACA-15322",
+      "track": 9,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15322.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_6276ecd0d955",
+      "title": "ココロがかえる場所",
+      "artists": [
+        {
+          "id": "artist_local_765pro_yuki_new",
+          "name": "萩原雪歩（CV.浅倉杏美）",
+          "aliases": [
+            "萩原雪歩",
+            "Azumi Asakura"
+          ]
+        },
+        {
+          "id": "artist_local_million_927403f44392",
+          "name": "周防桃子（CV.渡部恵子）",
+          "aliases": [
+            "周防桃子"
+          ]
+        },
+        {
+          "id": "artist_local_million_08b8f4deb148",
+          "name": "二階堂千鶴（CV.野村香菜子）",
+          "aliases": [
+            "二階堂千鶴"
+          ]
+        },
+        {
+          "id": "artist_local_million_82cc0a93b613",
+          "name": "ロコ（CV.中村温姫）",
+          "aliases": [
+            "ロコ"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "萩原雪歩 (CV浅倉杏美)、周防桃子 (CV渡部恵子)、二階堂千鶴 (CV野村香菜子)、ロコ (CV中村温姫) 12．ボーナスドラマ ｢765ライブシアター閉幕｣",
+      "release": "LACA-15322",
+      "track": 11,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15322.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_ba5efb10186b",
+      "title": "Heart♡・デイズ・Night☆",
+      "artists": [
+        {
+          "id": "artist_local_million_39a85bb5809f",
+          "name": "野々原茜（CV.小笠原早紀）",
+          "aliases": [
+            "野々原茜"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "野々原茜 (CV小笠原早紀)",
+      "release": "LACA-15323",
+      "track": 3,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15323.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_14b4ffa38bbb",
+      "title": "dear...",
+      "artists": [
+        {
+          "id": "artist_local_million_5c72478e37d7",
+          "name": "馬場このみ（CV.髙橋ミナミ）",
+          "aliases": [
+            "馬場このみ",
+            "馬場このみ（CV.高橋未奈美）"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "馬場このみ (CV高橋未奈美)",
+      "release": "LACA-15323",
+      "track": 7,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15323.html",
+        "https://millionlive-anime.idolmaster-official.jp/character/konomi/"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_9819b301843b",
+      "title": "ビギナーズ☆ストライク",
+      "artists": [
+        {
+          "id": "artist_local_million_6ac80d9fb59d",
+          "name": "永吉昴（CV.斉藤佑圭）",
+          "aliases": [
+            "永吉昴"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "永吉昴 (CV斉藤佑圭)",
+      "release": "LACA-15323",
+      "track": 9,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15323.html"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "million_102dab4aeff5",
+      "title": "Bigバルーン◎",
+      "artists": [
+        {
+          "id": "artist_local_765pro_ami",
+          "name": "双海亜美（CV.下田麻美）",
+          "aliases": [
+            "双海亜美",
+            "Asami Shimoda"
+          ]
+        },
+        {
+          "id": "artist_local_million_6ac80d9fb59d",
+          "name": "永吉昴（CV.斉藤佑圭）",
+          "aliases": [
+            "永吉昴"
+          ]
+        },
+        {
+          "id": "artist_local_million_39a85bb5809f",
+          "name": "野々原茜（CV.小笠原早紀）",
+          "aliases": [
+            "野々原茜"
+          ]
+        },
+        {
+          "id": "artist_local_million_5c72478e37d7",
+          "name": "馬場このみ（CV.髙橋ミナミ）",
+          "aliases": [
+            "馬場このみ",
+            "馬場このみ（CV.高橋未奈美）"
+          ]
+        }
+      ],
+      "officialOriginalCredit": "双海亜美 (CV下田麻美)、永吉昴 (CV斉藤佑圭)、野々原茜 (CV小笠原早紀)、馬場このみ (CV高橋未奈美)",
+      "release": "LACA-15323",
+      "track": 11,
+      "evidenceUrls": [
+        "https://www.lantis.jp/imas/release_LACA-15323.html",
+        "https://millionlive-anime.idolmaster-official.jp/character/konomi/"
+      ],
+      "origins": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null,
+          "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）"
+        }
+      ],
+      "rarity": "R",
+      "provisional": true,
+      "recognitionPercent": null,
+      "metricIdentity": null,
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "amq_75608",
+      "title": "Rat A Tat!!!",
+      "artists": [
+        {
+          "id": "artist_local_million_190fc620548f",
+          "name": "MILLIONSTARS",
+          "aliases": []
+        }
+      ],
+      "officialOriginalCredit": "MILLIONSTARS",
+      "release": "MILLION ANIMATION THE@TER",
+      "track": null,
+      "evidenceUrls": [
+        "https://millionlive-anime.idolmaster-official.jp/music/",
+        "https://millionlive-anime.idolmaster-official.jp/music/"
+      ],
+      "origins": [
+        {
+          "animeId": "anime_23511",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2023,
+          "name": "アイドルマスター ミリオンライブ！"
+        }
+      ],
+      "rarity": "SR",
+      "provisional": false,
+      "recognitionPercent": 37.5,
+      "metricIdentity": {
+        "amqSongId": 75608,
+        "credit": {
+          "romajiSongName": "Rat A Tat!!!",
+          "romajiSongArtist": "MILLIONSTARS"
+        }
+      },
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "amq_76110",
+      "title": "Star Impression",
+      "artists": [
+        {
+          "id": "artist_local_million_3c417205f170",
+          "name": "MILLIONSTARS Team1st",
+          "aliases": []
+        }
+      ],
+      "officialOriginalCredit": "MILLIONSTARS Team1st",
+      "release": "MILLION ANIMATION THE@TER",
+      "track": null,
+      "evidenceUrls": [
+        "https://millionlive-anime.idolmaster-official.jp/music/",
+        "https://millionlive-anime.idolmaster-official.jp/music/"
+      ],
+      "origins": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023,
+          "name": "アイドルマスター ミリオンライブ！"
+        }
+      ],
+      "rarity": "N",
+      "provisional": false,
+      "recognitionPercent": 20,
+      "metricIdentity": {
+        "amqSongId": 76110,
+        "credit": {
+          "romajiSongName": "Star Impression",
+          "romajiSongArtist": "MILLIONSTARS Team1st"
+        }
+      },
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "amq_76109",
+      "title": "海風とカスタネット",
+      "artists": [
+        {
+          "id": "artist_local_million_74ce4302d3db",
+          "name": "MILLIONSTARS Team2nd",
+          "aliases": []
+        }
+      ],
+      "officialOriginalCredit": "MILLIONSTARS Team2nd",
+      "release": "MILLION ANIMATION THE@TER",
+      "track": null,
+      "evidenceUrls": [
+        "https://millionlive-anime.idolmaster-official.jp/music/",
+        "https://millionlive-anime.idolmaster-official.jp/music/"
+      ],
+      "origins": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023,
+          "name": "アイドルマスター ミリオンライブ！"
+        }
+      ],
+      "rarity": "N",
+      "provisional": false,
+      "recognitionPercent": 20,
+      "metricIdentity": {
+        "amqSongId": 76109,
+        "credit": {
+          "romajiSongName": "Umikaze to Castanet",
+          "romajiSongArtist": "MILLIONSTARS Team2nd"
+        }
+      },
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "amq_76423",
+      "title": "オレンジノキオク",
+      "artists": [
+        {
+          "id": "artist_local_million_fbc70efe63b3",
+          "name": "MILLIONSTARS Team3rd",
+          "aliases": []
+        }
+      ],
+      "officialOriginalCredit": "MILLIONSTARS Team3rd",
+      "release": "MILLION ANIMATION THE@TER",
+      "track": null,
+      "evidenceUrls": [
+        "https://millionlive-anime.idolmaster-official.jp/music/",
+        "https://millionlive-anime.idolmaster-official.jp/music/"
+      ],
+      "origins": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023,
+          "name": "アイドルマスター ミリオンライブ！"
+        }
+      ],
+      "rarity": "SR",
+      "provisional": false,
+      "recognitionPercent": 27,
+      "metricIdentity": {
+        "amqSongId": 76423,
+        "credit": {
+          "romajiSongName": "Orange no Kioku",
+          "romajiSongArtist": "MILLIONSTARS Team3rd"
+        }
+      },
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "amq_76105",
+      "title": "catch my feeling",
+      "artists": [
+        {
+          "id": "artist_local_million_4a94955f8254",
+          "name": "MILLIONSTARS Team4th",
+          "aliases": []
+        }
+      ],
+      "officialOriginalCredit": "MILLIONSTARS Team4th",
+      "release": "MILLION ANIMATION THE@TER",
+      "track": null,
+      "evidenceUrls": [
+        "https://millionlive-anime.idolmaster-official.jp/music/",
+        "https://millionlive-anime.idolmaster-official.jp/music/"
+      ],
+      "origins": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023,
+          "name": "アイドルマスター ミリオンライブ！"
+        }
+      ],
+      "rarity": "SR",
+      "provisional": false,
+      "recognitionPercent": 30,
+      "metricIdentity": {
+        "amqSongId": 76105,
+        "credit": {
+          "romajiSongName": "catch my feeling",
+          "romajiSongArtist": "MILLIONSTARS Team4th"
+        }
+      },
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    },
+    {
+      "id": "amq_76424",
+      "title": "バトンタッチ",
+      "artists": [
+        {
+          "id": "artist_local_million_b832f62926ad",
+          "name": "MILLIONSTARS Team5th",
+          "aliases": []
+        }
+      ],
+      "officialOriginalCredit": "MILLIONSTARS Team5th",
+      "release": "MILLION ANIMATION THE@TER",
+      "track": null,
+      "evidenceUrls": [
+        "https://millionlive-anime.idolmaster-official.jp/music/",
+        "https://millionlive-anime.idolmaster-official.jp/music/"
+      ],
+      "origins": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023,
+          "name": "アイドルマスター ミリオンライブ！"
+        }
+      ],
+      "rarity": "R",
+      "provisional": false,
+      "recognitionPercent": 24,
+      "metricIdentity": {
+        "amqSongId": 76424,
+        "credit": {
+          "romajiSongName": "Baton Touch",
+          "romajiSongArtist": "MILLIONSTARS Team5th"
+        }
+      },
+      "nameReview": "official-name-reviewed",
+      "audioSearch": "pending"
+    }
+  ],
+  "currentPerformerNameSources": {
+    "ジュリア": "https://millionlive-anime.idolmaster-official.jp/character/julia/",
+    "馬場このみ": "https://millionlive-anime.idolmaster-official.jp/character/konomi/"
+  }
+}

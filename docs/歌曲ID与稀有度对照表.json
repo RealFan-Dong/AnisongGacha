@@ -274,7 +274,7 @@
   },
   {
     "id": "amq_75499",
-    "title": "すずめ",
+    "title": "すずめ feat.十明",
     "rarity": "UR",
     "provisional": true,
     "recognitionPercent": null
@@ -4758,5 +4758,355 @@
     "rarity": "SSR",
     "provisional": true,
     "recognitionPercent": null
+  },
+  {
+    "id": "million_a4665f00eaea",
+    "title": "透明なプロローグ",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_b413a72ba8b6",
+    "title": "トキメキの音符になって",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_054af3fa1d7a",
+    "title": "Maria Trap",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_8ede83ac499f",
+    "title": "Precious Grain",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_62d442c88a02",
+    "title": "Legend Girls!!",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_d7fe5ccea9d8",
+    "title": "アフタースクールパーリータイム",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_29e9bb99909e",
+    "title": "朝焼けのクレッシェンド",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_f32574872826",
+    "title": "ライアー・ルージュ",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_561fc375aca7",
+    "title": "Blue Symphony",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_d486d573ecb4",
+    "title": "微笑み日和",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_5d7bac69fc5e",
+    "title": "POKER POKER",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_1d9619fbf91b",
+    "title": "Be My Boy",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_2a515fd8f11d",
+    "title": "Sentimental Venus",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_a5c012c7e2f3",
+    "title": "恋のLesson初級編",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_0315d36a86c6",
+    "title": "FIND YOUR WIND！",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_026760d5b3dd",
+    "title": "流星群",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_6316f159ed54",
+    "title": "Marionetteは眠らない",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_396e77428c85",
+    "title": "マイペース☆マイウェイ",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_f7ee418ce188",
+    "title": "君想いBirthday",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_b518cbe7a800",
+    "title": "ちいさな恋の足音",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_7c95a3033753",
+    "title": "カワラナイモノ",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_52767a42761e",
+    "title": "ホップ♪ステップ♪レインボウ♪",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_7bbc4d8bd4c8",
+    "title": "グッデイ・サンシャイン！",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_ca2a0a60d0a8",
+    "title": "オリジナル声になって",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_a1c2979671c0",
+    "title": "Good-Sleep, Baby♡",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_428078c85dd1",
+    "title": "Helloコンチェルト",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_3b9bed5619e5",
+    "title": "スマイルいちばん",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_976cfbe2f019",
+    "title": "あのね、聞いてほしいことがあるんだ",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_76425",
+    "title": "チョー↑元気Show☆アイドルch@ng!",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 33
+  },
+  {
+    "id": "amq_76426",
+    "title": "フェスタ・イルミネーション",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 29
+  },
+  {
+    "id": "million_275f3c5af595",
+    "title": "ココロ☆エクササイズ",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_2f96a132cb51",
+    "title": "ハッピ～ エフェクト！",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_4b192f8252d2",
+    "title": "瞳の中のシリウス",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_3ef73a60a5e6",
+    "title": "想いはCarnaval",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_824fa4466815",
+    "title": "Get My Shinin’",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_258385f1e457",
+    "title": "Fu-Wa-Du-Wa",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_c8b97dbe2036",
+    "title": "IMPRESSION→LOCOMOTION！",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_cba20a485b19",
+    "title": "恋心マスカレード",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_a2d13c29409f",
+    "title": "デコレーション・ドリ～ミンッ♪",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_6276ecd0d955",
+    "title": "ココロがかえる場所",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_ba5efb10186b",
+    "title": "Heart♡・デイズ・Night☆",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_14b4ffa38bbb",
+    "title": "dear...",
+    "rarity": "SR",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_9819b301843b",
+    "title": "ビギナーズ☆ストライク",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "million_102dab4aeff5",
+    "title": "Bigバルーン◎",
+    "rarity": "R",
+    "provisional": true,
+    "recognitionPercent": null
+  },
+  {
+    "id": "amq_75608",
+    "title": "Rat A Tat!!!",
+    "rarity": "SSR",
+    "provisional": false,
+    "recognitionPercent": 37.5
+  },
+  {
+    "id": "amq_76110",
+    "title": "Star Impression",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 20
+  },
+  {
+    "id": "amq_76109",
+    "title": "海風とカスタネット",
+    "rarity": "N",
+    "provisional": false,
+    "recognitionPercent": 20
+  },
+  {
+    "id": "amq_76423",
+    "title": "オレンジノキオク",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 27
+  },
+  {
+    "id": "amq_76105",
+    "title": "catch my feeling",
+    "rarity": "SR",
+    "provisional": false,
+    "recognitionPercent": 30
+  },
+  {
+    "id": "amq_76424",
+    "title": "バトンタッチ",
+    "rarity": "R",
+    "provisional": false,
+    "recognitionPercent": 24
   }
 ]

@@ -1,0 +1,4284 @@
+{
+  "date": "2026-12-12",
+  "scope": "原未入池22首动画使用元数据复核及手动入池；不等同于音源搜索逐条核验",
+  "beforeSha256": "8d4ec7e795517048679a0422ffed3ff8d179beb031a98c8a07cef2b4ee105f45",
+  "afterSha256": "83f4abf5d6a580fd250dc877c72005d7b4ce5751a2025e346227f6a08a4ed203",
+  "counts": {
+    "songs": 730,
+    "drawableBefore": 708,
+    "drawableAfter": 730,
+    "reviewed": 22
+  },
+  "changes": [
+    {
+      "id": "amq_7930",
+      "summary": "主出处改为2009《化物語》OP2；保留2016《暦物語》第3集复用，补充八九寺真宵署名。",
+      "evidenceUrls": [
+        "https://www.monogatari-series.com/utamonogatari/"
+      ],
+      "before": {
+        "id": "amq_7930",
+        "displayNo": "007930",
+        "title": {
+          "original": "帰り道",
+          "zhHans": null,
+          "romaji": "Kaerimichi",
+          "aliases": [
+            "Kaerimichi"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_3765"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_17938",
+            "type": "OP",
+            "number": 3,
+            "animeYear": 2016
+          },
+          {
+            "animeId": "anime_10196",
+            "type": "OP",
+            "number": 2,
+            "animeYear": 2009
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 67.5,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "22032",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "29999",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_7930",
+        "displayNo": "007930",
+        "title": {
+          "original": "帰り道",
+          "zhHans": null,
+          "romaji": "Kaerimichi",
+          "aliases": [
+            "Kaerimichi"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_3765"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_10196",
+            "type": "OP",
+            "number": 2,
+            "animeYear": 2009,
+            "note": "演唱：八九寺真宵(CV.加藤英美里)。",
+            "evidenceUrls": [
+              "https://www.monogatari-series.com/utamonogatari/"
+            ]
+          },
+          {
+            "animeId": "anime_17938",
+            "type": "OP",
+            "number": 3,
+            "animeYear": 2016,
+            "episodes": "#3",
+            "usageYear": 2016,
+            "note": "复用《化物語》歌曲；演唱：八九寺真宵(CV.加藤英美里)。",
+            "evidenceUrls": [
+              "https://otakotaku.com/ja/anime/view/204/koyomimonogatari"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 67.5,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "22032",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "29999",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_70660",
+      "summary": "保留2022电视动画ED；2025短篇补充第6集、主題歌说明，保留实际ED用途。",
+      "evidenceUrls": [
+        "https://cal.syoboi.jp/tid/7448",
+        "https://times.abema.tv/articles/-/10192672"
+      ],
+      "before": {
+        "id": "amq_70660",
+        "displayNo": "070660",
+        "title": {
+          "original": "花の塔",
+          "zhHans": null,
+          "romaji": "Hana no Tou",
+          "aliases": [
+            "Hana no Tou"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_2039"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_25104",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2022
+          },
+          {
+            "animeId": "anime_32964",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2025
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 67,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "31475",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "36067",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_70660",
+        "displayNo": "070660",
+        "title": {
+          "original": "花の塔",
+          "zhHans": null,
+          "romaji": "Hana no Tou",
+          "aliases": [
+            "Hana no Tou"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_2039"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_25104",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2022,
+            "evidenceUrls": [
+              "https://www.aniplex.co.jp/lineup/lycoris-recoil_shortmovie/news/detail/?id=60792"
+            ]
+          },
+          {
+            "animeId": "anime_32964",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2025,
+            "episodes": "#6",
+            "usageYear": 2025,
+            "note": "短篇动画主題歌／第6集ED；复用2022年歌曲，不以原单曲发行年替代2025年动画用途。",
+            "evidenceUrls": [
+              "https://cal.syoboi.jp/tid/7448",
+              "https://k-ani.com/anime/606/episode/6"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 67,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "31475",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "36067",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_19856",
+      "summary": "歌名、歌手和OP1正确；补充第1～13集。",
+      "evidenceUrls": [
+        "https://www.tbs.co.jp/anime/k-on/k-on_tv/disc/cd_2.html",
+        "https://cal.syoboi.jp/tid/1882"
+      ],
+      "before": {
+        "id": "amq_19856",
+        "displayNo": "019856",
+        "title": {
+          "original": "GO! GO! MANIAC",
+          "zhHans": null,
+          "romaji": "GO! GO! MANIAC",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_4811"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_11262",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2010
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 66,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "15318",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_19856",
+        "displayNo": "019856",
+        "title": {
+          "original": "GO! GO! MANIAC",
+          "zhHans": null,
+          "romaji": "GO! GO! MANIAC",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_4811"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_11262",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2010,
+            "episodes": "#1～#13",
+            "evidenceUrls": [
+              "https://www.tbs.co.jp/anime/k-on/k-on_tv/disc/cd_2.html",
+              "https://cal.syoboi.jp/tid/1882"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 66,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "15318",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_8318",
+      "summary": "作品2006年开播，歌曲实际在2007年第20～36集用作ED2；区分两个年份。",
+      "evidenceUrls": [
+        "https://cal.syoboi.jp/tid/945"
+      ],
+      "before": {
+        "id": "amq_8318",
+        "displayNo": "008318",
+        "title": {
+          "original": "絶望ビリー",
+          "zhHans": null,
+          "romaji": "Zetsubou Billy",
+          "aliases": [
+            "Zetsubou Billy"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_187"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_6592",
+            "type": "ED",
+            "number": 2,
+            "animeYear": 2006
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 66,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "11459",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_8318",
+        "displayNo": "008318",
+        "title": {
+          "original": "絶望ビリー",
+          "zhHans": null,
+          "romaji": "Zetsubou Billy",
+          "aliases": [
+            "Zetsubou Billy"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_187"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_6592",
+            "type": "ED",
+            "number": 2,
+            "animeYear": 2006,
+            "episodes": "#20～#36",
+            "usageYear": 2007,
+            "note": "动画开播于2006年，本曲从2007年第20集起使用；第37集无ED。",
+            "evidenceUrls": [
+              "https://cal.syoboi.jp/tid/945"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 66,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "11459",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_12521",
+      "summary": "电视版1988年OP与ドリーミング演唱正确；保留为主出处，不以再版CD年份替代。",
+      "evidenceUrls": [
+        "https://kotobank.jp/word/あんぱんまんのまーち-2781908",
+        "https://tgws.plus/anpandb/music?category=オープニング"
+      ],
+      "before": {
+        "id": "amq_12521",
+        "displayNo": "012521",
+        "title": {
+          "original": "アンパンマンのマーチ",
+          "zhHans": null,
+          "romaji": "Anpanman no March",
+          "aliases": [
+            "Anpanman no March"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_1876"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_1158",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1988
+          },
+          {
+            "animeId": "anime_2516",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1995
+          },
+          {
+            "animeId": "anime_2517",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1996
+          },
+          {
+            "animeId": "anime_2519",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1998
+          },
+          {
+            "animeId": "anime_2522",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2001
+          },
+          {
+            "animeId": "anime_2658",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2003
+          },
+          {
+            "animeId": "anime_6689",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2005
+          },
+          {
+            "animeId": "anime_7839",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1990
+          },
+          {
+            "animeId": "anime_8289",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2006
+          },
+          {
+            "animeId": "anime_8337",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2004
+          },
+          {
+            "animeId": "anime_20523",
+            "type": "IN",
+            "number": null,
+            "animeYear": 1992
+          },
+          {
+            "animeId": "anime_11574",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1992
+          },
+          {
+            "animeId": "anime_2518",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1997
+          },
+          {
+            "animeId": "anime_11575",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1993
+          },
+          {
+            "animeId": "anime_2521",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2000
+          },
+          {
+            "animeId": "anime_11576",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2002
+          },
+          {
+            "animeId": "anime_8270",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2007
+          },
+          {
+            "animeId": "anime_2515",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1994
+          },
+          {
+            "animeId": "anime_12388",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1990
+          },
+          {
+            "animeId": "anime_11572",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1989
+          },
+          {
+            "animeId": "anime_15851",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2014
+          },
+          {
+            "animeId": "anime_11573",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1991
+          },
+          {
+            "animeId": "anime_20524",
+            "type": "IN",
+            "number": null,
+            "animeYear": 1995
+          },
+          {
+            "animeId": "anime_10164",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2008
+          },
+          {
+            "animeId": "anime_15123",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2013
+          },
+          {
+            "animeId": "anime_10841",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2009
+          },
+          {
+            "animeId": "anime_12839",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2011
+          },
+          {
+            "animeId": "anime_2520",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1999
+          },
+          {
+            "animeId": "anime_11577",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2010
+          },
+          {
+            "animeId": "anime_25114",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2022
+          },
+          {
+            "animeId": "anime_23118",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2019
+          },
+          {
+            "animeId": "anime_19589",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2017
+          },
+          {
+            "animeId": "anime_17585",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2015
+          },
+          {
+            "animeId": "anime_23772",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2021
+          },
+          {
+            "animeId": "anime_18452",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2016
+          },
+          {
+            "animeId": "anime_20503",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2018
+          },
+          {
+            "animeId": "anime_14105",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2012
+          },
+          {
+            "animeId": "anime_26829",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2023
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 65,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "4394",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "7799",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "7803",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "7807",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "7810",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "8028",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "11534",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "12753",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "13000",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "13010",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "25093",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "31281",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "31741",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "31763",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "31926",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "32308",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "32313",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "32726",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "32811",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33018",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33143",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33167",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33206",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33234",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33297",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33382",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33419",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33447",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33482",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34196",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34203",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34231",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34236",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34250",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34276",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34281",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34580",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "37272",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_12521",
+        "displayNo": "012521",
+        "title": {
+          "original": "アンパンマンのマーチ",
+          "zhHans": null,
+          "romaji": "Anpanman no March",
+          "aliases": [
+            "Anpanman no March"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_1876"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_1158",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1988,
+            "note": "主出处：1988年起电视动画OP，演唱ドリーミング。后续单曲／专辑再版日期不是动画首次使用年份。",
+            "evidenceUrls": [
+              "https://kotobank.jp/word/あんぱんまんのまーち-2781908"
+            ]
+          },
+          {
+            "animeId": "anime_2516",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1995
+          },
+          {
+            "animeId": "anime_2517",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1996
+          },
+          {
+            "animeId": "anime_2519",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1998
+          },
+          {
+            "animeId": "anime_2522",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2001
+          },
+          {
+            "animeId": "anime_2658",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2003
+          },
+          {
+            "animeId": "anime_6689",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2005
+          },
+          {
+            "animeId": "anime_7839",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1990
+          },
+          {
+            "animeId": "anime_8289",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2006
+          },
+          {
+            "animeId": "anime_8337",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2004
+          },
+          {
+            "animeId": "anime_20523",
+            "type": "IN",
+            "number": null,
+            "animeYear": 1992
+          },
+          {
+            "animeId": "anime_11574",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1992
+          },
+          {
+            "animeId": "anime_2518",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1997
+          },
+          {
+            "animeId": "anime_11575",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1993
+          },
+          {
+            "animeId": "anime_2521",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2000
+          },
+          {
+            "animeId": "anime_11576",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2002
+          },
+          {
+            "animeId": "anime_8270",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2007
+          },
+          {
+            "animeId": "anime_2515",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1994
+          },
+          {
+            "animeId": "anime_12388",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1990
+          },
+          {
+            "animeId": "anime_11572",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1989
+          },
+          {
+            "animeId": "anime_15851",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2014
+          },
+          {
+            "animeId": "anime_11573",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1991
+          },
+          {
+            "animeId": "anime_20524",
+            "type": "IN",
+            "number": null,
+            "animeYear": 1995
+          },
+          {
+            "animeId": "anime_10164",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2008
+          },
+          {
+            "animeId": "anime_15123",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2013
+          },
+          {
+            "animeId": "anime_10841",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2009
+          },
+          {
+            "animeId": "anime_12839",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2011
+          },
+          {
+            "animeId": "anime_2520",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1999
+          },
+          {
+            "animeId": "anime_11577",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2010
+          },
+          {
+            "animeId": "anime_25114",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2022
+          },
+          {
+            "animeId": "anime_23118",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2019
+          },
+          {
+            "animeId": "anime_19589",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2017
+          },
+          {
+            "animeId": "anime_17585",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2015
+          },
+          {
+            "animeId": "anime_23772",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2021
+          },
+          {
+            "animeId": "anime_18452",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2016
+          },
+          {
+            "animeId": "anime_20503",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2018
+          },
+          {
+            "animeId": "anime_14105",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2012
+          },
+          {
+            "animeId": "anime_26829",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2023
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 65,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "4394",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "7799",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "7803",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "7807",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "7810",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "8028",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "11534",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "12753",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "13000",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "13010",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "25093",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "31281",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "31741",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "31763",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "31926",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "32308",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "32313",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "32726",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "32811",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33018",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33143",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33167",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33206",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33234",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33297",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33382",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33419",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33447",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "33482",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34196",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34203",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34231",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34236",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34250",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34276",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34281",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "34580",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "37272",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_22255",
+      "summary": "2013年是作品开播年；OP2实际用于2014年第13～24集。",
+      "evidenceUrls": [
+        "https://horie-yui.com/discography/single.html"
+      ],
+      "before": {
+        "id": "amq_22255",
+        "displayNo": "022255",
+        "title": {
+          "original": "The♡World's♡End",
+          "zhHans": null,
+          "romaji": "The♡World's♡End",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_348"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_15548",
+            "type": "OP",
+            "number": 2,
+            "animeYear": 2013
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 65,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "18996",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_22255",
+        "displayNo": "022255",
+        "title": {
+          "original": "The♡World's♡End",
+          "zhHans": null,
+          "romaji": "The♡World's♡End",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_348"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_15548",
+            "type": "OP",
+            "number": 2,
+            "animeYear": 2013,
+            "episodes": "#13～#24",
+            "usageYear": 2014,
+            "note": "第2クールOP；动画开播年2013，实际使用年2014。",
+            "evidenceUrls": [
+              "https://horie-yui.com/discography/single.html"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 65,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "18996",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_23452",
+      "summary": "补全第一季度OP第1～11集、ED第12集，新增第二季度第24集ED复用。",
+      "evidenceUrls": [
+        "https://cal.syoboi.jp/tid/3803",
+        "https://cal.syoboi.jp/tid/4008"
+      ],
+      "before": {
+        "id": "amq_23452",
+        "displayNo": "023452",
+        "title": {
+          "original": "GATE～それは暁のように～",
+          "zhHans": null,
+          "romaji": "GATE~Sore wa Akatsuki no You ni~",
+          "aliases": [
+            "GATE~Sore wa Akatsuki no You ni~"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_5003"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_16679",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2015
+          },
+          {
+            "animeId": "anime_16679",
+            "type": "ED",
+            "number": null,
+            "animeYear": 2015,
+            "episodes": "#12",
+            "note": "特殊集数使用；常规主题曲用途另列。",
+            "evidenceUrls": [
+              "https://cal.syoboi.jp/tid/3803"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 65,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "20885",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_23452",
+        "displayNo": "023452",
+        "title": {
+          "original": "GATE～それは暁のように～",
+          "zhHans": null,
+          "romaji": "GATE~Sore wa Akatsuki no You ni~",
+          "aliases": [
+            "GATE~Sore wa Akatsuki no You ni~"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_5003"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_16679",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2015,
+            "episodes": "#1～#11",
+            "evidenceUrls": [
+              "https://cal.syoboi.jp/tid/3803"
+            ]
+          },
+          {
+            "animeId": "anime_16679",
+            "type": "ED",
+            "number": null,
+            "animeYear": 2015,
+            "episodes": "#12",
+            "note": "特殊集数使用；常规主题曲用途另列。",
+            "evidenceUrls": [
+              "https://cal.syoboi.jp/tid/3803"
+            ]
+          },
+          {
+            "animeId": "anime_syoboi_4008",
+            "type": "ED",
+            "number": 2,
+            "animeYear": 2016,
+            "usageYear": 2016,
+            "episodes": "#24",
+            "note": "第2クール最终集ED，复用2015年歌曲；不以单曲发行年替代此动画使用年。",
+            "evidenceUrls": [
+              "https://cal.syoboi.jp/tid/4008"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 65,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "20885",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_25056",
+      "summary": "2018电视动画ED正确；保留Extra Episode ED与2020剧场版插入曲，注明后者复用。",
+      "evidenceUrls": [
+        "https://tv.violet-evergarden.jp/music/",
+        "https://violet-evergarden.jp/news/?cat=4&page=3"
+      ],
+      "before": {
+        "id": "amq_25056",
+        "displayNo": "025056",
+        "title": {
+          "original": "みちしるべ",
+          "zhHans": null,
+          "romaji": "Michishirube",
+          "aliases": [
+            "Michishirube"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_3557"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_19665",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2018
+          },
+          {
+            "animeId": "anime_21959",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2018
+          },
+          {
+            "animeId": "anime_22376",
+            "type": "IN",
+            "number": null,
+            "animeYear": 2020
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 65,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "23971",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "26714",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "30405",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_25056",
+        "displayNo": "025056",
+        "title": {
+          "original": "みちしるべ",
+          "zhHans": null,
+          "romaji": "Michishirube",
+          "aliases": [
+            "Michishirube"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_3557"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_19665",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2018,
+            "evidenceUrls": [
+              "https://tv.violet-evergarden.jp/music/"
+            ]
+          },
+          {
+            "animeId": "anime_21959",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2018
+          },
+          {
+            "animeId": "anime_22376",
+            "type": "IN",
+            "number": null,
+            "animeYear": 2020,
+            "usageYear": 2020,
+            "note": "剧场版插入曲，复用2018年发行歌曲；以2020年剧场版用途单独记录。",
+            "evidenceUrls": [
+              "https://violet-evergarden.jp/news/?cat=4&page=3"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 65,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "23971",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "26714",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "30405",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_9043",
+      "summary": "主出处改为2012《猫物語（黒）》OP；2016《暦物語》第1集为复用。",
+      "evidenceUrls": [
+        "https://www.monogatari-series.com/utamonogatari/",
+        "https://cal.syoboi.jp/tid/2840"
+      ],
+      "before": {
+        "id": "amq_9043",
+        "displayNo": "009043",
+        "title": {
+          "original": "perfect slumbers",
+          "zhHans": null,
+          "romaji": "perfect slumbers",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_348"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_17938",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2016
+          },
+          {
+            "animeId": "anime_14954",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2012
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 65,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "22035",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "30077",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_9043",
+        "displayNo": "009043",
+        "title": {
+          "original": "perfect slumbers",
+          "zhHans": null,
+          "romaji": "perfect slumbers",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_348"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_14954",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2012,
+            "note": "演唱：羽川翼(CV.堀江由衣)；2012年12月31日动画使用，不以2013年影碟发行日期替代。",
+            "evidenceUrls": [
+              "https://www.monogatari-series.com/utamonogatari/",
+              "https://cal.syoboi.jp/tid/2840"
+            ]
+          },
+          {
+            "animeId": "anime_17938",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2016,
+            "episodes": "#1",
+            "usageYear": 2016,
+            "note": "复用《猫物語（黒）》歌曲；演唱：羽川翼(CV.堀江由衣)。",
+            "evidenceUrls": [
+              "https://nobuno88.livedoor.blog/archives/1060266541.html"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 65,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "22035",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "30077",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_58273",
+      "summary": "2020《異世界かるてっと2》OP正确；补充四位角色署名。",
+      "evidenceUrls": [
+        "https://tower.jp/item/4985139",
+        "https://cal.syoboi.jp/tid/5537"
+      ],
+      "before": {
+        "id": "amq_58273",
+        "displayNo": "058273",
+        "title": {
+          "original": "異世界ショータイム",
+          "zhHans": null,
+          "romaji": "Isekai Showtime",
+          "aliases": [
+            "Isekai Showtime"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_4643",
+          "artist_7332",
+          "artist_7334",
+          "artist_4982"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_22549",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2020
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 64,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "27619",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_58273",
+        "displayNo": "058273",
+        "title": {
+          "original": "異世界ショータイム",
+          "zhHans": null,
+          "romaji": "Isekai Showtime",
+          "aliases": [
+            "Isekai Showtime"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_4643",
+          "artist_7332",
+          "artist_7334",
+          "artist_4982"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_22549",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2020,
+            "note": "演唱：アインズ(日野聡)、カズマ(福島潤)、スバル(小林裕介)、ターニャ(悠木碧)。",
+            "evidenceUrls": [
+              "https://tower.jp/item/4985139",
+              "https://cal.syoboi.jp/tid/5537"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 64,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "27619",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_73508",
+      "summary": "歌曲和两位歌手正确；注明2022剧场先行上映、2023电视播出，署名feat.高城れに。",
+      "evidenceUrls": [
+        "https://kaguya.love/music/opening.html"
+      ],
+      "before": {
+        "id": "amq_73508",
+        "displayNo": "073508",
+        "title": {
+          "original": "Love is Show",
+          "zhHans": null,
+          "romaji": "Love is Show",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_242",
+          "artist_10119"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_26033",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2022
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 64,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "32829",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_73508",
+        "displayNo": "073508",
+        "title": {
+          "original": "Love is Show",
+          "zhHans": null,
+          "romaji": "Love is Show",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_242",
+          "artist_10119"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_26033",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2022,
+            "usageYear": 2022,
+            "note": "演唱署名：鈴木雅之 feat.高城れに。作品2022年剧场先行上映，2023年电视播出；保留动画OP出处。",
+            "evidenceUrls": [
+              "https://kaguya.love/music/opening.html"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 64,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "32829",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_10316",
+      "summary": "电视版1997是开播年；OP2实际1999年使用，补充第83～118集；保留电影OP与AG插入曲。",
+      "evidenceUrls": [
+        "https://cal.syoboi.jp/tid/187",
+        "https://www.uta-net.com/song/11937/?target=tieup"
+      ],
+      "before": {
+        "id": "amq_10316",
+        "displayNo": "010316",
+        "title": {
+          "original": "ライバル！",
+          "zhHans": null,
+          "romaji": "Rival!",
+          "aliases": [
+            "Rival!"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_300"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_270",
+            "type": "OP",
+            "number": 2,
+            "animeYear": 1997
+          },
+          {
+            "animeId": "anime_830",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1999
+          },
+          {
+            "animeId": "anime_1873",
+            "type": "IN",
+            "number": null,
+            "animeYear": 2002
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "976",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "3080",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "6485",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_10316",
+        "displayNo": "010316",
+        "title": {
+          "original": "ライバル！",
+          "zhHans": null,
+          "romaji": "Rival!",
+          "aliases": [
+            "Rival!"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_300"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_270",
+            "type": "OP",
+            "number": 2,
+            "animeYear": 1997,
+            "usageYear": 1999,
+            "episodes": "#83～#118",
+            "note": "电视动画开播于1997年，本曲作为OP2于1999年使用。",
+            "evidenceUrls": [
+              "https://cal.syoboi.jp/tid/187"
+            ]
+          },
+          {
+            "animeId": "anime_830",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 1999,
+            "evidenceUrls": [
+              "https://www.uta-net.com/song/11937/?target=composer"
+            ]
+          },
+          {
+            "animeId": "anime_1873",
+            "type": "IN",
+            "number": null,
+            "animeYear": 2002,
+            "evidenceUrls": [
+              "https://www.uta-net.com/song/11937/?target=tieup"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "976",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "3080",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "6485",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_15731",
+      "summary": "2004电视版与2005、2008 OVA的OP关联保留；注明2008复用原曲，歌手署名with UNSCANDAL。",
+      "evidenceUrls": [
+        "https://horie-yui.com/discography/single.html",
+        "https://www.neowing.co.jp/product/KICM-3174"
+      ],
+      "before": {
+        "id": "amq_15731",
+        "displayNo": "015731",
+        "title": {
+          "original": "スクランブル",
+          "zhHans": null,
+          "romaji": "Scramble",
+          "aliases": [
+            "Scramble"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_348",
+          "artist_3360"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_4114",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2004
+          },
+          {
+            "animeId": "anime_5957",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2005
+          },
+          {
+            "animeId": "anime_9814",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2008
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "9364",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "10742",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "13852",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_15731",
+        "displayNo": "015731",
+        "title": {
+          "original": "スクランブル",
+          "zhHans": null,
+          "romaji": "Scramble",
+          "aliases": [
+            "Scramble"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_348",
+          "artist_3360"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_4114",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2004,
+            "note": "演唱署名：堀江由衣 with UNSCANDAL。",
+            "evidenceUrls": [
+              "https://horie-yui.com/discography/single.html"
+            ]
+          },
+          {
+            "animeId": "anime_5957",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2005,
+            "evidenceUrls": [
+              "https://sp.b-ch.com/titles/853"
+            ]
+          },
+          {
+            "animeId": "anime_9814",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2008,
+            "usageYear": 2008,
+            "note": "三学期OP，复用2004年歌曲；演唱：堀江由衣 with UNSCANDAL。",
+            "evidenceUrls": [
+              "https://www.neowing.co.jp/product/KICM-3174"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "9364",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "10742",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          },
+          {
+            "source": "AnisongDB",
+            "id": "13852",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_19857",
+      "summary": "2010《けいおん!!》OP2正确；补充第14～27集。",
+      "evidenceUrls": [
+        "https://www.tbs.co.jp/anime/k-on/k-on_tv/disc/cd_3.html",
+        "https://cal.syoboi.jp/tid/1882"
+      ],
+      "before": {
+        "id": "amq_19857",
+        "displayNo": "019857",
+        "title": {
+          "original": "Utauyo!!MIRACLE",
+          "zhHans": null,
+          "romaji": "Utauyo!!MIRACLE",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_4811"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_11262",
+            "type": "OP",
+            "number": 2,
+            "animeYear": 2010
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "15320",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_19857",
+        "displayNo": "019857",
+        "title": {
+          "original": "Utauyo!!MIRACLE",
+          "zhHans": null,
+          "romaji": "Utauyo!!MIRACLE",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_4811"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_11262",
+            "type": "OP",
+            "number": 2,
+            "animeYear": 2010,
+            "episodes": "#14～#27",
+            "evidenceUrls": [
+              "https://www.tbs.co.jp/anime/k-on/k-on_tv/disc/cd_3.html",
+              "https://cal.syoboi.jp/tid/1882"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "15320",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_22700",
+      "summary": "2014《アカメが斬る！》OP1和雨宮天演唱正确；补充第1～14集。",
+      "evidenceUrls": [
+        "https://cal.syoboi.jp/tid/3427"
+      ],
+      "before": {
+        "id": "amq_22700",
+        "displayNo": "022700",
+        "title": {
+          "original": "Skyreach",
+          "zhHans": null,
+          "romaji": "Skyreach",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_5927"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_15919",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2014
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "19713",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_22700",
+        "displayNo": "022700",
+        "title": {
+          "original": "Skyreach",
+          "zhHans": null,
+          "romaji": "Skyreach",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_5927"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_15919",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2014,
+            "episodes": "#1～#14",
+            "evidenceUrls": [
+              "https://cal.syoboi.jp/tid/3427"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "19713",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_24748",
+      "summary": "2017《この素晴らしい世界に祝福を！2》ED正确；补充使用集数及三位角色署名。",
+      "evidenceUrls": [
+        "https://columbia.jp/konosuba/2nd/release.html",
+        "https://cal.syoboi.jp/tid/4401"
+      ],
+      "before": {
+        "id": "amq_24748",
+        "displayNo": "024748",
+        "title": {
+          "original": "おうちに帰りたい",
+          "zhHans": null,
+          "romaji": "Ouchi ni Kaeritai",
+          "aliases": [
+            "Ouchi ni Kaeritai"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_5151",
+          "artist_6454",
+          "artist_5927"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_18777",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2017
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "23154",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_24748",
+        "displayNo": "024748",
+        "title": {
+          "original": "おうちに帰りたい",
+          "zhHans": null,
+          "romaji": "Ouchi ni Kaeritai",
+          "aliases": [
+            "Ouchi ni Kaeritai"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_5151",
+          "artist_6454",
+          "artist_5927"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_18777",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2017,
+            "episodes": "#2～#4、#6～#10",
+            "note": "演唱：アクア(雨宮天)、めぐみん(高橋李依)、ダクネス(茅野愛衣)。第5集无ED。",
+            "evidenceUrls": [
+              "https://columbia.jp/konosuba/2nd/release.html",
+              "https://cal.syoboi.jp/tid/4401"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "23154",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_39785",
+      "summary": "限定当前两人版用于第2、4～9集；第10～12集三人版另列曲目关联，不混为同一录音。",
+      "evidenceUrls": [
+        "https://cal.syoboi.jp/tid/4617",
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I028376683"
+      ],
+      "before": {
+        "id": "amq_39785",
+        "displayNo": "039785",
+        "title": {
+          "original": "旅の左手、最果ての右手",
+          "zhHans": null,
+          "romaji": "Tabi no Hidarite, Saihate no Migite",
+          "aliases": [
+            "Tabi no Hidarite, Saihate no Migite"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_6603",
+          "artist_4327"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_18952",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2017
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "23398",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_39785",
+        "displayNo": "039785",
+        "title": {
+          "original": "旅の左手、最果ての右手",
+          "zhHans": null,
+          "romaji": "Tabi no Hidarite, Saihate no Migite",
+          "aliases": [
+            "Tabi no Hidarite, Saihate no Migite"
+          ]
+        },
+        "versionLabel": "リコ＆レグ ver.",
+        "artistIds": [
+          "artist_6603",
+          "artist_4327"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_18952",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2017,
+            "episodes": "#2、#4～#9",
+            "note": "本条收录リコ(富田美憂)＆レグ(伊瀬茉莉也)两人版；第3集无ED。",
+            "evidenceUrls": [
+              "https://cal.syoboi.jp/tid/4617",
+              "https://ndlsearch.ndl.go.jp/books/R100000002-I028376683"
+            ]
+          },
+          {
+            "animeId": "anime_18952",
+            "type": "ED",
+            "number": null,
+            "animeYear": 2017,
+            "episodes": "#10～#12",
+            "recordingMatch": "different",
+            "note": "此处使用リコ、レグ、ナナチ(井澤詩織)三人版，与本条两人版录音不同。",
+            "evidenceUrls": [
+              "https://cal.syoboi.jp/tid/4617",
+              "https://ndlsearch.ndl.go.jp/books/R100000002-I028376683"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "23398",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_62626",
+      "summary": "2020《魔王城でおやすみ》OP正确；补充スヤリス姫角色署名。",
+      "evidenceUrls": [
+        "https://www.lantis.jp/title/maoujo/news_1599102000.html"
+      ],
+      "before": {
+        "id": "amq_62626",
+        "displayNo": "062626",
+        "title": {
+          "original": "快眠！安眠！スヤリスト生活",
+          "zhHans": null,
+          "romaji": "Kaimin! Anmin! Syalist Seikatsu",
+          "aliases": [
+            "Kaimin! Anmin! Syalist Seikatsu"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_5038"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_23362",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2020
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "28804",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_62626",
+        "displayNo": "062626",
+        "title": {
+          "original": "快眠！安眠！スヤリスト生活",
+          "zhHans": null,
+          "romaji": "Kaimin! Anmin! Syalist Seikatsu",
+          "aliases": [
+            "Kaimin! Anmin! Syalist Seikatsu"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_5038"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_23362",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2020,
+            "note": "演唱：スヤリス姫(CV.水瀬いのり)。",
+            "evidenceUrls": [
+              "https://www.lantis.jp/title/maoujo/news_1599102000.html"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "28804",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_67950",
+      "summary": "2021《見える子ちゃん》OP正确；补充四谷みこ角色署名。",
+      "evidenceUrls": [
+        "https://mierukochan.jp/music.html"
+      ],
+      "before": {
+        "id": "amq_67950",
+        "displayNo": "067950",
+        "title": {
+          "original": "見えないからね!?",
+          "zhHans": null,
+          "romaji": "Mienai kara ne!?",
+          "aliases": [
+            "Mienai kara ne!?"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_5927"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_24156",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2021
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "30217",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_67950",
+        "displayNo": "067950",
+        "title": {
+          "original": "見えないからね!?",
+          "zhHans": null,
+          "romaji": "Mienai kara ne!?",
+          "aliases": [
+            "Mienai kara ne!?"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_5927"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_24156",
+            "type": "OP",
+            "number": 1,
+            "animeYear": 2021,
+            "note": "演唱：四谷みこ(CV.雨宮天)。",
+            "evidenceUrls": [
+              "https://mierukochan.jp/music.html"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "30217",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "amq_8579",
+      "summary": "2014《ノーゲーム･ノーライフ》ED正确；补充第2～11集与白的角色署名。",
+      "evidenceUrls": [
+        "https://cal.syoboi.jp/tid/3322",
+        "https://www.lisani.jp/0000001204/2/"
+      ],
+      "before": {
+        "id": "amq_8579",
+        "displayNo": "008579",
+        "title": {
+          "original": "オラシオン",
+          "zhHans": null,
+          "romaji": "Oración",
+          "aliases": [
+            "Oración"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_5151"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_15784",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2014
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "19378",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": false,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      },
+      "after": {
+        "id": "amq_8579",
+        "displayNo": "008579",
+        "title": {
+          "original": "オラシオン",
+          "zhHans": null,
+          "romaji": "Oración",
+          "aliases": [
+            "Oración"
+          ]
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_5151"
+        ],
+        "usages": [
+          {
+            "animeId": "anime_15784",
+            "type": "ED",
+            "number": 1,
+            "animeYear": 2014,
+            "episodes": "#2～#11",
+            "note": "演唱：白(CV.茅野愛衣)。",
+            "evidenceUrls": [
+              "https://cal.syoboi.jp/tid/3322",
+              "https://www.lisani.jp/0000001204/2/"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "UR",
+          "manualRarity": null,
+          "effectiveRarity": "UR",
+          "autoBasis": "AMQ 本地快照同歌有效用途记录的中位数；名称经逐首核对，辨识指标不是实时热度",
+          "recognitionPercent": 63,
+          "provisional": false,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": null
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "AnisongDB",
+            "id": "19378",
+            "url": "https://github.com/xSardine/AMQ-Artists-DB",
+            "fetchedAt": "2026-12-11"
+          }
+        ],
+        "availableInPool": true,
+        "tags": [
+          "manual-batch-20261212-5-100",
+          "names-reviewed-20261212",
+          "anime-usage-reviewed-20261212"
+        ],
+        "poolAdmission": "manual"
+      }
+    },
+    {
+      "id": "aqours_a1490ca235e7",
+      "summary": "2022 Aqours feat.初音ミク合作单曲／动画PV；保留企划关联IM，不虚构电视动画OP/ED。",
+      "evidenceUrls": [
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php",
+        "https://www.cdjapan.co.jp/product/LACM-24291",
+        "https://contents.oricon.co.jp/prof/654633/products/1442133/1/"
+      ],
+      "before": {
+        "id": "aqours_a1490ca235e7",
+        "displayNo": "AQ080",
+        "title": {
+          "original": "BANZAI! digital trippers",
+          "zhHans": null,
+          "romaji": "BANZAI! digital trippers",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_6648",
+          "artist_4753"
+        ],
+        "usages": [
+          {
+            "animeId": "project_local_lovelive_sunshine",
+            "type": "IM",
+            "number": null,
+            "animeYear": null
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "R",
+          "manualRarity": "SR",
+          "effectiveRarity": "SR",
+          "autoBasis": "无可匹配的AMQ辨识指标；按现有缺失值规则暂定R",
+          "recognitionPercent": null,
+          "provisional": true,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "Love Live!/Lantis（官方发行资料）",
+            "id": "CHRONICLE-3-1-10",
+            "url": "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+            "fetchedAt": "2026-12-12"
+          },
+          {
+            "source": "LL-Fans（阵容交叉参考）",
+            "id": "CHRONICLE-3-1-10",
+            "url": "https://www.ll-fans.jp/data/song/422",
+            "fetchedAt": "2026-12-12"
+          },
+          {
+            "source": "Love Live!/Lantis（官方发行资料）",
+            "id": "CHRONICLE-3-1-10",
+            "url": "https://www.lovelive-anime.jp/uranohoshi/cd.php",
+            "fetchedAt": "2026-12-12"
+          }
+        ],
+        "availableInPool": false,
+        "poolAdmission": "manual",
+        "tags": [
+          "aqours",
+          "lovelive-sunshine",
+          "names-reviewed-20261212",
+          "manual-batch-20261212-6-aqours-100",
+          "project-related"
+        ]
+      },
+      "after": {
+        "id": "aqours_a1490ca235e7",
+        "displayNo": "AQ080",
+        "title": {
+          "original": "BANZAI! digital trippers",
+          "zhHans": null,
+          "romaji": "BANZAI! digital trippers",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_6648",
+          "artist_4753"
+        ],
+        "usages": [
+          {
+            "animeId": "project_local_lovelive_sunshine",
+            "type": "IM",
+            "number": null,
+            "animeYear": null,
+            "note": "Aqours feat.初音ミク合作单曲《BANZAI! digital trippers》（2022-08-24），附动画PV；企划关联曲，未确认作为电视动画OP、ED或插入曲。",
+            "evidenceUrls": [
+              "https://www.lovelive-anime.jp/uranohoshi/cd.php",
+              "https://www.cdjapan.co.jp/product/LACM-24291",
+              "https://contents.oricon.co.jp/prof/654633/products/1442133/1/"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "R",
+          "manualRarity": "SR",
+          "effectiveRarity": "SR",
+          "autoBasis": "无可匹配的AMQ辨识指标；按现有缺失值规则暂定R",
+          "recognitionPercent": null,
+          "provisional": true,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "Love Live!/Lantis（官方发行资料）",
+            "id": "CHRONICLE-3-1-10",
+            "url": "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+            "fetchedAt": "2026-12-12"
+          },
+          {
+            "source": "LL-Fans（阵容交叉参考）",
+            "id": "CHRONICLE-3-1-10",
+            "url": "https://www.ll-fans.jp/data/song/422",
+            "fetchedAt": "2026-12-12"
+          },
+          {
+            "source": "Love Live!/Lantis（官方发行资料）",
+            "id": "CHRONICLE-3-1-10",
+            "url": "https://www.lovelive-anime.jp/uranohoshi/cd.php",
+            "fetchedAt": "2026-12-12"
+          }
+        ],
+        "availableInPool": true,
+        "poolAdmission": "manual",
+        "tags": [
+          "aqours",
+          "lovelive-sunshine",
+          "names-reviewed-20261212",
+          "manual-batch-20261212-6-aqours-100",
+          "project-related",
+          "anime-usage-reviewed-20261212"
+        ]
+      }
+    },
+    {
+      "id": "aqours_6c382da56984",
+      "summary": "同合作单曲的收录曲；保留企划关联IM，无已确认电视动画OP/ED用途。",
+      "evidenceUrls": [
+        "https://www.lovelive-anime.jp/uranohoshi/cd.php",
+        "https://www.cdjapan.co.jp/product/LACM-24291",
+        "https://contents.oricon.co.jp/prof/654633/products/1442133/1/"
+      ],
+      "before": {
+        "id": "aqours_6c382da56984",
+        "displayNo": "AQ081",
+        "title": {
+          "original": "KA-GA-YA-KI-RA-RI-RA",
+          "zhHans": null,
+          "romaji": "KA-GA-YA-KI-RA-RI-RA",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_6648",
+          "artist_4753"
+        ],
+        "usages": [
+          {
+            "animeId": "project_local_lovelive_sunshine",
+            "type": "IM",
+            "number": null,
+            "animeYear": null
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "R",
+          "manualRarity": "SR",
+          "effectiveRarity": "SR",
+          "autoBasis": "无可匹配的AMQ辨识指标；按现有缺失值规则暂定R",
+          "recognitionPercent": null,
+          "provisional": true,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "Love Live!/Lantis（官方发行资料）",
+            "id": "CHRONICLE-3-1-11",
+            "url": "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+            "fetchedAt": "2026-12-12"
+          },
+          {
+            "source": "LL-Fans（阵容交叉参考）",
+            "id": "CHRONICLE-3-1-11",
+            "url": "https://www.ll-fans.jp/data/song/443",
+            "fetchedAt": "2026-12-12"
+          },
+          {
+            "source": "Love Live!/Lantis（官方发行资料）",
+            "id": "CHRONICLE-3-1-11",
+            "url": "https://www.lovelive-anime.jp/uranohoshi/cd.php",
+            "fetchedAt": "2026-12-12"
+          }
+        ],
+        "availableInPool": false,
+        "poolAdmission": "manual",
+        "tags": [
+          "aqours",
+          "lovelive-sunshine",
+          "names-reviewed-20261212",
+          "manual-batch-20261212-6-aqours-100",
+          "project-related"
+        ]
+      },
+      "after": {
+        "id": "aqours_6c382da56984",
+        "displayNo": "AQ081",
+        "title": {
+          "original": "KA-GA-YA-KI-RA-RI-RA",
+          "zhHans": null,
+          "romaji": "KA-GA-YA-KI-RA-RI-RA",
+          "aliases": []
+        },
+        "versionLabel": null,
+        "artistIds": [
+          "artist_6648",
+          "artist_4753"
+        ],
+        "usages": [
+          {
+            "animeId": "project_local_lovelive_sunshine",
+            "type": "IM",
+            "number": null,
+            "animeYear": null,
+            "note": "Aqours feat.初音ミク合作单曲《BANZAI! digital trippers》（2022-08-24）收录曲；未确认独立动画PV或电视动画OP、ED、插入曲用途。",
+            "evidenceUrls": [
+              "https://www.lovelive-anime.jp/uranohoshi/cd.php",
+              "https://www.cdjapan.co.jp/product/LACM-24291",
+              "https://contents.oricon.co.jp/prof/654633/products/1442133/1/"
+            ]
+          }
+        ],
+        "artwork": {
+          "kind": "placeholder",
+          "url": null,
+          "sourceUrl": null
+        },
+        "rating": {
+          "autoRarity": "R",
+          "manualRarity": "SR",
+          "effectiveRarity": "SR",
+          "autoBasis": "无可匹配的AMQ辨识指标；按现有缺失值规则暂定R",
+          "recognitionPercent": null,
+          "provisional": true,
+          "rulesetVersion": "amq-recognition-20261212-v1",
+          "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
+        },
+        "search": {
+          "queryOverride": null,
+          "verification": {
+            "status": "pending",
+            "checkedAt": null,
+            "evidenceUrls": []
+          }
+        },
+        "sourceRefs": [
+          {
+            "source": "Love Live!/Lantis（官方发行资料）",
+            "id": "CHRONICLE-3-1-11",
+            "url": "https://catalog.bandainamcomusiclive.co.jp/release/84295/",
+            "fetchedAt": "2026-12-12"
+          },
+          {
+            "source": "LL-Fans（阵容交叉参考）",
+            "id": "CHRONICLE-3-1-11",
+            "url": "https://www.ll-fans.jp/data/song/443",
+            "fetchedAt": "2026-12-12"
+          },
+          {
+            "source": "Love Live!/Lantis（官方发行资料）",
+            "id": "CHRONICLE-3-1-11",
+            "url": "https://www.lovelive-anime.jp/uranohoshi/cd.php",
+            "fetchedAt": "2026-12-12"
+          }
+        ],
+        "availableInPool": true,
+        "poolAdmission": "manual",
+        "tags": [
+          "aqours",
+          "lovelive-sunshine",
+          "names-reviewed-20261212",
+          "manual-batch-20261212-6-aqours-100",
+          "project-related",
+          "anime-usage-reviewed-20261212"
+        ]
+      }
+    }
+  ],
+  "preexistingRatingOverridesAppliedDuringRebuild": [
+    {
+      "id": "million_026760d5b3dd",
+      "fields": [
+        "rating"
+      ],
+      "reason": "曲库重建应用工作区中已有的手动稀有度覆盖；本次未编辑其评级配置。"
+    },
+    {
+      "id": "amq_75608",
+      "fields": [
+        "rating"
+      ],
+      "reason": "曲库重建应用工作区中已有的手动稀有度覆盖；本次未编辑其评级配置。"
+    },
+    {
+      "id": "million_a5c012c7e2f3",
+      "fields": [
+        "rating"
+      ],
+      "reason": "曲库重建应用工作区中已有的手动稀有度覆盖；本次未编辑其评级配置。"
+    },
+    {
+      "id": "million_6316f159ed54",
+      "fields": [
+        "rating"
+      ],
+      "reason": "曲库重建应用工作区中已有的手动稀有度覆盖；本次未编辑其评级配置。"
+    },
+    {
+      "id": "million_14b4ffa38bbb",
+      "fields": [
+        "rating"
+      ],
+      "reason": "曲库重建应用工作区中已有的手动稀有度覆盖；本次未编辑其评级配置。"
+    },
+    {
+      "id": "million_561fc375aca7",
+      "fields": [
+        "rating"
+      ],
+      "reason": "曲库重建应用工作区中已有的手动稀有度覆盖；本次未编辑其评级配置。"
+    }
+  ],
+  "limitations": [
+    "アンパンマンのマーチ以电视版1988年OP为已确认主出处；保留原有剧场版关联，各片录音版本未逐一核验。",
+    "ヴァイオレット・エヴァーガーデン Extra Episode及部分OVA用途沿用既有资料，未逐帧复核片尾。",
+    "音源检索验证维持pending，手动入池不冒充音源核验完成。"
+  ]
+}

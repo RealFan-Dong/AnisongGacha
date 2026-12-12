@@ -1,13 +1,20 @@
 export const RARITIES = ['LR', 'UR', 'SSR', 'SR', 'R', 'N'] as const;
 export type Rarity = typeof RARITIES[number];
-export type ThemeType = 'OP' | 'ED' | 'IN' | 'IM';
+export const THEME_TYPES = ['OP', 'ED', 'IN', 'IM', 'TM'] as const;
+export type ThemeType = typeof THEME_TYPES[number];
+export interface SongUsage {
+  animeId: string; type: ThemeType; number: number | null; animeYear: number | null;
+  episodes?: string; usageYear?: number; note?: string; evidenceUrls?: string[];
+  /** A work-level association does not assert that this recording was used. */
+  recordingMatch?: 'different' | 'unconfirmed';
+}
 export interface Artist { id: string; name: string; aliases: string[] }
 export interface Anime { id: string; name: string; zhHans: string | null; year: number | null }
 export interface Song {
   id: string; displayNo: string;
   title: { original: string; zhHans: string | null; romaji: string | null; aliases: string[] };
   versionLabel: string | null; artistIds: string[];
-  usages: { animeId: string; type: ThemeType; number: number | null; animeYear: number | null }[];
+  usages: SongUsage[];
   artwork: { kind: 'placeholder' | 'album' | 'anime'; url: string | null; sourceUrl: string | null };
   rating: { autoRarity: Rarity; manualRarity: Rarity | null; effectiveRarity: Rarity; autoBasis: string; recognitionPercent: number | null; provisional: boolean; rulesetVersion: string; manualReason: string | null };
   search: { queryOverride: string | null; verification: { status: 'pending' | 'verified'; checkedAt: string | null; evidenceUrls: string[]; titleQuery?: string; artistQuery?: string } };

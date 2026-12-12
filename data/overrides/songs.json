@@ -25,7 +25,42 @@
     "poolAdmission": "manual",
     "rating": {
       "manualRarity": "UR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_12120",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2011,
+        "episodes": "#1～#9、#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2077"
+        ]
+      },
+      {
+        "animeId": "anime_14364",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2012
+      },
+      {
+        "animeId": "anime_26787",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2023
+      },
+      {
+        "animeId": "anime_12120",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "episodes": "#10、#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2077"
+        ]
+      }
+    ]
   },
   "amq_17147": {
     "availableInPool": true,
@@ -39,11 +74,28 @@
       "artist_19059"
     ],
     "title": {
-      "original": "すずめ",
+      "original": "すずめ feat.十明",
+      "zhHans": null,
+      "romaji": "Suzume",
       "aliases": [
-        "Suzume"
+        "Suzume",
+        "すずめ"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_25057",
+        "type": "TM",
+        "number": null,
+        "animeYear": 2022,
+        "note": "映画主題歌。歌曲发行时间与动画公开时间分别记录。",
+        "evidenceUrls": [
+          "https://suzume-tojimari-movie.jp/news.html",
+          "https://www.uta-net.com/song/325723/",
+          "https://cal.syoboi.jp/tid/6517"
+        ]
+      }
+    ]
   },
   "amq_8820": {
     "availableInPool": true,
@@ -95,7 +147,39 @@
       "manualReason": null
     },
     "availableInPool": true,
-    "poolAdmission": "manual"
+    "poolAdmission": "manual",
+    "usages": [
+      {
+        "animeId": "anime_10562",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2009,
+        "note": "同名曲存在不同主唱、四人／五人编成及电影Mix；具体录音版本须分别核对。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1597"
+        ]
+      },
+      {
+        "animeId": "anime_11262",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2010,
+        "note": "同名曲存在不同主唱、四人／五人编成及电影Mix；具体录音版本须分别核对。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1597"
+        ]
+      },
+      {
+        "animeId": "anime_11963",
+        "type": "ED",
+        "number": 2,
+        "animeYear": 2011,
+        "note": "同名曲存在不同主唱、四人／五人编成及电影Mix；具体录音版本须分别核对。",
+        "evidenceUrls": [
+          "https://mechanicalflower.hatenablog.jp/entry/2024/04/04/195457"
+        ]
+      }
+    ]
   },
   "amq_8611": {
     "rating": {
@@ -363,7 +447,37 @@
       "aliases": [
         "Gatchaman no Uta"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_4",
+        "type": "OP",
+        "number": null,
+        "animeYear": 1972,
+        "episodes": "#23～#105",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2499"
+        ],
+        "note": "后期片头，早期片尾用途另列。"
+      },
+      {
+        "animeId": "anime_4",
+        "type": "ED",
+        "number": null,
+        "animeYear": 1972,
+        "episodes": "#1～#22",
+        "note": "早期片尾，随后改为片头；不是常规换曲编号。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2499"
+        ]
+      },
+      {
+        "animeId": "anime_8783",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2008
+      }
+    ]
   },
   "amq_20869": {
     "availableInPool": true,
@@ -390,7 +504,45 @@
       "aliases": [
         "Black★Rock Shooter"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_13310",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2012
+      },
+      {
+        "animeId": "anime_24731",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2022,
+        "episodes": "#12",
+        "note": "最终话特殊使用，资料亦列为IN；不是第二首常规ED。"
+      },
+      {
+        "animeId": "anime_13310",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2012,
+        "episodes": "#1、#8",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2397"
+        ]
+      },
+      {
+        "animeId": "anime_24731",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2022,
+        "episodes": "#12",
+        "note": "DAWN FALL最终话使用；2012电视版用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6298"
+        ]
+      }
+    ]
   },
   "amq_70063": {
     "availableInPool": true,
@@ -399,7 +551,25 @@
       "aliases": [
         "Kibun Joujou↑↑"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_24971",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2022,
+        "episodes": "#1～#3、#5～#8、#10～#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6280"
+        ]
+      },
+      {
+        "animeId": "anime_30894",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2024
+      }
+    ]
   },
   "amq_22348": {
     "availableInPool": true,
@@ -447,7 +617,47 @@
       "aliases": [
         "Hohoemi no Bakudan"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_311",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1992,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1696"
+        ]
+      },
+      {
+        "animeId": "anime_607",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1993
+      },
+      {
+        "animeId": "anime_21244",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2018
+      },
+      {
+        "animeId": "anime_3350",
+        "type": "ED",
+        "number": 2,
+        "animeYear": 1994
+      },
+      {
+        "animeId": "anime_311",
+        "type": "ED",
+        "number": null,
+        "animeYear": 1992,
+        "episodes": "#112",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1696"
+        ]
+      }
+    ]
   },
   "amq_50924": {
     "availableInPool": true,
@@ -456,7 +666,36 @@
       "aliases": [
         "Isekai Quartet"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_21992",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2019,
+        "episodes": "#1～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5244"
+        ]
+      },
+      {
+        "animeId": "anime_36547",
+        "type": "ED",
+        "number": 3,
+        "animeYear": 2025
+      },
+      {
+        "animeId": "anime_21992",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2019,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5244"
+        ]
+      }
+    ]
   },
   "amq_11747": {
     "availableInPool": true,
@@ -477,7 +716,20 @@
     }
   },
   "amq_47795": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_20891",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2018,
+        "episodes": "#8",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4969"
+        ],
+        "note": "愛城華恋（小山百代）独唱版；其他集数的演唱阵容另有变化。"
+      }
+    ]
   },
   "amq_82799": {
     "availableInPool": true,
@@ -513,7 +765,18 @@
       "aliases": [
         "Menimeni Manimani"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_15377",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2013,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3025"
+        ]
+      }
+    ]
   },
   "amq_23397": {
     "availableInPool": true,
@@ -522,7 +785,18 @@
       "aliases": [
         "Fattoshite Tougenkyou"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_16639",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2015,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3717"
+        ]
+      }
+    ]
   },
   "amq_33329": {
     "availableInPool": true
@@ -543,10 +817,65 @@
       "aliases": [
         "Tabibito no Uta"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_22589",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2021,
+        "episodes": "#3、#4、#6～#8",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5851"
+        ]
+      },
+      {
+        "animeId": "anime_22589",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2021,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5851"
+        ]
+      }
+    ]
   },
   "amq_65443": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_23600",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2021,
+        "episodes": "#2～#20",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5955"
+        ]
+      },
+      {
+        "animeId": "anime_24694",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2022,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6486"
+        ]
+      },
+      {
+        "animeId": "anime_23600",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2021,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5955"
+        ]
+      }
+    ]
   },
   "amq_68650": {
     "availableInPool": true,
@@ -555,7 +884,19 @@
       "aliases": [
         "Tabibito no Uta ~Kikyou~"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_24164",
+        "type": "OP",
+        "number": 5,
+        "animeYear": 2021,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6113"
+        ],
+        "episodes": "#22、#23"
+      }
+    ]
   },
   "amq_73996": {
     "availableInPool": true,
@@ -564,7 +905,25 @@
       "aliases": [
         "Ao no Sumika"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_25346",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2023,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6724"
+        ],
+        "episodes": "#25～#29"
+      },
+      {
+        "animeId": "anime_33377",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2025
+      }
+    ]
   },
   "amq_79962": {
     "availableInPool": true,
@@ -573,7 +932,18 @@
       "aliases": [
         "Kakumei Douchuu"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_34211",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2025,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/7468"
+        ]
+      }
+    ]
   },
   "amq_19112": {
     "availableInPool": true,
@@ -582,7 +952,26 @@
       "aliases": [
         "Marukaite Chikyuu"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_10179",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2009,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1531"
+        ],
+        "note": "ロシア（高戸靖広）演唱版本；不以角色版本序号充当换曲顺序。"
+      },
+      {
+        "animeId": "anime_11720",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2010,
+        "note": "ロシア（高戸靖広）演唱版本；不以角色版本序号充当换曲顺序。"
+      }
+    ]
   },
   "amq_13187": {
     "availableInPool": true,
@@ -648,7 +1037,19 @@
       "aliases": [
         "Mama to no Oyakusoku Joukou no Uta"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_540",
+        "type": "ED",
+        "number": null,
+        "animeYear": 1992,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/91"
+        ],
+        "note": "用途编号存在版本统计差异，按曲名及具体版本识别。"
+      }
+    ]
   },
   "amq_12872": {
     "availableInPool": true,
@@ -774,10 +1175,56 @@
       "aliases": [
         "Gabriel DropKick"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_18671",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2017,
+        "episodes": "#2～#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4393"
+        ]
+      },
+      {
+        "animeId": "anime_18671",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4393"
+        ]
+      }
+    ]
   },
   "amq_8541": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_14418",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2012,
+        "episodes": "#1～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2719"
+        ]
+      },
+      {
+        "animeId": "anime_14418",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2012,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2719"
+        ]
+      }
+    ]
   },
   "amq_13414": {
     "availableInPool": true,
@@ -804,7 +1251,29 @@
       "aliases": [
         "Mezame no Uta"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_22589",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2021,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5851"
+        ],
+        "episodes": "#10、#11"
+      },
+      {
+        "animeId": "anime_24164",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2021,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6113"
+        ],
+        "episodes": "#12、#13"
+      }
+    ]
   },
   "amq_12526": {
     "availableInPool": true,
@@ -903,7 +1372,30 @@
     }
   },
   "amq_63651": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_23779",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2021,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5857"
+        ],
+        "episodes": "#44、#46"
+      },
+      {
+        "animeId": "anime_23779",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2021,
+        "episodes": "#50",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5857"
+        ]
+      }
+    ]
   },
   "amq_65794": {
     "availableInPool": true,
@@ -912,7 +1404,46 @@
       "aliases": [
         "Imperfect"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_23822",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2021,
+        "episodes": "#2～#9、#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5953"
+        ]
+      },
+      {
+        "animeId": "anime_26727",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2023,
+        "note": "2023年剧场总集篇片头使用。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/7836"
+        ]
+      },
+      {
+        "animeId": "anime_25050",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2023
+      },
+      {
+        "animeId": "anime_23822",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2021,
+        "episodes": "#1、#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5953"
+        ]
+      }
+    ]
   },
   "amq_75602": {
     "availableInPool": true,
@@ -933,7 +1464,30 @@
       "aliases": [
         "Tabi no Tochuu"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_8537",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2008,
+        "episodes": "#1～#13",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1310"
+        ]
+      },
+      {
+        "animeId": "anime_8537",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2008,
+        "episodes": "#13",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1310"
+        ]
+      }
+    ]
   },
   "amq_8865": {
     "availableInPool": true
@@ -954,7 +1508,48 @@
       "aliases": [
         "Hishoku no Sora"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_5943",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2005,
+        "episodes": "#1～#16",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/667"
+        ]
+      },
+      {
+        "animeId": "anime_9012",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2008
+      },
+      {
+        "animeId": "anime_13003",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011
+      },
+      {
+        "animeId": "anime_20383",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2012
+      },
+      {
+        "animeId": "anime_5943",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2005,
+        "episodes": "#24",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/667"
+        ]
+      }
+    ]
   },
   "amq_7929": {
     "availableInPool": true
@@ -990,13 +1585,80 @@
     "availableInPool": true
   },
   "amq_8983": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_2960",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2003,
+        "episodes": "#2～#13",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/134"
+        ]
+      },
+      {
+        "animeId": "anime_2960",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2003,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/134"
+        ]
+      }
+    ]
   },
   "amq_40108": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_19665",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2018,
+        "episodes": "#13",
+        "note": "第13话特殊使用，资料亦列为剧中歌；不是第三首常规ED。"
+      },
+      {
+        "animeId": "anime_19665",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2018,
+        "episodes": "#13",
+        "note": "第13话剧中歌；不作为常规第三首ED理解。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4779"
+        ]
+      }
+    ]
   },
   "amq_8300": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_15804",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2014,
+        "episodes": "#2～#13、#14.5",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3416"
+        ]
+      },
+      {
+        "animeId": "anime_15804",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2014,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3416"
+        ]
+      }
+    ]
   },
   "amq_71645": {
     "availableInPool": true
@@ -1011,7 +1673,40 @@
     "availableInPool": true
   },
   "amq_48966": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_20848",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2018,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5053"
+        ]
+      },
+      {
+        "animeId": "anime_27636",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2023
+      },
+      {
+        "animeId": "anime_34802",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2025
+      },
+      {
+        "animeId": "anime_27636",
+        "type": "TM",
+        "number": null,
+        "animeYear": 2023,
+        "note": "映画主題歌。实际片头／片尾位置另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6887"
+        ]
+      }
+    ]
   },
   "amq_53025": {
     "availableInPool": true
@@ -1035,7 +1730,30 @@
     "availableInPool": true
   },
   "amq_44116": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_20709",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2018,
+        "episodes": "#1～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4967"
+        ]
+      },
+      {
+        "animeId": "anime_20709",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2018,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4967"
+        ]
+      }
+    ]
   },
   "amq_18224": {
     "availableInPool": true
@@ -1053,7 +1771,30 @@
     "availableInPool": true
   },
   "amq_33296": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_19850",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2018,
+        "episodes": "#2～#5、#7～#12、#14、#16～#20、#22、#23",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4788"
+        ]
+      },
+      {
+        "animeId": "anime_19850",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2018,
+        "episodes": "#15",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4788"
+        ]
+      }
+    ]
   },
   "amq_24670": {
     "availableInPool": true
@@ -1074,7 +1815,30 @@
     "availableInPool": true
   },
   "amq_17361": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_6698",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2007,
+        "episodes": "#1～#26",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1000"
+        ]
+      },
+      {
+        "animeId": "anime_6698",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2007,
+        "episodes": "#15、#27",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1000"
+        ]
+      }
+    ]
   },
   "amq_16868": {
     "availableInPool": true
@@ -1095,25 +1859,162 @@
     "availableInPool": true
   },
   "amq_45525": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_20736",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2018,
+        "episodes": "#2～#14",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5048"
+        ]
+      },
+      {
+        "animeId": "anime_23357",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2019
+      },
+      {
+        "animeId": "anime_20736",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2018,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5048"
+        ]
+      }
+    ]
   },
   "amq_33185": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_20010",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2018,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4783"
+        ]
+      },
+      {
+        "animeId": "anime_20010",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2018,
+        "episodes": "#9",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4783"
+        ]
+      }
+    ]
   },
   "amq_23779": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_17062",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2015
+      },
+      {
+        "animeId": "anime_17062",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2015,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3890"
+        ]
+      },
+      {
+        "animeId": "anime_17062",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2015,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3890"
+        ]
+      }
+    ]
   },
   "amq_23632": {
     "availableInPool": true
   },
   "amq_17818": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_7222",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2007,
+        "episodes": "#1～#23",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1102"
+        ]
+      },
+      {
+        "animeId": "anime_7222",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2007,
+        "episodes": "#24",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1102"
+        ]
+      }
+    ]
   },
   "amq_8707": {
     "availableInPool": true
   },
   "amq_23281": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_16344",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2015,
+        "episodes": "#1～#14",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3699"
+        ]
+      },
+      {
+        "animeId": "anime_22395",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2019,
+        "episodes": "#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5418"
+        ]
+      },
+      {
+        "animeId": "anime_16344",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2015,
+        "episodes": "#24",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3699"
+        ]
+      }
+    ]
   },
   "amq_18970": {
     "availableInPool": true
@@ -1128,7 +2029,30 @@
     "availableInPool": true
   },
   "amq_24839": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_18952",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2017,
+        "episodes": "#2～#13",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4617"
+        ]
+      },
+      {
+        "animeId": "anime_18952",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4617"
+        ]
+      }
+    ]
   },
   "amq_53026": {
     "availableInPool": true,
@@ -1164,7 +2088,19 @@
     "availableInPool": true
   },
   "amq_38931": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_10924",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2009,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1639"
+        ],
+        "episodes": "#12～#22"
+      }
+    ]
   },
   "amq_9200": {
     "availableInPool": true,
@@ -1182,7 +2118,36 @@
       "aliases": [
         "Kyoukai no Kanata"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_16980",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2015
+      },
+      {
+        "animeId": "anime_15546",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2013,
+        "episodes": "#1～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3163"
+        ]
+      },
+      {
+        "animeId": "anime_15546",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2013,
+        "episodes": "#11",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3163"
+        ]
+      }
+    ]
   },
   "amq_8317": {
     "availableInPool": true,
@@ -1194,7 +2159,36 @@
     }
   },
   "amq_23322": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_16443",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2015,
+        "episodes": "#2～#13",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3695"
+        ]
+      },
+      {
+        "animeId": "anime_19317",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2016
+      },
+      {
+        "animeId": "anime_16443",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2015,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3695"
+        ]
+      }
+    ]
   },
   "amq_37635": {
     "availableInPool": true,
@@ -1215,7 +2209,39 @@
       "aliases": [
         "Bouken Desho Desho?"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_6430",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2006,
+        "episodes": "#2～#14",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/840"
+        ]
+      },
+      {
+        "animeId": "anime_11120",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2010,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2185"
+        ]
+      },
+      {
+        "animeId": "anime_6430",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2006,
+        "episodes": "#14",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/840"
+        ]
+      }
+    ]
   },
   "amq_8075": {
     "availableInPool": true,
@@ -1224,10 +2250,61 @@
       "aliases": [
         "Sirius"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_15336",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2013,
+        "episodes": "#2～#14",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3160"
+        ]
+      },
+      {
+        "animeId": "anime_23879",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2014
+      },
+      {
+        "animeId": "anime_15336",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2013,
+        "episodes": "#1、#15",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3160"
+        ]
+      },
+      {
+        "animeId": "anime_15336",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2013,
+        "episodes": "#24",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3160"
+        ]
+      }
+    ]
   },
   "amq_23701": {
-    "availableInPool": true
+    "availableInPool": true,
+    "usages": [
+      {
+        "animeId": "anime_16926",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2015,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3812"
+        ]
+      }
+    ]
   },
   "amq_73734": {
     "availableInPool": true,
@@ -1245,7 +2322,41 @@
       "aliases": [
         "Rain"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_10216",
+        "type": "OP",
+        "number": 5,
+        "animeYear": 2009,
+        "episodes": "#51～#60、#62",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1575"
+        ]
+      },
+      {
+        "animeId": "anime_10216",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2009,
+        "episodes": "#63",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1575"
+        ]
+      },
+      {
+        "animeId": "anime_10216",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2009,
+        "episodes": "#61",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1575"
+        ]
+      }
+    ]
   },
   "amq_11755": {
     "availableInPool": true,
@@ -1272,7 +2383,19 @@
       "aliases": [
         "Jiriki Hongan Revolution"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_16142",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2015,
+        "episodes": "#12～",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3631"
+        ]
+      }
+    ]
   },
   "amq_76545": {
     "availableInPool": true,
@@ -1292,7 +2415,28 @@
       "aliases": [
         "Daten"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_24963",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2022,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6382"
+        ]
+      },
+      {
+        "animeId": "anime_32406",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2025,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/7472"
+        ],
+        "episodes": "#11"
+      }
+    ]
   },
   "amq_23318": {
     "title": {
@@ -1308,7 +2452,40 @@
       "aliases": [
         "Otome no Route wa Hitotsu ja Nai!"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_22339",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2020,
+        "episodes": "#1～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5618"
+        ]
+      },
+      {
+        "animeId": "anime_23895",
+        "type": "ED",
+        "number": 2,
+        "animeYear": 2021,
+        "episodes": "#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6035"
+        ]
+      },
+      {
+        "animeId": "anime_22339",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2020,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5618"
+        ]
+      }
+    ]
   },
   "amq_8325": {
     "title": {
@@ -1324,7 +2501,40 @@
       "aliases": [
         "Caste Room"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_19544",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2017,
+        "episodes": "#2～#8、#10、#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4612"
+        ]
+      },
+      {
+        "animeId": "anime_25413",
+        "type": "ED",
+        "number": 3,
+        "animeYear": 2024,
+        "episodes": "#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6888"
+        ]
+      },
+      {
+        "animeId": "anime_19544",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4612"
+        ]
+      }
+    ]
   },
   "amq_10155": {
     "title": {
@@ -1348,7 +2558,30 @@
       "aliases": [
         "Zankyou Sanka"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_24043",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2021,
+        "episodes": "#2～#10",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6188"
+        ]
+      },
+      {
+        "animeId": "anime_24043",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2021,
+        "episodes": "#11",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6188"
+        ]
+      }
+    ]
   },
   "amq_77999": {
     "title": {
@@ -1356,7 +2589,18 @@
       "aliases": [
         "Fatal"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_28810",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2024,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/7092"
+        ]
+      }
+    ]
   },
   "amq_34405": {
     "title": {
@@ -1372,7 +2616,18 @@
       "aliases": [
         "Nufutto Teekyuu Potlatch"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_15582",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2013,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3171"
+        ]
+      }
+    ]
   },
   "amq_23142": {
     "title": {
@@ -1396,7 +2651,16 @@
       "aliases": [
         "Pucchimiku Parchy Ni!"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_23993",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2021,
+        "note": "当前为Merm4id演唱版本；具体使用集数及片尾署名待核验。"
+      }
+    ]
   },
   "amq_23225": {
     "title": {
@@ -1412,7 +2676,38 @@
       "aliases": [
         "Bokura wa Ima no Naka de"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_14062",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2013,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2844"
+        ]
+      },
+      {
+        "animeId": "anime_15812",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2014,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3331"
+        ]
+      },
+      {
+        "animeId": "anime_15812",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2014,
+        "episodes": "#12",
+        "note": "第1期OP在第2期作为特殊片尾使用。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3331"
+        ]
+      }
+    ]
   },
   "amq_7845": {
     "title": {
@@ -1436,7 +2731,18 @@
       "aliases": [
         "Shoukei to Shikabane no Michi"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_21812",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2019,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5329"
+        ]
+      }
+    ]
   },
   "amq_57547": {
     "title": {
@@ -1444,7 +2750,19 @@
       "aliases": [
         "Kitto Seishun ga Kikoeru"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_14062",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2013,
+        "episodes": "#2～#13",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2844"
+        ]
+      }
+    ]
   },
   "amq_7691": {
     "title": {
@@ -1452,7 +2770,32 @@
       "aliases": [
         "Ichiban no Takaramono"
       ]
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_10885",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2010,
+        "episodes": "#10",
+        "note": "ユイ（LiSA）演唱版本；第13话karuta版是另一录音。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1896"
+        ]
+      },
+      {
+        "animeId": "anime_10885",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2010,
+        "episodes": "#10",
+        "note": "ユイ（LiSA）演唱版本；第13话karuta版是另一录音。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1896"
+        ]
+      }
+    ],
+    "versionLabel": "Yui ver."
   },
   "amq_18318": {
     "title": {
@@ -1516,7 +2859,26 @@
       "manualReason": null
     },
     "availableInPool": true,
-    "poolAdmission": "manual"
+    "poolAdmission": "manual",
+    "usages": [
+      {
+        "animeId": "anime_20000",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2017
+      },
+      {
+        "animeId": "anime_20000",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#3",
+        "note": "按片尾位置补记；官方收录说明为插入歌，IN保留。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4692"
+        ]
+      }
+    ]
   },
   "aqours_c8b800d6565a": {
     "rating": {
@@ -1844,13 +3206,61 @@
     "rating": {
       "manualRarity": "SR",
       "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "project_local_lovelive_sunshine",
+        "type": "IM",
+        "number": null,
+        "animeYear": null,
+        "note": "Aqours feat.初音ミク合作单曲《BANZAI! digital trippers》（2022-08-24），附动画PV；企划关联曲，未确认作为电视动画OP、ED或插入曲。",
+        "evidenceUrls": [
+          "https://www.lovelive-anime.jp/uranohoshi/cd.php",
+          "https://www.cdjapan.co.jp/product/LACM-24291",
+          "https://contents.oricon.co.jp/prof/654633/products/1442133/1/"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "aqours",
+      "lovelive-sunshine",
+      "names-reviewed-20261212",
+      "manual-batch-20261212-6-aqours-100",
+      "project-related",
+      "anime-usage-reviewed-20261212"
+    ]
   },
   "aqours_6c382da56984": {
     "rating": {
       "manualRarity": "SR",
       "manualReason": "依据维护者修改的Aqours本轮新增100首-ID歌名与配置稀有度.md同步"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "project_local_lovelive_sunshine",
+        "type": "IM",
+        "number": null,
+        "animeYear": null,
+        "note": "Aqours feat.初音ミク合作单曲《BANZAI! digital trippers》（2022-08-24）收录曲；未确认独立动画PV或电视动画OP、ED、插入曲用途。",
+        "evidenceUrls": [
+          "https://www.lovelive-anime.jp/uranohoshi/cd.php",
+          "https://www.cdjapan.co.jp/product/LACM-24291",
+          "https://contents.oricon.co.jp/prof/654633/products/1442133/1/"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "aqours",
+      "lovelive-sunshine",
+      "names-reviewed-20261212",
+      "manual-batch-20261212-6-aqours-100",
+      "project-related",
+      "anime-usage-reviewed-20261212"
+    ]
   },
   "aqours_32dd6226d2ae": {
     "rating": {
@@ -1903,17 +3313,116 @@
   "imas765_9e587d0ea94c": {
     "rating": {
       "manualRarity": "LR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_15129",
+        "type": "OP",
+        "number": null,
+        "animeYear": 2014,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：765PRO ALLSTARS。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4001",
+          "https://cal.syoboi.jp/tid/2194"
+        ]
+      },
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：765PRO ALLSTARS、天海春香(中村繪里子)、星井美希(長谷川明子)、如月千早(今井麻美)、高槻やよい(仁後真耶子)、萩原雪歩(浅倉杏美)、菊地真(平田宏美)、双海真美(下田麻美)、四条貴音(原由実)、我那覇響(沼倉愛美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194",
+          "https://cal.syoboi.jp/tid/4001"
+        ],
+        "episodes": "#6"
+      },
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "2011动画第13话使用九人演唱版；当前为旧声优阵容REMIX录音。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194",
+          "https://cal.syoboi.jp/tid/4001"
+        ],
+        "episodes": "#13"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "imas765_53fb5403380d": {
     "rating": {
       "manualRarity": "SSR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_15129",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2014,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：765PRO ALLSTARS。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4001",
+          "https://cal.syoboi.jp/tid/2194"
+        ]
+      },
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：765PRO&876PRO ALLSTARS。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194",
+          "https://cal.syoboi.jp/tid/4001"
+        ],
+        "episodes": "#10"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "imas765_25ab0f4fa48b": {
     "rating": {
       "manualRarity": "SSR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：765PRO ALLSTARS。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#13"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "amq_20569": {
     "rating": {
@@ -1923,7 +3432,38 @@
   "imas765_1b87a0a5ef61": {
     "rating": {
       "manualRarity": "SR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "episodes": "#8",
+        "recordingMatch": "different",
+        "note": "动画使用REM@STER-A三浦あずさ／菊地真两人版；当前为三人M@STER VERSION。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ]
+      },
+      {
+        "animeId": "anime_15129",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2014,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：天海春香(中村繪里子)、我那覇響(沼倉愛美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4001"
+        ]
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "amq_20547": {
     "rating": {
@@ -1983,17 +3523,90 @@
   "imas765_f233e3ab5bde": {
     "rating": {
       "manualRarity": "SSR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：菊地真(平田宏美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#8、#26"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "imas765_e491aee466da": {
     "rating": {
       "manualRarity": "SSR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：如月千早(今井麻美)。 动画ED为TV ARRANGE，当前收录为三人M@STER VERSION。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#4"
+      },
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "特别篇使用TV ARRANGE千早独唱；当前为三人M@STER VERSION。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#26",
+        "usageYear": 2012
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "imas765_8464f70e600c": {
     "rating": {
       "manualRarity": "SSR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：星井美希(長谷川明子)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#22"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "imas765_124cd95a75e7": {
     "rating": {
@@ -2008,12 +3621,53 @@
   "imas765_7e06d2a704b9": {
     "rating": {
       "manualRarity": "SSR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "unconfirmed",
+        "note": "动画使用同名曲目，当前收录录音与动画版本的对应关系尚待确认。 动画署名：如月千早(今井麻美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194",
+          "https://shop.columbia.jp/shop/g/gD8471/"
+        ],
+        "episodes": "#13、#26"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "imas765_a13dd45d3cbf": {
     "rating": {
       "manualRarity": "SR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：如月千早(今井麻美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#22"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "imas765_67ca58efa5ec": {
     "rating": {
@@ -2033,12 +3687,52 @@
   "imas765_90e25495b1ed": {
     "rating": {
       "manualRarity": "SR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "unconfirmed",
+        "note": "动画使用同名曲目，当前收录录音与动画版本的对应关系尚待确认。 动画署名：我那覇響(沼倉愛美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#13"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "imas765_d8003e1147a4": {
     "rating": {
       "manualRarity": "SSR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "unconfirmed",
+        "note": "动画使用同名曲目，当前收录录音与动画版本的对应关系尚待确认。 动画署名：星井美希(長谷川明子)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#13"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "imas765_141bf4e64700": {
     "rating": {
@@ -2053,7 +3747,27 @@
   "imas765_7ee581a2f17c": {
     "rating": {
       "manualRarity": "SR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：萩原雪歩(浅倉杏美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#23"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "amq_51836": {
     "rating": {
@@ -2073,12 +3787,53 @@
   "imas765_1c1be1b89528": {
     "rating": {
       "manualRarity": "SR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：765PRO ALLSTARS。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#25"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "imas765_cfef8add4215": {
     "rating": {
       "manualRarity": "SR"
-    }
+    },
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：765PRO ALLSTARS。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#26",
+        "usageYear": 2012
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
   },
   "imas765_1e48f718fe67": {
     "rating": {
@@ -2098,6 +3853,3688 @@
   "imas765_7b00920ac621": {
     "rating": {
       "manualRarity": "SSR"
+    },
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "第20话剧中演唱衔接片尾，TV VERSION含多人声部；当前收录为千早独唱版。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194",
+          "https://shop.columbia.jp/shop/g/gD8551/"
+        ],
+        "episodes": "#20"
+      },
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "第20话剧中演唱衔接片尾，TV VERSION含多人声部；当前收录为千早独唱版。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194",
+          "https://shop.columbia.jp/shop/g/gD8551/"
+        ],
+        "episodes": "#20"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "amq_73733": {
+    "usages": [
+      {
+        "animeId": "anime_25783",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2023,
+        "episodes": "#2～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6676"
+        ]
+      },
+      {
+        "animeId": "anime_25783",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2023,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6676"
+        ]
+      }
+    ]
+  },
+  "amq_9310": {
+    "usages": [
+      {
+        "animeId": "anime_16087",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2014,
+        "episodes": "#2～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3437"
+        ]
+      },
+      {
+        "animeId": "anime_20173",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2018,
+        "episodes": "#6",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4863"
+        ]
+      },
+      {
+        "animeId": "anime_16087",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2014,
+        "episodes": "#1、#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3437"
+        ]
+      }
+    ]
+  },
+  "amq_51101": {
+    "usages": [
+      {
+        "animeId": "anime_21101",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2019,
+        "episodes": "#2～#25",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5253"
+        ]
+      },
+      {
+        "animeId": "anime_21101",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2019,
+        "episodes": "#26",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5253"
+        ]
+      }
+    ]
+  },
+  "amq_19477": {
+    "usages": [
+      {
+        "animeId": "anime_10706",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2009
+      },
+      {
+        "animeId": "anime_10706",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2009,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1730"
+        ]
+      },
+      {
+        "animeId": "anime_10706",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2009,
+        "episodes": "#24",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1730"
+        ]
+      }
+    ]
+  },
+  "amq_71657": {
+    "usages": [
+      {
+        "animeId": "anime_24724",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2022,
+        "episodes": "#2～#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6466"
+        ]
+      },
+      {
+        "animeId": "anime_26855",
+        "type": "ED",
+        "number": 3,
+        "animeYear": 2023
+      },
+      {
+        "animeId": "anime_24724",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2022,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6466"
+        ]
+      }
+    ]
+  },
+  "amq_75023": {
+    "usages": [
+      {
+        "animeId": "anime_25346",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2023,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6724"
+        ],
+        "episodes": "#30～#40、#42～#47"
+      }
+    ]
+  },
+  "amq_23582": {
+    "usages": [
+      {
+        "animeId": "anime_16825",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2015,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3701"
+        ],
+        "episodes": "#13～#19、#21～#24"
+      }
+    ]
+  },
+  "amq_7898": {
+    "usages": [
+      {
+        "animeId": "anime_15743",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2013
+      },
+      {
+        "animeId": "anime_13858",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2012,
+        "episodes": "#2～#14",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2588"
+        ]
+      },
+      {
+        "animeId": "anime_34802",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2025
+      },
+      {
+        "animeId": "anime_13858",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2012,
+        "episodes": "#1、#25",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2588"
+        ]
+      }
+    ]
+  },
+  "amq_8577": {
+    "usages": [
+      {
+        "animeId": "anime_15784",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2014,
+        "episodes": "#2～#8、#10",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3322"
+        ]
+      },
+      {
+        "animeId": "anime_15784",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2014,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3322"
+        ]
+      }
+    ]
+  },
+  "amq_8862": {
+    "usages": [
+      {
+        "animeId": "anime_17360",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2016,
+        "episodes": "#2、#4、#6、#8、#10",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4114"
+        ]
+      },
+      {
+        "animeId": "anime_17360",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2016,
+        "episodes": "#11",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4114"
+        ]
+      }
+    ]
+  },
+  "amq_8370": {
+    "usages": [
+      {
+        "animeId": "anime_13001",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2011,
+        "episodes": "#13～#22",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2259"
+        ]
+      }
+    ]
+  },
+  "amq_7708": {
+    "usages": [
+      {
+        "animeId": "anime_17217",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2016,
+        "episodes": "#2～#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4039"
+        ]
+      },
+      {
+        "animeId": "anime_17217",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2016,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4039"
+        ]
+      }
+    ]
+  },
+  "amq_49896": {
+    "usages": [
+      {
+        "animeId": "anime_20665",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2018,
+        "episodes": "#14～#22、#24",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5049"
+        ]
+      },
+      {
+        "animeId": "anime_20665",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2018,
+        "episodes": "#23",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5049"
+        ]
+      }
+    ]
+  },
+  "amq_48538": {
+    "usages": [
+      {
+        "animeId": "anime_20665",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2018,
+        "episodes": "#2～#13",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5049"
+        ]
+      },
+      {
+        "animeId": "anime_20665",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2018,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5049"
+        ]
+      }
+    ]
+  },
+  "amq_63420": {
+    "usages": [
+      {
+        "animeId": "anime_23749",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2021,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5846"
+        ],
+        "episodes": "#13～#23"
+      },
+      {
+        "animeId": "anime_23749",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2021,
+        "episodes": "#13",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5846"
+        ]
+      }
+    ]
+  },
+  "amq_24460": {
+    "usages": [
+      {
+        "animeId": "anime_18191",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2016,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4350"
+        ]
+      },
+      {
+        "animeId": "anime_18191",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2016,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4350"
+        ]
+      }
+    ]
+  },
+  "amq_24556": {
+    "usages": [
+      {
+        "animeId": "anime_18485",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2017,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4515"
+        ],
+        "episodes": "#14～#26"
+      }
+    ]
+  },
+  "amq_50469": {
+    "usages": [
+      {
+        "animeId": "anime_21282",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2019,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5272"
+        ],
+        "episodes": "#14～#23"
+      },
+      {
+        "animeId": "anime_21282",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2019,
+        "episodes": "#13、#24",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5272"
+        ]
+      }
+    ]
+  },
+  "amq_49277": {
+    "usages": [
+      {
+        "animeId": "anime_21552",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2019,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5159"
+        ]
+      },
+      {
+        "animeId": "anime_21552",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2019,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5159"
+        ]
+      }
+    ]
+  },
+  "amq_24557": {
+    "usages": [
+      {
+        "animeId": "anime_18485",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2017,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4515"
+        ],
+        "episodes": "#27～#38"
+      }
+    ]
+  },
+  "amq_7699": {
+    "usages": [
+      {
+        "animeId": "anime_14445",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2012,
+        "episodes": "#11～#16、#19～#21、#23～#25",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2732"
+        ]
+      },
+      {
+        "animeId": "anime_14445",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2012,
+        "episodes": "#26",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2732"
+        ]
+      }
+    ]
+  },
+  "amq_69335": {
+    "usages": [
+      {
+        "animeId": "anime_24963",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2022,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6382"
+        ]
+      },
+      {
+        "animeId": "anime_32406",
+        "type": "ED",
+        "number": 2,
+        "animeYear": 2025,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/7472"
+        ],
+        "episodes": "#12"
+      }
+    ]
+  },
+  "amq_23355": {
+    "usages": [
+      {
+        "animeId": "anime_16279",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2014
+      },
+      {
+        "animeId": "anime_16583",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2015
+      },
+      {
+        "animeId": "anime_16583",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2015,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3703"
+        ]
+      },
+      {
+        "animeId": "anime_16583",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2015,
+        "episodes": "#7、#8、#11",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3703"
+        ]
+      }
+    ]
+  },
+  "amq_21908": {
+    "usages": [
+      {
+        "animeId": "anime_15118",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2013
+      },
+      {
+        "animeId": "anime_16134",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2014,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3550"
+        ]
+      }
+    ]
+  },
+  "amq_24384": {
+    "usages": [
+      {
+        "animeId": "anime_18142",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2017,
+        "episodes": "#2～#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4506"
+        ]
+      },
+      {
+        "animeId": "anime_23239",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2019
+      },
+      {
+        "animeId": "anime_18142",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4506"
+        ]
+      }
+    ]
+  },
+  "amq_46135": {
+    "usages": [
+      {
+        "animeId": "anime_19819",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2018,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4983"
+        ]
+      }
+    ]
+  },
+  "amq_56098": {
+    "usages": [
+      {
+        "animeId": "anime_21880",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2019,
+        "episodes": "#2～#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5455"
+        ]
+      },
+      {
+        "animeId": "anime_21880",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2019,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5455"
+        ]
+      }
+    ]
+  },
+  "amq_61916": {
+    "usages": [
+      {
+        "animeId": "anime_22005",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2020,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5697"
+        ],
+        "episodes": "#28、#29、#31、#32、#34～#36、#38"
+      },
+      {
+        "animeId": "anime_23779",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2021,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5857"
+        ],
+        "episodes": "#39、#41"
+      }
+    ]
+  },
+  "amq_59632": {
+    "usages": [
+      {
+        "animeId": "anime_23068",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2020,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5635"
+        ]
+      },
+      {
+        "animeId": "anime_23068",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2020,
+        "episodes": "#13",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5635"
+        ]
+      }
+    ]
+  },
+  "amq_24747": {
+    "usages": [
+      {
+        "animeId": "anime_18777",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2017,
+        "episodes": "#2～#4、#6～#9",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4401"
+        ]
+      },
+      {
+        "animeId": "anime_18777",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#10",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4401"
+        ]
+      }
+    ]
+  },
+  "amq_24669": {
+    "usages": [
+      {
+        "animeId": "anime_18692",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2017,
+        "episodes": "#3、#4、#7～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4426"
+        ]
+      },
+      {
+        "animeId": "anime_18692",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#2、#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4426"
+        ]
+      }
+    ]
+  },
+  "amq_61787": {
+    "usages": [
+      {
+        "animeId": "anime_22933",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2020,
+        "episodes": "#2～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5693"
+        ]
+      },
+      {
+        "animeId": "anime_24095",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2022
+      },
+      {
+        "animeId": "anime_22933",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2020,
+        "episodes": "#1、#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5693"
+        ]
+      }
+    ]
+  },
+  "amq_20020": {
+    "usages": [
+      {
+        "animeId": "anime_11571",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2010,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2040"
+        ]
+      },
+      {
+        "animeId": "anime_12375",
+        "type": "ED",
+        "number": 2,
+        "animeYear": 2011,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2139"
+        ]
+      },
+      {
+        "animeId": "anime_15334",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2013,
+        "episodes": "#1",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3027"
+        ]
+      }
+    ]
+  },
+  "amq_9286": {
+    "usages": [
+      {
+        "animeId": "anime_12368",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2011,
+        "episodes": "#1～#10",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2156"
+        ]
+      },
+      {
+        "animeId": "anime_12368",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "episodes": "#11",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2156"
+        ]
+      }
+    ]
+  },
+  "amq_49154": {
+    "usages": [
+      {
+        "animeId": "anime_19826",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2019,
+        "episodes": "#2～#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5149"
+        ]
+      },
+      {
+        "animeId": "anime_19826",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2019,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5149"
+        ]
+      },
+      {
+        "animeId": "anime_19826",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2019,
+        "episodes": "#20",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5149"
+        ]
+      }
+    ]
+  },
+  "amq_38359": {
+    "usages": [
+      {
+        "animeId": "anime_20356",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2018,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4916"
+        ],
+        "episodes": "#39～#51"
+      }
+    ]
+  },
+  "amq_23804": {
+    "usages": [
+      {
+        "animeId": "anime_17123",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2016,
+        "episodes": "#2～#9",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4016"
+        ]
+      },
+      {
+        "animeId": "anime_17123",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2016,
+        "episodes": "#10",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4016"
+        ]
+      }
+    ]
+  },
+  "amq_23048": {
+    "usages": [
+      {
+        "animeId": "anime_16167",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2014,
+        "episodes": "#2～#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3542"
+        ]
+      },
+      {
+        "animeId": "anime_16167",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2014,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3542"
+        ]
+      }
+    ]
+  },
+  "amq_62084": {
+    "usages": [
+      {
+        "animeId": "anime_22005",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2020,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5697"
+        ],
+        "episodes": "#30、#33"
+      },
+      {
+        "animeId": "anime_23779",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2021,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5857"
+        ],
+        "episodes": "#40、#41"
+      },
+      {
+        "animeId": "anime_22005",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2020,
+        "episodes": "#27",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5697"
+        ]
+      }
+    ]
+  },
+  "amq_45724": {
+    "usages": [
+      {
+        "animeId": "anime_20356",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2018,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4916"
+        ],
+        "episodes": "#52～"
+      }
+    ]
+  },
+  "amq_23455": {
+    "usages": [
+      {
+        "animeId": "anime_16681",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2017,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4495"
+        ]
+      }
+    ]
+  },
+  "amq_81774": {
+    "usages": [
+      {
+        "animeId": "anime_33628",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2026,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/7629"
+        ]
+      }
+    ]
+  },
+  "amq_80002": {
+    "usages": [
+      {
+        "animeId": "anime_32406",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2025,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/7472"
+        ]
+      }
+    ]
+  },
+  "amq_71495": {
+    "usages": [
+      {
+        "animeId": "anime_25920",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2022,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6451"
+        ],
+        "episodes": "#13～#17、#19～#25"
+      }
+    ]
+  },
+  "amq_8369": {
+    "usages": [
+      {
+        "animeId": "anime_13001",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2011,
+        "episodes": "#2～#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2259"
+        ]
+      }
+    ]
+  },
+  "amq_8544": {
+    "usages": [
+      {
+        "animeId": "anime_14122",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2012,
+        "episodes": "#14～#17、#20～#23",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2500"
+        ]
+      },
+      {
+        "animeId": "anime_14122",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2012,
+        "episodes": "#25",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2500"
+        ]
+      }
+    ]
+  },
+  "amq_19478": {
+    "usages": [
+      {
+        "animeId": "anime_10706",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2009
+      },
+      {
+        "animeId": "anime_14853",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2013,
+        "episodes": "#24",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2937"
+        ]
+      },
+      {
+        "animeId": "anime_10706",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2009,
+        "episodes": "#24",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1730"
+        ]
+      }
+    ]
+  },
+  "amq_47598": {
+    "usages": [
+      {
+        "animeId": "anime_21131",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2018,
+        "episodes": "#2～#21",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5030"
+        ]
+      },
+      {
+        "animeId": "anime_21131",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2018,
+        "episodes": "#3",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5030"
+        ]
+      }
+    ]
+  },
+  "amq_21798": {
+    "usages": [
+      {
+        "animeId": "anime_15002",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2013,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3175"
+        ],
+        "episodes": "#26～#38"
+      }
+    ]
+  },
+  "amq_46181": {
+    "usages": [
+      {
+        "animeId": "anime_20369",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2018,
+        "episodes": "#2～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5046"
+        ]
+      },
+      {
+        "animeId": "anime_26726",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2023
+      },
+      {
+        "animeId": "anime_25050",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2023
+      },
+      {
+        "animeId": "anime_20369",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2018,
+        "episodes": "#1、#12、#3",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5046"
+        ]
+      }
+    ]
+  },
+  "amq_53144": {
+    "usages": [
+      {
+        "animeId": "anime_21703",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2019,
+        "episodes": "#2～#13",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5361"
+        ]
+      },
+      {
+        "animeId": "anime_21703",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2019,
+        "episodes": "#23",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5361"
+        ]
+      }
+    ]
+  },
+  "amq_70617": {
+    "usages": [
+      {
+        "animeId": "anime_24364",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2022
+      },
+      {
+        "animeId": "anime_24364",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2022,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6391"
+        ]
+      }
+    ]
+  },
+  "amq_23862": {
+    "usages": [
+      {
+        "animeId": "anime_17329",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2015,
+        "episodes": "#2～#13",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3932"
+        ]
+      },
+      {
+        "animeId": "anime_37373",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2025
+      },
+      {
+        "animeId": "anime_17329",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2015,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3932"
+        ]
+      }
+    ]
+  },
+  "amq_8619": {
+    "usages": [
+      {
+        "animeId": "anime_16595",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2016,
+        "episodes": "#2～#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4117"
+        ]
+      },
+      {
+        "animeId": "anime_18964",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2016
+      },
+      {
+        "animeId": "anime_21512",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2019
+      },
+      {
+        "animeId": "anime_16595",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2016,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4117"
+        ]
+      }
+    ]
+  },
+  "amq_71627": {
+    "usages": [
+      {
+        "animeId": "anime_24085",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2022,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6452"
+        ]
+      },
+      {
+        "animeId": "anime_27193",
+        "type": "ED",
+        "number": 3,
+        "animeYear": 2023,
+        "episodes": "#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6833"
+        ]
+      }
+    ]
+  },
+  "amq_20296": {
+    "usages": [
+      {
+        "animeId": "anime_12120",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "episodes": "#3～#8、#11(Blu-ray/DVDのみ)",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2077"
+        ],
+        "note": "用途编号存在版本统计差异，按曲名及具体版本识别。"
+      },
+      {
+        "animeId": "anime_12120",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "episodes": "#1、#2、#10",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2077"
+        ]
+      }
+    ]
+  },
+  "amq_65890": {
+    "usages": [
+      {
+        "animeId": "anime_23847",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2021,
+        "episodes": "#2～#24",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5939"
+        ]
+      },
+      {
+        "animeId": "anime_23847",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2021,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5939"
+        ]
+      }
+    ]
+  },
+  "amq_8076": {
+    "usages": [
+      {
+        "animeId": "anime_15336",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2013,
+        "episodes": "#16、#17、#19～#23",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3160"
+        ]
+      },
+      {
+        "animeId": "anime_23879",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2014
+      },
+      {
+        "animeId": "anime_15336",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2013,
+        "episodes": "#24",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3160"
+        ]
+      }
+    ]
+  },
+  "amq_65911": {
+    "usages": [
+      {
+        "animeId": "anime_23089",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2021
+      },
+      {
+        "animeId": "anime_24481",
+        "type": "ED",
+        "number": 2,
+        "animeYear": 2021
+      },
+      {
+        "animeId": "anime_23089",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2021,
+        "episodes": "#9",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5973"
+        ]
+      },
+      {
+        "animeId": "anime_24481",
+        "type": "OP",
+        "number": null,
+        "animeYear": 2021,
+        "episodes": "#23",
+        "note": "最终话特殊片头使用；其他片尾用途保留。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6114"
+        ]
+      }
+    ]
+  },
+  "amq_74125": {
+    "usages": [
+      {
+        "animeId": "anime_26825",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2023,
+        "episodes": "#2～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6720"
+        ]
+      },
+      {
+        "animeId": "anime_26825",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2023,
+        "episodes": "#1、#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6720"
+        ]
+      }
+    ]
+  },
+  "amq_78740": {
+    "usages": [
+      {
+        "animeId": "anime_27619",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2024
+      },
+      {
+        "animeId": "anime_34168",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2025
+      },
+      {
+        "animeId": "anime_27619",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2024,
+        "episodes": "#51",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/7236"
+        ]
+      }
+    ]
+  },
+  "amq_24131": {
+    "usages": [
+      {
+        "animeId": "anime_17832",
+        "type": "OP",
+        "number": 3,
+        "animeYear": 2016,
+        "episodes": "#27～#31、#33～",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4100"
+        ]
+      }
+    ]
+  },
+  "amq_59379": {
+    "usages": [
+      {
+        "animeId": "anime_22924",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2020,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5634"
+        ]
+      },
+      {
+        "animeId": "anime_22924",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2020,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5634"
+        ]
+      }
+    ]
+  },
+  "amq_75193": {
+    "usages": [
+      {
+        "animeId": "anime_26334",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2023,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6776"
+        ],
+        "note": "用途编号存在版本统计差异，按曲名及具体版本识别。"
+      }
+    ]
+  },
+  "amq_21430": {
+    "usages": [
+      {
+        "animeId": "anime_14441",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2012,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2714"
+        ]
+      },
+      {
+        "animeId": "anime_16346",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2013
+      },
+      {
+        "animeId": "anime_14441",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2012,
+        "episodes": "#13",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2714"
+        ]
+      }
+    ]
+  },
+  "amq_14680": {
+    "usages": [
+      {
+        "animeId": "anime_2480",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2005,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/443"
+        ],
+        "usageYear": 2005
+      },
+      {
+        "animeId": "anime_4093",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2005,
+        "usageYear": 2005
+      },
+      {
+        "animeId": "anime_5428",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2005,
+        "usageYear": 2005
+      },
+      {
+        "animeId": "anime_4093",
+        "type": "TM",
+        "number": null,
+        "animeYear": 2005,
+        "usageYear": 2005,
+        "note": "映画主題歌。实际片头／片尾位置另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/493"
+        ]
+      }
+    ]
+  },
+  "amq_20933": {
+    "usages": [
+      {
+        "animeId": "anime_13558",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2012,
+        "episodes": "#2～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2366"
+        ]
+      },
+      {
+        "animeId": "anime_13558",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2012,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2366"
+        ]
+      },
+      {
+        "animeId": "anime_13558",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2012,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2366"
+        ]
+      }
+    ]
+  },
+  "amq_21799": {
+    "usages": [
+      {
+        "animeId": "anime_15002",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2013,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3175"
+        ],
+        "episodes": "#39～#49",
+        "usageYear": 2014
+      },
+      {
+        "animeId": "anime_15002",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2013,
+        "episodes": "#50",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3175"
+        ],
+        "usageYear": 2014
+      }
+    ]
+  },
+  "amq_23452": {
+    "usages": [
+      {
+        "animeId": "anime_16679",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2015,
+        "episodes": "#1～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3803"
+        ]
+      },
+      {
+        "animeId": "anime_16679",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2015,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3803"
+        ]
+      },
+      {
+        "animeId": "anime_syoboi_4008",
+        "type": "ED",
+        "number": 2,
+        "animeYear": 2016,
+        "usageYear": 2016,
+        "episodes": "#24",
+        "note": "第2クール最终集ED，复用2015年歌曲；不以单曲发行年替代此动画使用年。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4008"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_23487": {
+    "usages": [
+      {
+        "animeId": "anime_16731",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2015,
+        "episodes": "#2～#10、#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3802"
+        ]
+      },
+      {
+        "animeId": "anime_16731",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2015,
+        "episodes": "#11",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3802"
+        ]
+      }
+    ]
+  },
+  "amq_24285": {
+    "usages": [
+      {
+        "animeId": "anime_18072",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2016,
+        "episodes": "#2～#5、#8～#10、#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4241"
+        ]
+      },
+      {
+        "animeId": "anime_18918",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2017
+      },
+      {
+        "animeId": "anime_18072",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2016,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4241"
+        ]
+      }
+    ]
+  },
+  "amq_35683": {
+    "usages": [
+      {
+        "animeId": "anime_17360",
+        "type": "ED",
+        "number": 2,
+        "animeYear": 2016,
+        "episodes": "#7",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4114"
+        ]
+      },
+      {
+        "animeId": "anime_23779",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2021,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5857"
+        ],
+        "episodes": "#39"
+      }
+    ]
+  },
+  "amq_55706": {
+    "usages": [
+      {
+        "animeId": "anime_22213",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2019,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5414"
+        ]
+      },
+      {
+        "animeId": "anime_22213",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2019,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5414"
+        ]
+      }
+    ]
+  },
+  "amq_11293": {
+    "usages": [
+      {
+        "animeId": "anime_616",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1996,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2598"
+        ]
+      },
+      {
+        "animeId": "anime_2400",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 1996
+      },
+      {
+        "animeId": "anime_4308",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1997
+      },
+      {
+        "animeId": "anime_616",
+        "type": "ED",
+        "number": null,
+        "animeYear": 1996,
+        "episodes": "#64",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2598"
+        ]
+      }
+    ]
+  },
+  "amq_25069": {
+    "usages": [
+      {
+        "animeId": "anime_19762",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2017,
+        "episodes": "#1～#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4697"
+        ]
+      },
+      {
+        "animeId": "anime_19762",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4697"
+        ]
+      }
+    ]
+  },
+  "amq_77593": {
+    "usages": [
+      {
+        "animeId": "anime_25730",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2024,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6998"
+        ]
+      },
+      {
+        "animeId": "anime_25730",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2024,
+        "episodes": "#11",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6998"
+        ]
+      }
+    ]
+  },
+  "amq_7858": {
+    "usages": [
+      {
+        "animeId": "anime_18943",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2017,
+        "episodes": "#2～#11、#13",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4528"
+        ]
+      },
+      {
+        "animeId": "anime_18943",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#1、#22",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4528"
+        ]
+      }
+    ]
+  },
+  "amq_79134": {
+    "usages": [
+      {
+        "animeId": "anime_28262",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2025,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/7276"
+        ]
+      },
+      {
+        "animeId": "anime_28262",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2025,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/7276"
+        ]
+      }
+    ]
+  },
+  "amq_58339": {
+    "usages": [
+      {
+        "animeId": "anime_22265",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2019,
+        "episodes": "#78～#88",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5465"
+        ]
+      },
+      {
+        "animeId": "anime_23572",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2020
+      }
+    ]
+  },
+  "amq_16582": {
+    "usages": [
+      {
+        "animeId": "anime_5394",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2006,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/663"
+        ],
+        "episodes": "#1～#14",
+        "usageYear": 2006
+      }
+    ]
+  },
+  "amq_22540": {
+    "usages": [
+      {
+        "animeId": "anime_15799",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2014,
+        "episodes": "#176～#188",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3385"
+        ]
+      },
+      {
+        "animeId": "anime_15799",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2014,
+        "episodes": "#277",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3385"
+        ]
+      }
+    ]
+  },
+  "amq_23686": {
+    "usages": [
+      {
+        "animeId": "anime_16917",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2016,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4218"
+        ]
+      },
+      {
+        "animeId": "anime_20461",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2018
+      },
+      {
+        "animeId": "anime_16917",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2016,
+        "episodes": "#13",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4218"
+        ]
+      }
+    ]
+  },
+  "amq_50808": {
+    "usages": [
+      {
+        "animeId": "anime_21131",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2018,
+        "episodes": "#22～#38",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5030"
+        ]
+      },
+      {
+        "animeId": "anime_21131",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2018,
+        "episodes": "#3",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5030"
+        ]
+      }
+    ]
+  },
+  "amq_70217": {
+    "usages": [
+      {
+        "animeId": "anime_24715",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2022,
+        "episodes": "#2～#10、#12",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6379"
+        ]
+      },
+      {
+        "animeId": "anime_24715",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2022,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6379"
+        ]
+      }
+    ]
+  },
+  "amq_8994": {
+    "usages": [
+      {
+        "animeId": "anime_15812",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2014,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3331"
+        ],
+        "episodes": "#2～#8、#10、#11"
+      }
+    ]
+  },
+  "amq_23266": {
+    "usages": [
+      {
+        "animeId": "anime_16340",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2015,
+        "episodes": "#2～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3720"
+        ]
+      },
+      {
+        "animeId": "anime_16340",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2015,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3720"
+        ]
+      },
+      {
+        "animeId": "anime_16340",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2015,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3720"
+        ]
+      }
+    ]
+  },
+  "amq_23378": {
+    "usages": [
+      {
+        "animeId": "anime_16603",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2015,
+        "episodes": "#1～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3805"
+        ]
+      },
+      {
+        "animeId": "anime_16603",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2015,
+        "episodes": "#12",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3805"
+        ]
+      }
+    ]
+  },
+  "amq_33632": {
+    "usages": [
+      {
+        "animeId": "anime_19614",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2017,
+        "episodes": "#2～#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4696"
+        ]
+      },
+      {
+        "animeId": "anime_19614",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4696"
+        ]
+      }
+    ]
+  },
+  "amq_64419": {
+    "usages": [
+      {
+        "animeId": "anime_23749",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2021,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5846"
+        ],
+        "episodes": "#14～#23"
+      },
+      {
+        "animeId": "anime_23749",
+        "type": "OP",
+        "number": null,
+        "animeYear": 2021,
+        "episodes": "#24",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5846"
+        ]
+      }
+    ]
+  },
+  "amq_24203": {
+    "usages": [
+      {
+        "animeId": "anime_17985",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2016
+      },
+      {
+        "animeId": "anime_17985",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2016,
+        "episodes": "#1",
+        "note": "按片尾位置补记；官方收录说明为插入歌，IN保留。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4199"
+        ]
+      }
+    ]
+  },
+  "amq_24204": {
+    "usages": [
+      {
+        "animeId": "anime_17985",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2016
+      },
+      {
+        "animeId": "anime_17985",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2016,
+        "episodes": "#9",
+        "note": "按片尾位置补记；官方收录说明为插入歌，IN保留。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4199"
+        ]
+      }
+    ]
+  },
+  "amq_24205": {
+    "usages": [
+      {
+        "animeId": "anime_17985",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2016
+      },
+      {
+        "animeId": "anime_17985",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2016,
+        "episodes": "#13",
+        "note": "按片尾位置补记；官方收录说明为插入歌，IN保留。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4199"
+        ]
+      }
+    ]
+  },
+  "amq_34008": {
+    "usages": [
+      {
+        "animeId": "anime_20000",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2017
+      },
+      {
+        "animeId": "anime_20000",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#6",
+        "note": "按片尾位置补记；官方收录说明为插入歌，IN保留。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4692"
+        ]
+      }
+    ]
+  },
+  "amq_36504": {
+    "usages": [
+      {
+        "animeId": "anime_20000",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2017
+      },
+      {
+        "animeId": "anime_20000",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#12",
+        "note": "按片尾位置补记；官方收录说明为插入歌，IN保留。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4692"
+        ]
+      }
+    ]
+  },
+  "amq_36505": {
+    "usages": [
+      {
+        "animeId": "anime_20000",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2017
+      },
+      {
+        "animeId": "anime_20000",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#13",
+        "note": "按片尾位置补记；官方收录说明为插入歌，IN保留。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4692"
+        ]
+      }
+    ]
+  },
+  "amq_34002": {
+    "usages": [
+      {
+        "animeId": "anime_20000",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2017,
+        "episodes": "#1、#2、#4、#5、#7、#8、#10、#11",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4692"
+        ]
+      }
+    ]
+  },
+  "imas765_984e6d1dd4e4": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：天海春香(中村繪里子)、星井美希(長谷川明子)、如月千早(今井麻美)、双海亜美／双海真美(下田麻美)、四条貴音(原由実)、我那覇響(沼倉愛美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#14"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "imas765_901bfe852a43": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：765PRO ALLSTARS。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#10"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "imas765_165aa6ed1d28": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：秋月律子(若林直美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#18"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "imas765_9deef2626673": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：水瀬伊織(釘宮理恵)、高槻やよい(仁後真耶子)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#2"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "imas765_34c43c70b709": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：高槻やよい(仁後真耶子)、如月千早(今井麻美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#7"
+      },
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "特别篇使用如月千早演唱版；当前收录为三人M@STER VERSION。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#26",
+        "usageYear": 2012
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "imas765_f76260c7dd97": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：萩原雪歩(浅倉杏美)、菊地真(平田宏美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#3"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "imas765_a9ffa93cdc60": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：天海春香(中村繪里子)、如月千早(今井麻美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#13"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "imas765_5d1cbc5aa099": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "unconfirmed",
+        "note": "动画使用同名曲目，当前收录录音与动画版本的对应关系尚待确认。 动画署名：水瀬伊織(釘宮理恵)、高槻やよい(仁後真耶子)、双海亜美／双海真美(下田麻美)、星井美希(長谷川明子)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#2、#13"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "imas765_8aeab9f9d322": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：双海真美(下田麻美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#13"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "amq_20567": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": 19,
+        "animeYear": 2011,
+        "episodes": "#19",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ]
+      },
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "episodes": "#26",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ]
+      }
+    ]
+  },
+  "imas765_e21f1b6a32d8": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用instrumental无声演奏版；当前收录为雪歩／貴音有声版本。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#23"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "imas765_a2fc14cf3366": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：高槻やよい(仁後真耶子)、萩原雪歩(浅倉杏美)、菊地真(平田宏美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#24"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "imas765_216d75c2fbbe": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：萩原雪歩(浅倉杏美)、菊地真(平田宏美)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#13"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "imas765_d55cbdcc07f9": {
+    "usages": [
+      {
+        "animeId": "anime_12436",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2011,
+        "recordingMatch": "different",
+        "note": "动画使用另一演唱／编曲版本；此条是曲目关联，当前收录录音保留。 动画署名：765PRO ALLSTARS。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/2194"
+        ],
+        "episodes": "#24"
+      },
+      {
+        "animeId": "project_local_765pro",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "million_2a515fd8f11d": {
+    "usages": [
+      {
+        "animeId": "anime_23511",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2023,
+        "recordingMatch": "different",
+        "note": "动画使用豊川風花・望月杏奈・横山奈緒三人版；当前收录为包含水瀬伊織的LTP05四人版。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6836"
+        ],
+        "episodes": "#12"
+      },
+      {
+        "animeId": "project_local_millionlive",
+        "type": "IM",
+        "number": null,
+        "animeYear": null
+      }
+    ]
+  },
+  "amq_75608": {
+    "usages": [
+      {
+        "animeId": "anime_23511",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2023,
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6836"
+        ]
+      },
+      {
+        "animeId": "anime_23511",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2023,
+        "episodes": "#1",
+        "note": "特殊集数使用；常规主题曲用途另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6836"
+        ]
+      }
+    ],
+    "rating": {
+      "manualRarity": "SSR"
     }
+  },
+  "amq_76109": {
+    "usages": [
+      {
+        "animeId": "anime_23511",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2023
+      },
+      {
+        "animeId": "anime_23511",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2023,
+        "episodes": "#7",
+        "note": "该集剧中歌曲衔接片尾；插入歌用途保留。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6836"
+        ]
+      }
+    ]
+  },
+  "amq_76105": {
+    "usages": [
+      {
+        "animeId": "anime_23511",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2023
+      },
+      {
+        "animeId": "anime_23511",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2023,
+        "episodes": "#8",
+        "note": "该集剧中歌曲衔接片尾；插入歌用途保留。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/6836"
+        ]
+      }
+    ]
+  },
+  "amq_24378": {
+    "usages": [
+      {
+        "animeId": "anime_18141",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2017
+      },
+      {
+        "animeId": "anime_18141",
+        "type": "TM",
+        "number": null,
+        "animeYear": 2017,
+        "note": "映画主題歌。实际片头／片尾位置另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4412"
+        ]
+      }
+    ]
+  },
+  "amq_11567": {
+    "usages": [
+      {
+        "animeId": "anime_738",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 1996
+      },
+      {
+        "animeId": "anime_738",
+        "type": "TM",
+        "number": null,
+        "animeYear": 1996,
+        "note": "映画主題歌。片尾使用位置另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/1495"
+        ]
+      }
+    ]
+  },
+  "amq_8941": {
+    "usages": [
+      {
+        "animeId": "anime_18171",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2016
+      },
+      {
+        "animeId": "anime_18171",
+        "type": "TM",
+        "number": null,
+        "animeYear": 2016,
+        "note": "映画主題歌。实际片头／片尾位置另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4276"
+        ]
+      }
+    ]
+  },
+  "amq_81403": {
+    "usages": [
+      {
+        "animeId": "anime_31068",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2025
+      },
+      {
+        "animeId": "anime_31068",
+        "type": "TM",
+        "number": null,
+        "animeYear": 2025,
+        "note": "映画主題歌。实际片头／片尾位置另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/7562"
+        ]
+      }
+    ]
+  },
+  "amq_25036": {
+    "usages": [
+      {
+        "animeId": "anime_19481",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2017
+      },
+      {
+        "animeId": "anime_19481",
+        "type": "TM",
+        "number": null,
+        "animeYear": 2017,
+        "note": "映画主題歌。实际片头／片尾位置另列。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/5270"
+        ]
+      }
+    ]
+  },
+  "million_561fc375aca7": {
+    "rating": {
+      "manualRarity": "SR"
+    }
+  },
+  "million_a5c012c7e2f3": {
+    "rating": {
+      "manualRarity": "SR"
+    }
+  },
+  "million_026760d5b3dd": {
+    "rating": {
+      "manualRarity": "SR"
+    }
+  },
+  "million_6316f159ed54": {
+    "rating": {
+      "manualRarity": "SR"
+    }
+  },
+  "million_14b4ffa38bbb": {
+    "rating": {
+      "manualRarity": "SR"
+    }
+  },
+  "amq_7930": {
+    "usages": [
+      {
+        "animeId": "anime_10196",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2009,
+        "note": "演唱：八九寺真宵(CV.加藤英美里)。",
+        "evidenceUrls": [
+          "https://www.monogatari-series.com/utamonogatari/"
+        ]
+      },
+      {
+        "animeId": "anime_17938",
+        "type": "OP",
+        "number": 3,
+        "animeYear": 2016,
+        "episodes": "#3",
+        "usageYear": 2016,
+        "note": "复用《化物語》歌曲；演唱：八九寺真宵(CV.加藤英美里)。",
+        "evidenceUrls": [
+          "https://otakotaku.com/ja/anime/view/204/koyomimonogatari"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_70660": {
+    "usages": [
+      {
+        "animeId": "anime_25104",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2022,
+        "evidenceUrls": [
+          "https://www.aniplex.co.jp/lineup/lycoris-recoil_shortmovie/news/detail/?id=60792"
+        ]
+      },
+      {
+        "animeId": "anime_32964",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2025,
+        "episodes": "#6",
+        "usageYear": 2025,
+        "note": "短篇动画主題歌／第6集ED；复用2022年歌曲，不以原单曲发行年替代2025年动画用途。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/7448",
+          "https://k-ani.com/anime/606/episode/6"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_19856": {
+    "usages": [
+      {
+        "animeId": "anime_11262",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2010,
+        "episodes": "#1～#13",
+        "evidenceUrls": [
+          "https://www.tbs.co.jp/anime/k-on/k-on_tv/disc/cd_2.html",
+          "https://cal.syoboi.jp/tid/1882"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_8318": {
+    "usages": [
+      {
+        "animeId": "anime_6592",
+        "type": "ED",
+        "number": 2,
+        "animeYear": 2006,
+        "episodes": "#20～#36",
+        "usageYear": 2007,
+        "note": "动画开播于2006年，本曲从2007年第20集起使用；第37集无ED。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/945"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_12521": {
+    "usages": [
+      {
+        "animeId": "anime_1158",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1988,
+        "note": "主出处：1988年起电视动画OP，演唱ドリーミング。后续单曲／专辑再版日期不是动画首次使用年份。",
+        "evidenceUrls": [
+          "https://kotobank.jp/word/あんぱんまんのまーち-2781908"
+        ]
+      },
+      {
+        "animeId": "anime_2516",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1995
+      },
+      {
+        "animeId": "anime_2517",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1996
+      },
+      {
+        "animeId": "anime_2519",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1998
+      },
+      {
+        "animeId": "anime_2522",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2001
+      },
+      {
+        "animeId": "anime_2658",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2003
+      },
+      {
+        "animeId": "anime_6689",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2005
+      },
+      {
+        "animeId": "anime_7839",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1990
+      },
+      {
+        "animeId": "anime_8289",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2006
+      },
+      {
+        "animeId": "anime_8337",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2004
+      },
+      {
+        "animeId": "anime_20523",
+        "type": "IN",
+        "number": null,
+        "animeYear": 1992
+      },
+      {
+        "animeId": "anime_11574",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1992
+      },
+      {
+        "animeId": "anime_2518",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1997
+      },
+      {
+        "animeId": "anime_11575",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1993
+      },
+      {
+        "animeId": "anime_2521",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2000
+      },
+      {
+        "animeId": "anime_11576",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2002
+      },
+      {
+        "animeId": "anime_8270",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2007
+      },
+      {
+        "animeId": "anime_2515",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1994
+      },
+      {
+        "animeId": "anime_12388",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1990
+      },
+      {
+        "animeId": "anime_11572",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1989
+      },
+      {
+        "animeId": "anime_15851",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2014
+      },
+      {
+        "animeId": "anime_11573",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1991
+      },
+      {
+        "animeId": "anime_20524",
+        "type": "IN",
+        "number": null,
+        "animeYear": 1995
+      },
+      {
+        "animeId": "anime_10164",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2008
+      },
+      {
+        "animeId": "anime_15123",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2013
+      },
+      {
+        "animeId": "anime_10841",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2009
+      },
+      {
+        "animeId": "anime_12839",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2011
+      },
+      {
+        "animeId": "anime_2520",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1999
+      },
+      {
+        "animeId": "anime_11577",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2010
+      },
+      {
+        "animeId": "anime_25114",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2022
+      },
+      {
+        "animeId": "anime_23118",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2019
+      },
+      {
+        "animeId": "anime_19589",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2017
+      },
+      {
+        "animeId": "anime_17585",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2015
+      },
+      {
+        "animeId": "anime_23772",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2021
+      },
+      {
+        "animeId": "anime_18452",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2016
+      },
+      {
+        "animeId": "anime_20503",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2018
+      },
+      {
+        "animeId": "anime_14105",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2012
+      },
+      {
+        "animeId": "anime_26829",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2023
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_22255": {
+    "usages": [
+      {
+        "animeId": "anime_15548",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2013,
+        "episodes": "#13～#24",
+        "usageYear": 2014,
+        "note": "第2クールOP；动画开播年2013，实际使用年2014。",
+        "evidenceUrls": [
+          "https://horie-yui.com/discography/single.html"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_25056": {
+    "usages": [
+      {
+        "animeId": "anime_19665",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2018,
+        "evidenceUrls": [
+          "https://tv.violet-evergarden.jp/music/"
+        ]
+      },
+      {
+        "animeId": "anime_21959",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2018
+      },
+      {
+        "animeId": "anime_22376",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2020,
+        "usageYear": 2020,
+        "note": "剧场版插入曲，复用2018年发行歌曲；以2020年剧场版用途单独记录。",
+        "evidenceUrls": [
+          "https://violet-evergarden.jp/news/?cat=4&page=3"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_9043": {
+    "usages": [
+      {
+        "animeId": "anime_14954",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2012,
+        "note": "演唱：羽川翼(CV.堀江由衣)；2012年12月31日动画使用，不以2013年影碟发行日期替代。",
+        "evidenceUrls": [
+          "https://www.monogatari-series.com/utamonogatari/",
+          "https://cal.syoboi.jp/tid/2840"
+        ]
+      },
+      {
+        "animeId": "anime_17938",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2016,
+        "episodes": "#1",
+        "usageYear": 2016,
+        "note": "复用《猫物語（黒）》歌曲；演唱：羽川翼(CV.堀江由衣)。",
+        "evidenceUrls": [
+          "https://nobuno88.livedoor.blog/archives/1060266541.html"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_58273": {
+    "usages": [
+      {
+        "animeId": "anime_22549",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2020,
+        "note": "演唱：アインズ(日野聡)、カズマ(福島潤)、スバル(小林裕介)、ターニャ(悠木碧)。",
+        "evidenceUrls": [
+          "https://tower.jp/item/4985139",
+          "https://cal.syoboi.jp/tid/5537"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_73508": {
+    "usages": [
+      {
+        "animeId": "anime_26033",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2022,
+        "usageYear": 2022,
+        "note": "演唱署名：鈴木雅之 feat.高城れに。作品2022年剧场先行上映，2023年电视播出；保留动画OP出处。",
+        "evidenceUrls": [
+          "https://kaguya.love/music/opening.html"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_10316": {
+    "usages": [
+      {
+        "animeId": "anime_270",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 1997,
+        "usageYear": 1999,
+        "episodes": "#83～#118",
+        "note": "电视动画开播于1997年，本曲作为OP2于1999年使用。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/187"
+        ]
+      },
+      {
+        "animeId": "anime_830",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 1999,
+        "evidenceUrls": [
+          "https://www.uta-net.com/song/11937/?target=composer"
+        ]
+      },
+      {
+        "animeId": "anime_1873",
+        "type": "IN",
+        "number": null,
+        "animeYear": 2002,
+        "evidenceUrls": [
+          "https://www.uta-net.com/song/11937/?target=tieup"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_15731": {
+    "usages": [
+      {
+        "animeId": "anime_4114",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2004,
+        "note": "演唱署名：堀江由衣 with UNSCANDAL。",
+        "evidenceUrls": [
+          "https://horie-yui.com/discography/single.html"
+        ]
+      },
+      {
+        "animeId": "anime_5957",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2005,
+        "evidenceUrls": [
+          "https://sp.b-ch.com/titles/853"
+        ]
+      },
+      {
+        "animeId": "anime_9814",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2008,
+        "usageYear": 2008,
+        "note": "三学期OP，复用2004年歌曲；演唱：堀江由衣 with UNSCANDAL。",
+        "evidenceUrls": [
+          "https://www.neowing.co.jp/product/KICM-3174"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_19857": {
+    "usages": [
+      {
+        "animeId": "anime_11262",
+        "type": "OP",
+        "number": 2,
+        "animeYear": 2010,
+        "episodes": "#14～#27",
+        "evidenceUrls": [
+          "https://www.tbs.co.jp/anime/k-on/k-on_tv/disc/cd_3.html",
+          "https://cal.syoboi.jp/tid/1882"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_22700": {
+    "usages": [
+      {
+        "animeId": "anime_15919",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2014,
+        "episodes": "#1～#14",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3427"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_24748": {
+    "usages": [
+      {
+        "animeId": "anime_18777",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2017,
+        "episodes": "#2～#4、#6～#10",
+        "note": "演唱：アクア(雨宮天)、めぐみん(高橋李依)、ダクネス(茅野愛衣)。第5集无ED。",
+        "evidenceUrls": [
+          "https://columbia.jp/konosuba/2nd/release.html",
+          "https://cal.syoboi.jp/tid/4401"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_39785": {
+    "usages": [
+      {
+        "animeId": "anime_18952",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2017,
+        "episodes": "#2、#4～#9",
+        "note": "本条收录リコ(富田美憂)＆レグ(伊瀬茉莉也)两人版；第3集无ED。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4617",
+          "https://ndlsearch.ndl.go.jp/books/R100000002-I028376683"
+        ]
+      },
+      {
+        "animeId": "anime_18952",
+        "type": "ED",
+        "number": null,
+        "animeYear": 2017,
+        "episodes": "#10～#12",
+        "recordingMatch": "different",
+        "note": "此处使用リコ、レグ、ナナチ(井澤詩織)三人版，与本条两人版录音不同。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/4617",
+          "https://ndlsearch.ndl.go.jp/books/R100000002-I028376683"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ],
+    "versionLabel": "リコ＆レグ ver."
+  },
+  "amq_62626": {
+    "usages": [
+      {
+        "animeId": "anime_23362",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2020,
+        "note": "演唱：スヤリス姫(CV.水瀬いのり)。",
+        "evidenceUrls": [
+          "https://www.lantis.jp/title/maoujo/news_1599102000.html"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_67950": {
+    "usages": [
+      {
+        "animeId": "anime_24156",
+        "type": "OP",
+        "number": 1,
+        "animeYear": 2021,
+        "note": "演唱：四谷みこ(CV.雨宮天)。",
+        "evidenceUrls": [
+          "https://mierukochan.jp/music.html"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
+  },
+  "amq_8579": {
+    "usages": [
+      {
+        "animeId": "anime_15784",
+        "type": "ED",
+        "number": 1,
+        "animeYear": 2014,
+        "episodes": "#2～#11",
+        "note": "演唱：白(CV.茅野愛衣)。",
+        "evidenceUrls": [
+          "https://cal.syoboi.jp/tid/3322",
+          "https://www.lisani.jp/0000001204/2/"
+        ]
+      }
+    ],
+    "availableInPool": true,
+    "poolAdmission": "manual",
+    "tags": [
+      "manual-batch-20261212-5-100",
+      "names-reviewed-20261212",
+      "anime-usage-reviewed-20261212"
+    ]
   }
 }

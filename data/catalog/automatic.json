@@ -46692,6 +46692,3254 @@
         "manual-batch-20261212-7-765pro-100",
         "project-related"
       ]
+    },
+    {
+      "id": "million_a4665f00eaea",
+      "displayNo": "ML-001",
+      "title": {
+        "original": "透明なプロローグ",
+        "zhHans": null,
+        "romaji": "Toumei na Prologue",
+        "aliases": [
+          "Toumei na Prologue"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_c3d3d3e8fdd5"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15300-T4",
+          "url": "https://www.lantis.jp/imas/release_LACA-15300.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_b413a72ba8b6",
+      "displayNo": "ML-002",
+      "title": {
+        "original": "トキメキの音符になって",
+        "zhHans": null,
+        "romaji": "Tokimeki no Onpu ni Natte",
+        "aliases": [
+          "Tokimeki no Onpu ni Natte"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_57481be48a7c"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15300-T6",
+          "url": "https://www.lantis.jp/imas/release_LACA-15300.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_054af3fa1d7a",
+      "displayNo": "ML-003",
+      "title": {
+        "original": "Maria Trap",
+        "zhHans": null,
+        "romaji": "Maria Trap",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_e3cfe585ec54"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15300-T8",
+          "url": "https://www.lantis.jp/imas/release_LACA-15300.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_8ede83ac499f",
+      "displayNo": "ML-004",
+      "title": {
+        "original": "Precious Grain",
+        "zhHans": null,
+        "romaji": "Precious Grain",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_a39f185659c7"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15300-T10",
+          "url": "https://www.lantis.jp/imas/release_LACA-15300.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_62d442c88a02",
+      "displayNo": "ML-005",
+      "title": {
+        "original": "Legend Girls!!",
+        "zhHans": null,
+        "romaji": "Legend Girls!!",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_haruka",
+        "artist_local_million_e3cfe585ec54",
+        "artist_local_million_c3d3d3e8fdd5",
+        "artist_local_million_57481be48a7c",
+        "artist_local_million_a39f185659c7"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15300-T12",
+          "url": "https://www.lantis.jp/imas/release_LACA-15300.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_d7fe5ccea9d8",
+      "displayNo": "ML-006",
+      "title": {
+        "original": "アフタースクールパーリータイム",
+        "zhHans": null,
+        "romaji": "After School Party Time",
+        "aliases": [
+          "After School Party Time"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_2697f2d90a85"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15314-T3",
+          "url": "https://www.lantis.jp/imas/release_LACA-15314.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_29e9bb99909e",
+      "displayNo": "ML-007",
+      "title": {
+        "original": "朝焼けのクレッシェンド",
+        "zhHans": null,
+        "romaji": "Asayake no Crescendo",
+        "aliases": [
+          "Asayake no Crescendo"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_6e997c1ce7d5"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15314-T5",
+          "url": "https://www.lantis.jp/imas/release_LACA-15314.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_f32574872826",
+      "displayNo": "ML-008",
+      "title": {
+        "original": "ライアー・ルージュ",
+        "zhHans": null,
+        "romaji": "Liar Rouge",
+        "aliases": [
+          "Liar Rouge"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_cea452f194ee"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15314-T7",
+          "url": "https://www.lantis.jp/imas/release_LACA-15314.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_561fc375aca7",
+      "displayNo": "ML-009",
+      "title": {
+        "original": "Blue Symphony",
+        "zhHans": null,
+        "romaji": "Blue Symphony",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_chihaya",
+        "artist_local_million_cea452f194ee",
+        "artist_local_million_6e997c1ce7d5",
+        "artist_local_million_2697f2d90a85"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15314-T11",
+          "url": "https://www.lantis.jp/imas/release_LACA-15314.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_d486d573ecb4",
+      "displayNo": "ML-010",
+      "title": {
+        "original": "微笑み日和",
+        "zhHans": null,
+        "romaji": "Hohoemi Biyori",
+        "aliases": [
+          "Hohoemi Biyori"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_1418d8893eaa"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15315-T3",
+          "url": "https://www.lantis.jp/imas/release_LACA-15315.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_5d7bac69fc5e",
+      "displayNo": "ML-011",
+      "title": {
+        "original": "POKER POKER",
+        "zhHans": null,
+        "romaji": "POKER POKER",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_c292f5af6ab0"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15315-T5",
+          "url": "https://www.lantis.jp/imas/release_LACA-15315.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_1d9619fbf91b",
+      "displayNo": "ML-012",
+      "title": {
+        "original": "Be My Boy",
+        "zhHans": null,
+        "romaji": "Be My Boy",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_92d8bcac6f5a"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15315-T7",
+          "url": "https://www.lantis.jp/imas/release_LACA-15315.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_2a515fd8f11d",
+      "displayNo": "ML-013",
+      "title": {
+        "original": "Sentimental Venus",
+        "zhHans": null,
+        "romaji": "Sentimental Venus",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_iori",
+        "artist_local_million_1418d8893eaa",
+        "artist_local_million_c292f5af6ab0",
+        "artist_local_million_92d8bcac6f5a"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15315-T11",
+          "url": "https://www.lantis.jp/imas/release_LACA-15315.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_a5c012c7e2f3",
+      "displayNo": "ML-014",
+      "title": {
+        "original": "恋のLesson初級編",
+        "zhHans": null,
+        "romaji": "Koi no Lesson Shokyuuhen",
+        "aliases": [
+          "Koi no Lesson Shokyuuhen"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_8f7a6c665535"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15316-T3",
+          "url": "https://www.lantis.jp/imas/release_LACA-15316.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_0315d36a86c6",
+      "displayNo": "ML-015",
+      "title": {
+        "original": "FIND YOUR WIND！",
+        "zhHans": null,
+        "romaji": "FIND YOUR WIND！",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_72e8edd03e6d"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15316-T5",
+          "url": "https://www.lantis.jp/imas/release_LACA-15316.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_026760d5b3dd",
+      "displayNo": "ML-016",
+      "title": {
+        "original": "流星群",
+        "zhHans": null,
+        "romaji": "Ryuuseigun",
+        "aliases": [
+          "Ryuuseigun"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_6e93255b14ca"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15316-T9",
+          "url": "https://www.lantis.jp/imas/release_LACA-15316.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_6316f159ed54",
+      "displayNo": "ML-017",
+      "title": {
+        "original": "Marionetteは眠らない",
+        "zhHans": null,
+        "romaji": "Marionette wa Nemuranai",
+        "aliases": [
+          "Marionette wa Nemuranai"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_miki",
+        "artist_local_million_8f7a6c665535",
+        "artist_local_million_72e8edd03e6d",
+        "artist_local_million_6e93255b14ca"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15316-T11",
+          "url": "https://www.lantis.jp/imas/release_LACA-15316.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_396e77428c85",
+      "displayNo": "ML-018",
+      "title": {
+        "original": "マイペース☆マイウェイ",
+        "zhHans": null,
+        "romaji": "My Pace My Way",
+        "aliases": [
+          "My Pace My Way"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_177d47cb9c64"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15317-T3",
+          "url": "https://www.lantis.jp/imas/release_LACA-15317.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_f7ee418ce188",
+      "displayNo": "ML-019",
+      "title": {
+        "original": "君想いBirthday",
+        "zhHans": null,
+        "romaji": "Kimi Omoi Birthday",
+        "aliases": [
+          "Kimi Omoi Birthday"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_401de2c40e3a"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15317-T5",
+          "url": "https://www.lantis.jp/imas/release_LACA-15317.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_b518cbe7a800",
+      "displayNo": "ML-020",
+      "title": {
+        "original": "ちいさな恋の足音",
+        "zhHans": null,
+        "romaji": "Chiisana Koi no Ashioto",
+        "aliases": [
+          "Chiisana Koi no Ashioto"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_b3033ee60c7d"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15317-T7",
+          "url": "https://www.lantis.jp/imas/release_LACA-15317.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_7c95a3033753",
+      "displayNo": "ML-021",
+      "title": {
+        "original": "カワラナイモノ",
+        "zhHans": null,
+        "romaji": "Kawaranai Mono",
+        "aliases": [
+          "Kawaranai Mono"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_azusa",
+        "artist_local_million_b3033ee60c7d",
+        "artist_local_million_401de2c40e3a",
+        "artist_local_million_177d47cb9c64"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15317-T11",
+          "url": "https://www.lantis.jp/imas/release_LACA-15317.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_52767a42761e",
+      "displayNo": "ML-022",
+      "title": {
+        "original": "ホップ♪ステップ♪レインボウ♪",
+        "zhHans": null,
+        "romaji": "Hop Step Rainbow",
+        "aliases": [
+          "Hop Step Rainbow"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_eb3d95df81e2"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15318-T3",
+          "url": "https://www.lantis.jp/imas/release_LACA-15318.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_7bbc4d8bd4c8",
+      "displayNo": "ML-023",
+      "title": {
+        "original": "グッデイ・サンシャイン！",
+        "zhHans": null,
+        "romaji": "Good Day Sunshine!",
+        "aliases": [
+          "Good Day Sunshine!"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_3470711e9f00"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15318-T5",
+          "url": "https://www.lantis.jp/imas/release_LACA-15318.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_ca2a0a60d0a8",
+      "displayNo": "ML-024",
+      "title": {
+        "original": "オリジナル声になって",
+        "zhHans": null,
+        "romaji": "Original Koe ni Natte",
+        "aliases": [
+          "Original Koe ni Natte"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_22b37ba01691"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15318-T7",
+          "url": "https://www.lantis.jp/imas/release_LACA-15318.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_a1c2979671c0",
+      "displayNo": "ML-025",
+      "title": {
+        "original": "Good-Sleep, Baby♡",
+        "zhHans": null,
+        "romaji": "Good-Sleep, Baby♡",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_yayoi",
+        "artist_local_million_eb3d95df81e2",
+        "artist_local_million_3470711e9f00",
+        "artist_local_million_22b37ba01691"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15318-T11",
+          "url": "https://www.lantis.jp/imas/release_LACA-15318.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_428078c85dd1",
+      "displayNo": "ML-026",
+      "title": {
+        "original": "Helloコンチェルト",
+        "zhHans": null,
+        "romaji": "Hello Concerto",
+        "aliases": [
+          "Hello Concerto"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_ritsuko",
+        "artist_local_million_2cc643cae9c7",
+        "artist_local_million_09eb42a001fd",
+        "artist_local_million_826f7e643e8a"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15319-T3",
+          "url": "https://www.lantis.jp/imas/release_LACA-15319.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_3b9bed5619e5",
+      "displayNo": "ML-027",
+      "title": {
+        "original": "スマイルいちばん",
+        "zhHans": null,
+        "romaji": "Smile Ichiban",
+        "aliases": [
+          "Smile Ichiban"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_09eb42a001fd"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15319-T5",
+          "url": "https://www.lantis.jp/imas/release_LACA-15319.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_976cfbe2f019",
+      "displayNo": "ML-028",
+      "title": {
+        "original": "あのね、聞いてほしいことがあるんだ",
+        "zhHans": null,
+        "romaji": "Anone, Kiite Hoshii Koto ga Arunda",
+        "aliases": [
+          "Anone, Kiite Hoshii Koto ga Arunda"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_2cc643cae9c7"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15319-T7",
+          "url": "https://www.lantis.jp/imas/release_LACA-15319.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_76425",
+      "displayNo": "076425",
+      "title": {
+        "original": "チョー↑元気Show☆アイドルch@ng!",
+        "zhHans": null,
+        "romaji": "Cho↑Genki Show☆Idol ch@ng!",
+        "aliases": [
+          "Cho↑Genki Show☆Idol ch@ng!"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_826f7e643e8a"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "歌名及演唱阵容匹配的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 33,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15319-T9",
+          "url": "https://www.lantis.jp/imas/release_LACA-15319.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "33532",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50"
+      ]
+    },
+    {
+      "id": "amq_76426",
+      "displayNo": "076426",
+      "title": {
+        "original": "フェスタ・イルミネーション",
+        "zhHans": null,
+        "romaji": "Festa Illumination",
+        "aliases": [
+          "Festa Illumination"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_46c80e0f6407"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "歌名及演唱阵容匹配的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 29,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15320-T3",
+          "url": "https://www.lantis.jp/imas/release_LACA-15320.html",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "33533",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50"
+      ]
+    },
+    {
+      "id": "million_275f3c5af595",
+      "displayNo": "ML-031",
+      "title": {
+        "original": "ココロ☆エクササイズ",
+        "zhHans": null,
+        "romaji": "Kokoro Exercise",
+        "aliases": [
+          "Kokoro Exercise"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_75bd19eb5994"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15320-T5",
+          "url": "https://www.lantis.jp/imas/release_LACA-15320.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_2f96a132cb51",
+      "displayNo": "ML-032",
+      "title": {
+        "original": "ハッピ～ エフェクト！",
+        "zhHans": null,
+        "romaji": "Happy Effect!",
+        "aliases": [
+          "Happy Effect!"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_d816e716eb7f"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15320-T7",
+          "url": "https://www.lantis.jp/imas/release_LACA-15320.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_4b192f8252d2",
+      "displayNo": "ML-033",
+      "title": {
+        "original": "瞳の中のシリウス",
+        "zhHans": null,
+        "romaji": "Hitomi no Naka no Sirius",
+        "aliases": [
+          "Hitomi no Naka no Sirius"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_takane",
+        "artist_local_million_75bd19eb5994",
+        "artist_local_million_46c80e0f6407",
+        "artist_local_million_d816e716eb7f"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15320-T11",
+          "url": "https://www.lantis.jp/imas/release_LACA-15320.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_3ef73a60a5e6",
+      "displayNo": "ML-034",
+      "title": {
+        "original": "想いはCarnaval",
+        "zhHans": null,
+        "romaji": "Omoi wa Carnaval",
+        "aliases": [
+          "Omoi wa Carnaval"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_3a6de3a1e1fb"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15321-T3",
+          "url": "https://www.lantis.jp/imas/release_LACA-15321.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_824fa4466815",
+      "displayNo": "ML-035",
+      "title": {
+        "original": "Get My Shinin’",
+        "zhHans": null,
+        "romaji": "Get My Shinin’",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_9b1316d57724"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15321-T5",
+          "url": "https://www.lantis.jp/imas/release_LACA-15321.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_258385f1e457",
+      "displayNo": "ML-036",
+      "title": {
+        "original": "Fu-Wa-Du-Wa",
+        "zhHans": null,
+        "romaji": "Fu-Wa-Du-Wa",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_makoto",
+        "artist_local_765pro_mami",
+        "artist_local_million_3a6de3a1e1fb",
+        "artist_local_million_9b1316d57724"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15321-T11",
+          "url": "https://www.lantis.jp/imas/release_LACA-15321.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_c8b97dbe2036",
+      "displayNo": "ML-037",
+      "title": {
+        "original": "IMPRESSION→LOCOMOTION！",
+        "zhHans": null,
+        "romaji": "IMPRESSION→LOCOMOTION！",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_82cc0a93b613"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15322-T3",
+          "url": "https://www.lantis.jp/imas/release_LACA-15322.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_cba20a485b19",
+      "displayNo": "ML-038",
+      "title": {
+        "original": "恋心マスカレード",
+        "zhHans": null,
+        "romaji": "Koigokoro Masquerade",
+        "aliases": [
+          "Koigokoro Masquerade"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_08b8f4deb148"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15322-T5",
+          "url": "https://www.lantis.jp/imas/release_LACA-15322.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_a2d13c29409f",
+      "displayNo": "ML-039",
+      "title": {
+        "original": "デコレーション・ドリ～ミンッ♪",
+        "zhHans": null,
+        "romaji": "Decoration Dreamin",
+        "aliases": [
+          "Decoration Dreamin"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_927403f44392"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15322-T9",
+          "url": "https://www.lantis.jp/imas/release_LACA-15322.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_6276ecd0d955",
+      "displayNo": "ML-040",
+      "title": {
+        "original": "ココロがかえる場所",
+        "zhHans": null,
+        "romaji": "Kokoro ga Kaeru Basho",
+        "aliases": [
+          "Kokoro ga Kaeru Basho"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_yuki_new",
+        "artist_local_million_927403f44392",
+        "artist_local_million_08b8f4deb148",
+        "artist_local_million_82cc0a93b613"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15322-T11",
+          "url": "https://www.lantis.jp/imas/release_LACA-15322.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_ba5efb10186b",
+      "displayNo": "ML-041",
+      "title": {
+        "original": "Heart♡・デイズ・Night☆",
+        "zhHans": null,
+        "romaji": "Heart Days Night",
+        "aliases": [
+          "Heart Days Night"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_39a85bb5809f"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15323-T3",
+          "url": "https://www.lantis.jp/imas/release_LACA-15323.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_14b4ffa38bbb",
+      "displayNo": "ML-042",
+      "title": {
+        "original": "dear...",
+        "zhHans": null,
+        "romaji": "dear...",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_5c72478e37d7"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15323-T7",
+          "url": "https://www.lantis.jp/imas/release_LACA-15323.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_9819b301843b",
+      "displayNo": "ML-043",
+      "title": {
+        "original": "ビギナーズ☆ストライク",
+        "zhHans": null,
+        "romaji": "Beginners Strike",
+        "aliases": [
+          "Beginners Strike"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_6ac80d9fb59d"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15323-T9",
+          "url": "https://www.lantis.jp/imas/release_LACA-15323.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "million_102dab4aeff5",
+      "displayNo": "ML-044",
+      "title": {
+        "original": "Bigバルーン◎",
+        "zhHans": null,
+        "romaji": "Big Balloon",
+        "aliases": [
+          "Big Balloon"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_765pro_ami",
+        "artist_local_million_6ac80d9fb59d",
+        "artist_local_million_39a85bb5809f",
+        "artist_local_million_5c72478e37d7"
+      ],
+      "usages": [
+        {
+          "animeId": "project_local_millionlive",
+          "type": "IM",
+          "number": null,
+          "animeYear": null
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "缺少可确认同歌同阵容录音的AMQ指标；按现有缺失值规则暂定R",
+        "recognitionPercent": null,
+        "provisional": true,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "ランティス（官方曲目与逐曲演唱署名）",
+          "id": "LACA-15323-T11",
+          "url": "https://www.lantis.jp/imas/release_LACA-15323.html",
+          "fetchedAt": "2026-12-12"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50",
+        "project-related"
+      ]
+    },
+    {
+      "id": "amq_75608",
+      "displayNo": "075608",
+      "title": {
+        "original": "Rat A Tat!!!",
+        "zhHans": null,
+        "romaji": "Rat A Tat!!!",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_190fc620548f"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_23511",
+          "type": "OP",
+          "number": 1,
+          "animeYear": 2023
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "歌名及演唱阵容匹配的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 37.5,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "アニメ公式MUSIC（曲名与组合署名）",
+          "id": "MILLION-ANIMATION-75608",
+          "url": "https://millionlive-anime.idolmaster-official.jp/music/",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "33514",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "36795",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50"
+      ]
+    },
+    {
+      "id": "amq_76110",
+      "displayNo": "076110",
+      "title": {
+        "original": "Star Impression",
+        "zhHans": null,
+        "romaji": "Star Impression",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_3c417205f170"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "歌名及演唱阵容匹配的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 20,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "アニメ公式MUSIC（曲名与组合署名）",
+          "id": "MILLION-ANIMATION-76110",
+          "url": "https://millionlive-anime.idolmaster-official.jp/music/",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "33518",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50"
+      ]
+    },
+    {
+      "id": "amq_76109",
+      "displayNo": "076109",
+      "title": {
+        "original": "海風とカスタネット",
+        "zhHans": null,
+        "romaji": "Umikaze to Castanet",
+        "aliases": [
+          "Umikaze to Castanet"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_74ce4302d3db"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "N",
+        "manualRarity": null,
+        "effectiveRarity": "N",
+        "autoBasis": "歌名及演唱阵容匹配的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 20,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "アニメ公式MUSIC（曲名与组合署名）",
+          "id": "MILLION-ANIMATION-76109",
+          "url": "https://millionlive-anime.idolmaster-official.jp/music/",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "33517",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50"
+      ]
+    },
+    {
+      "id": "amq_76423",
+      "displayNo": "076423",
+      "title": {
+        "original": "オレンジノキオク",
+        "zhHans": null,
+        "romaji": "Orange no Kioku",
+        "aliases": [
+          "Orange no Kioku"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_fbc70efe63b3"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "歌名及演唱阵容匹配的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 27,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "アニメ公式MUSIC（曲名与组合署名）",
+          "id": "MILLION-ANIMATION-76423",
+          "url": "https://millionlive-anime.idolmaster-official.jp/music/",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "33530",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50"
+      ]
+    },
+    {
+      "id": "amq_76105",
+      "displayNo": "076105",
+      "title": {
+        "original": "catch my feeling",
+        "zhHans": null,
+        "romaji": "catch my feeling",
+        "aliases": []
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_4a94955f8254"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "SR",
+        "manualRarity": null,
+        "effectiveRarity": "SR",
+        "autoBasis": "歌名及演唱阵容匹配的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 30,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "アニメ公式MUSIC（曲名与组合署名）",
+          "id": "MILLION-ANIMATION-76105",
+          "url": "https://millionlive-anime.idolmaster-official.jp/music/",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "33516",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50"
+      ]
+    },
+    {
+      "id": "amq_76424",
+      "displayNo": "076424",
+      "title": {
+        "original": "バトンタッチ",
+        "zhHans": null,
+        "romaji": "Baton Touch",
+        "aliases": [
+          "Baton Touch"
+        ]
+      },
+      "versionLabel": null,
+      "artistIds": [
+        "artist_local_million_b832f62926ad"
+      ],
+      "usages": [
+        {
+          "animeId": "anime_23511",
+          "type": "IN",
+          "number": null,
+          "animeYear": 2023
+        }
+      ],
+      "artwork": {
+        "kind": "placeholder",
+        "url": null,
+        "sourceUrl": null
+      },
+      "rating": {
+        "autoRarity": "R",
+        "manualRarity": null,
+        "effectiveRarity": "R",
+        "autoBasis": "歌名及演唱阵容匹配的AMQ同歌有效用途辨识指标中位数",
+        "recognitionPercent": 24,
+        "provisional": false,
+        "rulesetVersion": "amq-recognition-20261212-v1",
+        "manualReason": null
+      },
+      "search": {
+        "queryOverride": null,
+        "verification": {
+          "status": "pending",
+          "checkedAt": null,
+          "evidenceUrls": []
+        }
+      },
+      "sourceRefs": [
+        {
+          "source": "アニメ公式MUSIC（曲名与组合署名）",
+          "id": "MILLION-ANIMATION-76424",
+          "url": "https://millionlive-anime.idolmaster-official.jp/music/",
+          "fetchedAt": "2026-12-12"
+        },
+        {
+          "source": "AnisongDB",
+          "id": "33531",
+          "url": "https://github.com/xSardine/AMQ-Artists-DB",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "availableInPool": true,
+      "poolAdmission": "manual",
+      "tags": [
+        "millionlive",
+        "idolmaster",
+        "names-reviewed-20261212",
+        "manual-batch-20261212-8-millionlive-50"
+      ]
     }
   ],
   "artists": [
@@ -49286,6 +52534,270 @@
       "id": "artist_local_765pro_imas_765pro_allstars",
       "name": "IM@S 765PRO ALLSTARS",
       "aliases": []
+    },
+    {
+      "id": "artist_local_million_c3d3d3e8fdd5",
+      "name": "七尾百合子（CV.伊藤美来）",
+      "aliases": [
+        "七尾百合子"
+      ]
+    },
+    {
+      "id": "artist_local_million_57481be48a7c",
+      "name": "箱崎星梨花（CV.麻倉もも）",
+      "aliases": [
+        "箱崎星梨花"
+      ]
+    },
+    {
+      "id": "artist_local_million_e3cfe585ec54",
+      "name": "天空橋朋花（CV.小岩井ことり）",
+      "aliases": [
+        "天空橋朋花"
+      ]
+    },
+    {
+      "id": "artist_local_million_a39f185659c7",
+      "name": "最上静香（CV.田所あずさ）",
+      "aliases": [
+        "最上静香"
+      ]
+    },
+    {
+      "id": "artist_local_million_2697f2d90a85",
+      "name": "所恵美（CV.藤井ゆきよ）",
+      "aliases": [
+        "所恵美"
+      ]
+    },
+    {
+      "id": "artist_local_million_6e997c1ce7d5",
+      "name": "田中琴葉（CV.種田梨沙）",
+      "aliases": [
+        "田中琴葉"
+      ]
+    },
+    {
+      "id": "artist_local_million_cea452f194ee",
+      "name": "北沢志保（CV.雨宮天）",
+      "aliases": [
+        "北沢志保"
+      ]
+    },
+    {
+      "id": "artist_local_million_1418d8893eaa",
+      "name": "エミリー・スチュアート（CV.郁原ゆう）",
+      "aliases": [
+        "エミリー・スチュアート"
+      ]
+    },
+    {
+      "id": "artist_local_million_c292f5af6ab0",
+      "name": "真壁瑞希（CV.阿部里果）",
+      "aliases": [
+        "真壁瑞希"
+      ]
+    },
+    {
+      "id": "artist_local_million_92d8bcac6f5a",
+      "name": "百瀬莉緒（CV.山口立花子）",
+      "aliases": [
+        "百瀬莉緒"
+      ]
+    },
+    {
+      "id": "artist_local_million_8f7a6c665535",
+      "name": "伊吹翼（CV.Machico）",
+      "aliases": [
+        "伊吹翼"
+      ]
+    },
+    {
+      "id": "artist_local_million_72e8edd03e6d",
+      "name": "北上麗花（CV.平山笑美）",
+      "aliases": [
+        "北上麗花"
+      ]
+    },
+    {
+      "id": "artist_local_million_6e93255b14ca",
+      "name": "ジュリア（CV.愛美）",
+      "aliases": [
+        "ジュリア",
+        "ジュリア（CV.寺川愛美）"
+      ]
+    },
+    {
+      "id": "artist_local_million_177d47cb9c64",
+      "name": "福田のり子（CV.浜崎奈々）",
+      "aliases": [
+        "福田のり子"
+      ]
+    },
+    {
+      "id": "artist_local_million_401de2c40e3a",
+      "name": "高山紗代子（CV.駒形友梨）",
+      "aliases": [
+        "高山紗代子"
+      ]
+    },
+    {
+      "id": "artist_local_million_b3033ee60c7d",
+      "name": "篠宮可憐（CV.近藤唯）",
+      "aliases": [
+        "篠宮可憐"
+      ]
+    },
+    {
+      "id": "artist_local_million_eb3d95df81e2",
+      "name": "大神環（CV.稲川英里）",
+      "aliases": [
+        "大神環"
+      ]
+    },
+    {
+      "id": "artist_local_million_3470711e9f00",
+      "name": "中谷育（CV.原嶋あかり）",
+      "aliases": [
+        "中谷育"
+      ]
+    },
+    {
+      "id": "artist_local_million_22b37ba01691",
+      "name": "矢吹可奈（CV.木戸衣吹）",
+      "aliases": [
+        "矢吹可奈"
+      ]
+    },
+    {
+      "id": "artist_local_million_2cc643cae9c7",
+      "name": "木下ひなた（CV.田村奈央）",
+      "aliases": [
+        "木下ひなた"
+      ]
+    },
+    {
+      "id": "artist_local_million_09eb42a001fd",
+      "name": "佐竹美奈子（CV.大関英里）",
+      "aliases": [
+        "佐竹美奈子"
+      ]
+    },
+    {
+      "id": "artist_local_million_826f7e643e8a",
+      "name": "松田亜利沙（CV.村川梨衣）",
+      "aliases": [
+        "松田亜利沙"
+      ]
+    },
+    {
+      "id": "artist_local_million_46c80e0f6407",
+      "name": "徳川まつり（CV.諏訪彩花）",
+      "aliases": [
+        "徳川まつり"
+      ]
+    },
+    {
+      "id": "artist_local_million_75bd19eb5994",
+      "name": "高坂海美（CV.上田麗奈）",
+      "aliases": [
+        "高坂海美"
+      ]
+    },
+    {
+      "id": "artist_local_million_d816e716eb7f",
+      "name": "宮尾美也（CV.桐谷蝶々）",
+      "aliases": [
+        "宮尾美也"
+      ]
+    },
+    {
+      "id": "artist_local_million_3a6de3a1e1fb",
+      "name": "島原エレナ（CV.角元明日香）",
+      "aliases": [
+        "島原エレナ"
+      ]
+    },
+    {
+      "id": "artist_local_million_9b1316d57724",
+      "name": "舞浜歩（CV.戸田めぐみ）",
+      "aliases": [
+        "舞浜歩"
+      ]
+    },
+    {
+      "id": "artist_local_million_82cc0a93b613",
+      "name": "ロコ（CV.中村温姫）",
+      "aliases": [
+        "ロコ"
+      ]
+    },
+    {
+      "id": "artist_local_million_08b8f4deb148",
+      "name": "二階堂千鶴（CV.野村香菜子）",
+      "aliases": [
+        "二階堂千鶴"
+      ]
+    },
+    {
+      "id": "artist_local_million_927403f44392",
+      "name": "周防桃子（CV.渡部恵子）",
+      "aliases": [
+        "周防桃子"
+      ]
+    },
+    {
+      "id": "artist_local_million_39a85bb5809f",
+      "name": "野々原茜（CV.小笠原早紀）",
+      "aliases": [
+        "野々原茜"
+      ]
+    },
+    {
+      "id": "artist_local_million_5c72478e37d7",
+      "name": "馬場このみ（CV.髙橋ミナミ）",
+      "aliases": [
+        "馬場このみ",
+        "馬場このみ（CV.高橋未奈美）",
+        "馬場このみ（CV.高橋ミナミ）"
+      ]
+    },
+    {
+      "id": "artist_local_million_6ac80d9fb59d",
+      "name": "永吉昴（CV.斉藤佑圭）",
+      "aliases": [
+        "永吉昴"
+      ]
+    },
+    {
+      "id": "artist_local_million_190fc620548f",
+      "name": "MILLIONSTARS",
+      "aliases": []
+    },
+    {
+      "id": "artist_local_million_3c417205f170",
+      "name": "MILLIONSTARS Team1st",
+      "aliases": []
+    },
+    {
+      "id": "artist_local_million_74ce4302d3db",
+      "name": "MILLIONSTARS Team2nd",
+      "aliases": []
+    },
+    {
+      "id": "artist_local_million_fbc70efe63b3",
+      "name": "MILLIONSTARS Team3rd",
+      "aliases": []
+    },
+    {
+      "id": "artist_local_million_4a94955f8254",
+      "name": "MILLIONSTARS Team4th",
+      "aliases": []
+    },
+    {
+      "id": "artist_local_million_b832f62926ad",
+      "name": "MILLIONSTARS Team5th",
+      "aliases": []
     }
   ],
   "anime": [
@@ -49531,7 +53043,7 @@
     },
     {
       "id": "anime_16825",
-      "name": "Fate/stay night [Unlimited Blade Works]",
+      "name": "Fate/stay night [Unlimited Blade Works] 2ndシーズン",
       "zhHans": null,
       "year": 2015
     },
@@ -49651,7 +53163,7 @@
     },
     {
       "id": "anime_25346",
-      "name": "呪術廻戦",
+      "name": "呪術廻戦 懐玉・玉折／渋谷事変(第2期)",
       "zhHans": null,
       "year": 2023
     },
@@ -49831,7 +53343,7 @@
     },
     {
       "id": "anime_23749",
-      "name": "BEASTARS",
+      "name": "BEASTARS(第2期)",
       "zhHans": null,
       "year": 2021
     },
@@ -49921,7 +53433,7 @@
     },
     {
       "id": "anime_18485",
-      "name": "僕のヒーローアカデミア",
+      "name": "僕のヒーローアカデミア(第2期)",
       "zhHans": null,
       "year": 2017
     },
@@ -49987,7 +53499,7 @@
     },
     {
       "id": "anime_21282",
-      "name": "ワンパンマン",
+      "name": "ワンパンマン(第2期)",
       "zhHans": null,
       "year": 2019
     },
@@ -50227,7 +53739,7 @@
     },
     {
       "id": "anime_32406",
-      "name": "よふかしのうた",
+      "name": "よふかしのうた Season2",
       "zhHans": null,
       "year": 2025
     },
@@ -50287,7 +53799,7 @@
     },
     {
       "id": "anime_16134",
-      "name": "ログ・ホライズン",
+      "name": "ログ・ホライズン(第2シリーズ)",
       "zhHans": null,
       "year": 2014
     },
@@ -50317,7 +53829,7 @@
     },
     {
       "id": "anime_19819",
-      "name": "進撃の巨人",
+      "name": "進撃の巨人 Season3",
       "zhHans": null,
       "year": 2018
     },
@@ -50413,13 +53925,13 @@
     },
     {
       "id": "anime_22005",
-      "name": "Re：ゼロから始める異世界生活",
+      "name": "Re:ゼロから始める異世界生活 2nd season",
       "zhHans": null,
       "year": 2020
     },
     {
       "id": "anime_23779",
-      "name": "Re:ゼロから始める異世界生活",
+      "name": "Re:ゼロから始める異世界生活 2nd season 後半クール",
       "zhHans": null,
       "year": 2021
     },
@@ -50623,7 +54135,7 @@
     },
     {
       "id": "anime_20356",
-      "name": "僕のヒーローアカデミア",
+      "name": "僕のヒーローアカデミア(第3期)",
       "zhHans": null,
       "year": 2018
     },
@@ -50695,7 +54207,7 @@
     },
     {
       "id": "anime_16681",
-      "name": "進撃の巨人",
+      "name": "進撃の巨人 Season2",
       "zhHans": null,
       "year": 2017
     },
@@ -50911,7 +54423,7 @@
     },
     {
       "id": "anime_33628",
-      "name": "葬送のフリーレン",
+      "name": "葬送のフリーレン(第2期)",
       "zhHans": null,
       "year": 2026
     },
@@ -51253,7 +54765,7 @@
     },
     {
       "id": "anime_10924",
-      "name": "涼宮ハルヒの憂鬱",
+      "name": "涼宮ハルヒの憂鬱(新)",
       "zhHans": null,
       "year": 2009
     },
@@ -51271,7 +54783,7 @@
     },
     {
       "id": "anime_25920",
-      "name": "SPY×FAMILY",
+      "name": "SPY×FAMILY(第2クール)",
       "zhHans": null,
       "year": 2022
     },
@@ -51313,13 +54825,13 @@
     },
     {
       "id": "anime_15377",
-      "name": "てーきゅう",
+      "name": "てーきゅう(第2期)",
       "zhHans": null,
       "year": 2013
     },
     {
       "id": "anime_16639",
-      "name": "てーきゅう",
+      "name": "てーきゅう(第4期)",
       "zhHans": null,
       "year": 2015
     },
@@ -51349,7 +54861,7 @@
     },
     {
       "id": "anime_22589",
-      "name": "無職転生 ～異世界行ったら本気だす～",
+      "name": "無職転生～異世界行ったら本気だす～",
       "zhHans": null,
       "year": 2021
     },
@@ -51373,7 +54885,7 @@
     },
     {
       "id": "anime_24164",
-      "name": "無職転生 〜異世界行ったら本気だす〜",
+      "name": "無職転生～異世界行ったら本気だす～(第2クール)",
       "zhHans": null,
       "year": 2021
     },
@@ -51385,13 +54897,13 @@
     },
     {
       "id": "anime_28810",
-      "name": "【推しの子】",
+      "name": "【推しの子】(第2期)",
       "zhHans": null,
       "year": 2024
     },
     {
       "id": "anime_34211",
-      "name": "ダンダダン",
+      "name": "ダンダダン(第2期)",
       "zhHans": null,
       "year": 2025
     },
@@ -51451,13 +54963,13 @@
     },
     {
       "id": "anime_15002",
-      "name": "黒子のバスケ",
+      "name": "黒子のバスケ(第2期)",
       "zhHans": null,
       "year": 2013
     },
     {
       "id": "anime_15582",
-      "name": "てーきゅう",
+      "name": "てーきゅう(第3期)",
       "zhHans": null,
       "year": 2013
     },
@@ -51715,7 +55227,7 @@
     },
     {
       "id": "anime_15812",
-      "name": "ラブライブ！ School idol project",
+      "name": "ラブライブ！ School idol project(第2期)",
       "zhHans": null,
       "year": 2014
     },
@@ -51769,7 +55281,7 @@
     },
     {
       "id": "anime_16926",
-      "name": "てーきゅう",
+      "name": "てーきゅう(第5期)",
       "zhHans": null,
       "year": 2015
     },
@@ -51901,7 +55413,7 @@
     },
     {
       "id": "anime_21812",
-      "name": "進撃の巨人 Season 3",
+      "name": "進撃の巨人 Season3 Part.2",
       "zhHans": null,
       "year": 2019
     },
@@ -52425,7 +55937,7 @@
       "id": "anime_2480",
       "name": "AIR",
       "zhHans": null,
-      "year": 2004
+      "year": 2005
     },
     {
       "id": "anime_4093",
@@ -52761,7 +56273,7 @@
       "id": "anime_5394",
       "name": "Fate/stay night",
       "zhHans": null,
-      "year": 2005
+      "year": 2006
     },
     {
       "id": "anime_15112",
@@ -52918,6 +56430,24 @@
       "name": "アイドルマスター シャイニーフェスタ",
       "zhHans": null,
       "year": 2012
+    },
+    {
+      "id": "project_local_millionlive",
+      "name": "アイドルマスター ミリオンライブ！（音楽プロジェクト）",
+      "zhHans": null,
+      "year": null
+    },
+    {
+      "id": "anime_23511",
+      "name": "アイドルマスター ミリオンライブ！",
+      "zhHans": null,
+      "year": 2023
+    },
+    {
+      "id": "anime_syoboi_4008",
+      "name": "GATE 自衛隊 彼の地にて、斯く戦えり(第2クール)",
+      "zhHans": null,
+      "year": 2016
     }
   ],
   "migrations": {}

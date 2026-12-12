@@ -1,4 +1,4 @@
-import { RARITIES } from '../domain/types';
+import { RARITIES, THEME_TYPES } from '../domain/types';
 import type { Catalog, Progress, SaveFile, Song } from '../domain/types';
 import { validateWeights } from '../domain/weights';
 import { cumulativeGuarantee } from '../domain/pity';
@@ -13,7 +13,10 @@ const strings = (v: unknown): v is string[] => Array.isArray(v) && v.every(isTex
 export function validateSong(value: unknown): asserts value is Song {
   ensure(isObject(value), '歌曲资料无效'); const s = value;
   ensure(isText(s.id) && isText(s.displayNo) && isObject(s.title) && isText(s.title.original) && Array.isArray(s.title.aliases) && s.title.aliases.every(isText) && (s.title.zhHans === null || isText(s.title.zhHans)) && (s.title.romaji === null || isText(s.title.romaji)), '歌曲名称或编号无效');
-  ensure((s.versionLabel === null || isText(s.versionLabel)) && strings(s.artistIds) && s.artistIds.length && Array.isArray(s.usages) && s.usages.length && s.usages.every(u => isObject(u) && isText(u.animeId) && ['OP','ED','IN','IM'].includes(u.type as string) && (u.animeYear === null || Number.isInteger(u.animeYear)) && (u.number === null || Number.isInteger(u.number))), '歌曲关联无效');
+  ensure((s.versionLabel === null || isText(s.versionLabel)) && strings(s.artistIds) && s.artistIds.length && Array.isArray(s.usages) && s.usages.length && s.usages.every(u => isObject(u) && isText(u.animeId) && THEME_TYPES.includes(u.type as never) && (u.animeYear === null || Number.isInteger(u.animeYear)) && (u.number === null || Number.isInteger(u.number))
+    && (u.episodes === undefined || isText(u.episodes)) && (u.usageYear === undefined || Number.isInteger(u.usageYear))
+    && (u.note === undefined || isText(u.note)) && (u.evidenceUrls === undefined || strings(u.evidenceUrls))
+    && (u.recordingMatch === undefined || ['different','unconfirmed'].includes(u.recordingMatch as string))), '歌曲关联无效');
   ensure(isObject(s.rating) && RARITIES.includes(s.rating.effectiveRarity as never) && RARITIES.includes(s.rating.autoRarity as never) && (s.rating.manualRarity === null || RARITIES.includes(s.rating.manualRarity as never)) && typeof s.rating.provisional === 'boolean' && isText(s.rating.rulesetVersion), '歌曲评级无效');
   ensure(isObject(s.artwork) && ['placeholder','album','anime'].includes(s.artwork.kind as string) && (s.artwork.url === null || isText(s.artwork.url)), '歌曲图片无效');
   ensure(isObject(s.search) && (s.search.queryOverride === null || isText(s.search.queryOverride)) && isObject(s.search.verification) && ['pending','verified'].includes(s.search.verification.status as string) && Array.isArray(s.search.verification.evidenceUrls) && s.search.verification.evidenceUrls.every(isText), '歌曲搜索资料无效');
